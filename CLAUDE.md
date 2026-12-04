@@ -45,11 +45,16 @@ Campos útiles del encabezado de cada recurso: `category`, `edades` (`['3','4','
 
 ## Diseño de Salainicial
 
-La guía vigente es `guia-marca-salainicial-chatgpt.md`, en el Escritorio. Los tokens están en `src/styles/global.css`.
+**La guía vigente es `manual-de-marca.md`, en la raíz del repo** (tipografía, colores con contraste, escala de espacios y ritmo vertical, formas, componentes, imágenes y voz). Leerlo antes de tocar el diseño y actualizarlo cuando cambie una regla. Los tokens están en `src/styles/global.css`. La guía anterior (`guia-marca-salainicial-chatgpt.md`, en el Escritorio) queda como referencia histórica.
+
+Reglas que más se rompen (detalle en el manual):
+- Texto claro sobre color de sección: siempre el tono 700 (`--cat-deep` con `--on-cat-deep`); los tonos 500 solo para formas y fondos teñidos.
+- Espacios solo con la escala `--space-*`; título → texto `--space-4`, cabecera de bloque → contenido `--space-7`, entre bloques de la portada `--space-9`.
+- Una fila de recurso sin foto muestra el panel con el ícono de su sección (nunca un hueco).
 
 - Fondo Papel `#fff8ec`, tarjetas blancas y texto Tinta `#1d2433`. El color principal es Pizarra `#1e6b5c`.
 - **Tipografía:** Fredoka 600 (títulos, logotipo, botones) y Nunito Sans (textos). Las fichas imprimibles (SVG) siguen con Andika y Atkinson.
-- Las edades se distinguen con círculo Mandarina, cuadrado Sol y triángulo Cielo, en los tonos 700 con texto blanco. Lila identifica Comunidad y Proyectos. Las etiquetas de sección son Arena con texto Tinta.
+- Las edades se distinguen con círculo Mandarina, cuadrado Sol y triángulo Cielo, en los tonos 700 con texto blanco. Lila identifica Comunidad y Proyectos. Las etiquetas de sección usan el tono 700 de su sección con texto claro.
 - El isotipo de cuatro figuras planas está en `src/assets/isotipo.svg`. El logotipo en minúsculas se renderiza en `src/components/Logo.astro`. La versión del pie usa las siluetas en Papel. Los números de las edades se muestran en sus selectores y etiquetas.
 - Las tarjetas tienen un radio de 20 px y las fotografías de 14 px. Usa los tokens de marca y verifica el contraste del texto sobre el fondo real.
 
