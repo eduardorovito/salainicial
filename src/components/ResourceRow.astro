@@ -17,18 +17,20 @@ const Heading = `h${level}` as 'h2' | 'h3';
 <div class:list={['resource-row', { 'resource-row--text': !foto }]} data-cat={category}>
   {foto && (
     <span class="resource-thumb has-photo" aria-hidden="true">
-      <Foto id={foto} sizes="(min-width: 48rem) 6.5rem, 4rem" widths={[160, 320]} />
+      <Foto id={foto} sizes="(min-width: 48rem) 11rem, 100vw" widths={[320, 640, 960]} />
     </span>
   )}
-  {showCategory && <span class="section-label">{categoriaDe(category).name}</span>}
-  <Heading class="title"><a class="resource-link" href={urlDe(recurso)}>{title}</a></Heading>
-  <p>{description}</p>
-  {
-    (edades.length > 0 || duration) && (
-      <span class="meta">
-        {edades.map((e) => <span class="chip">{e} años</span>)}
-        {duration && <span>{duration}</span>}
-      </span>
-    )
-  }
+  <div class="resource-body">
+    {showCategory && <span class="section-label">{categoriaDe(category).name}</span>}
+    <Heading class="title"><a class="resource-link" href={urlDe(recurso)}>{title}</a></Heading>
+    <p>{description}</p>
+    {
+      (edades.length > 0 || duration) && (
+        <span class="meta">
+          {edades.map((e) => <span class="chip">{e} años</span>)}
+          {duration && <span>{duration}</span>}
+        </span>
+      )
+    }
+  </div>
 </div>
