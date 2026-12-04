@@ -7,7 +7,7 @@ const recursos = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().max(170),
-    category: z.enum(['fichas', 'planificaciones', 'juegos', 'actividades', 'artistas', 'cuentos', 'efemerides', 'blog']),
+    category: z.enum(['fichas', 'planificaciones', 'juegos', 'actividades', 'artistas', 'cuentos', 'inclusion', 'efemerides', 'blog']),
     // Edades (en años) para las que sirve el recurso. Vacío = todas.
     edades: z.array(z.enum(['3', '4', '5'])).default([]),
     duration: z.string().optional(),

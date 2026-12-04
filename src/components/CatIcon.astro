@@ -81,6 +81,16 @@ const { cat, size = 48 } = Astro.props;
     )
   }
   {
+    cat === 'inclusion' && (
+      <g>
+        <circle cx="24" cy="12.5" r="5" fill="var(--cat)" />
+        <circle cx="11.5" cy="31" r="5" />
+        <circle cx="36.5" cy="31" r="5" />
+        <path d="M17 38.5c4.6 4.4 9.4 4.4 14 0M20 17.5l-6 8M28 17.5l6 8" />
+      </g>
+    )
+  }
+  {
     cat === 'blog' && (
       <g>
         <path d="M13 19h22c0 11.5-4 22-11 22S13 30.5 13 19z" />

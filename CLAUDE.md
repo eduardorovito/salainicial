@@ -41,6 +41,8 @@ Sitio de **recursos docentes para educación inicial** (para docentes con niños
 
 **Secciones** (orden del menú): fichas, planificaciones, juegos, actividades (Actividades y salidas), cuentos, efemerides, blog.
 
+**Secciones ocultas:** una sección con `activa: false` en `src/site.config.mjs` existe pero no aparece en menú, portada, buscador ni sitemap, y sus recursos no se publican. Sirve para escribir contenido de antemano. Hoy: `inclusion` (Inclusión y diversidad; se activa con 5 o 6 recursos listos; pedido para Contenidos en los documentos del Project). Al activar una, el menú pasa a 8 ítems y hay que ordenarlo en Diseño web. Música: pendiente de decisión.
+
 Campos útiles del encabezado de cada recurso: `category`, `edades` (`['3','4','5']`), `duration`, `sheet` (solo fichas), `letra` (fichas del abecedario), `serie` (las series no se repiten en la portada), `image` (clave de foto; las fichas no llevan foto porque su imagen es la hoja).
 
 ## Diseño de Salainicial

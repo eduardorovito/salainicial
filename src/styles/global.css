@@ -220,6 +220,11 @@ a:where(:hover) {
   --cat: var(--lila-500);
   --cat-deep: var(--lila-700);
 }
+[data-cat='inclusion'] {
+  --cat: var(--pizarra-500);
+  --on-cat: var(--paper);
+  --cat-deep: var(--pizarra-700);
+}
 [data-cat='efemerides'] {
   --cat: var(--ink-2);
   --on-cat: var(--paper);

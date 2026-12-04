@@ -1,10 +1,12 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { categories } from '../site.config.mjs';
+import { categories, todasLasSecciones } from '../site.config.mjs';
 
 export type Recurso = CollectionEntry<'recursos'>;
 
 export async function getRecursos(): Promise<Recurso[]> {
-  const all = await getCollection('recursos', ({ data }) => !data.draft);
+  // Los recursos de una sección todavía oculta se escriben de antemano pero no se publican.
+  const activas = new Set(categories.map((c) => c.id));
+  const all = await getCollection('recursos', ({ data }) => !data.draft && activas.has(data.category));
   return all.sort((a, b) => fechaDe(b).getTime() - fechaDe(a).getTime());
 }
 
@@ -21,7 +23,7 @@ export function urlEdad(edad: string): string {
 }
 
 export function categoriaDe(id: string) {
-  return categories.find((c) => c.id === id)!;
+  return todasLasSecciones.find((c) => c.id === id)!;
 }
 
 export function edadesTexto(edades: string[]): string {

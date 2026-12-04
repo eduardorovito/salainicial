@@ -1,7 +1,7 @@
 // Fotos del sitio. Todas son de Unsplash (licencia libre, uso comercial permitido).
 // Para sumar una: guarda el .jpg en src/assets/fotos, impórtalo y agrégalo aquí con su autor.
 import type { ImageMetadata } from 'astro';
-import { categories } from '../site.config.mjs';
+import { todasLasSecciones } from '../site.config.mjs';
 import portada from '../assets/fotos/portada.jpg';
 import portadaBloques from '../assets/fotos/portada-bloques.jpg';
 import portadaPintura from '../assets/fotos/portada-pintura.jpg';
@@ -161,7 +161,7 @@ export function esFoto(id: string | undefined): id is FotoId {
 
 export function fotoDeRecurso(category: string, image?: string): FotoId {
   if (esFoto(image)) return image;
-  const porSeccion = categories.find((cat) => cat.id === category)?.foto;
+  const porSeccion = todasLasSecciones.find((cat) => cat.id === category)?.foto;
   return esFoto(porSeccion) ? porSeccion : 'portada';
 }
 

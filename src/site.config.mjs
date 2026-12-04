@@ -28,7 +28,7 @@ export const redes = [
 
 // Orden = orden del menú. Las fichas van primero porque son el recurso principal del sitio.
 // `foto` es la clave de la foto de la sección en src/data/fotos.ts.
-export const categories = [
+const secciones = [
   {
     id: 'fichas',
     name: 'Fichas para imprimir',
@@ -85,6 +85,17 @@ export const categories = [
       'Cuentos originales para leer en voz alta a niños de 3 a 5 años, con preguntas para conversar y actividades para después de la lectura. También ideas para contar cuentos de otras maneras, como el kamishibai.',
   },
   {
+    id: 'inclusion',
+    name: 'Inclusión y diversidad',
+    nav: 'Inclusión',
+    // Sección lista pero oculta: se activa con `activa: true` cuando haya 5 o 6 recursos escritos.
+    activa: false,
+    foto: 'comunidad-colaboracion',
+    short: 'Autismo, discapacidad, integración y educación sexual integral',
+    intro:
+      'Guías para docentes que trabajan con niños de 3 a 5 años en aulas diversas: propuestas para acompañar a niños con autismo y con discapacidad, ideas para la integración y orientaciones de educación sexual integral apoyadas en documentos oficiales.',
+  },
+  {
     id: 'efemerides',
     name: 'Efemérides',
     nav: 'Efemérides',
@@ -104,4 +115,8 @@ export const categories = [
   },
 ];
 
+// Las secciones sin `activa: false` aparecen en el menú, la portada, el buscador y el mapa del sitio.
+export const categories = secciones.filter((c) => c.activa !== false);
+// Todas, también las que todavía no se publican (para que sus recursos puedan escribirse de antemano).
+export const todasLasSecciones = secciones;
 export const edades = ['3', '4', '5'];
