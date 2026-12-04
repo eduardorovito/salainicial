@@ -44,6 +44,11 @@
   --sol-500: #f6be3b;
   --cielo-500: #4fa3d9;
   --lila-500: #9b7bd4;
+  /* Tonos 700 para fondos con texto claro (contraste mínimo 4,5:1 sobre Papel) */
+  --sol-700: #946200;
+  --mandarina-700: #b93a0e;
+  --cielo-700: #216ea0;
+  --lila-700: #6f4bb3;
 
   --font-sheet: 'Andika', 'Nunito Sans', Arial, sans-serif;
   --font-display: 'Fredoka', ui-rounded, system-ui, sans-serif;
@@ -196,26 +201,34 @@ a:where(:hover) {
 [data-cat] {
   --cat: var(--sol-500);
   --on-cat: var(--ink);
+  /* Versión oscura con texto claro: tarjetas de sección y portadas */
+  --cat-deep: var(--sol-700);
+  --on-cat-deep: var(--paper);
 }
 [data-cat='planificaciones'] {
   --cat: var(--pizarra-500);
   --on-cat: var(--paper);
+  --cat-deep: var(--pizarra-500);
 }
 [data-cat='juegos'],
 [data-cat='artistas'],
 [data-cat='proyectos'] {
   --cat: var(--lila-500);
+  --cat-deep: var(--lila-700);
 }
 [data-cat='efemerides'] {
   --cat: var(--ink-2);
   --on-cat: var(--paper);
+  --cat-deep: var(--ink-2);
 }
 [data-cat='actividades'] {
   --cat: var(--mandarina-500);
+  --cat-deep: var(--mandarina-700);
 }
 [data-cat='cuentos'],
 [data-cat='blog'] {
   --cat: var(--cielo-500);
+  --cat-deep: var(--cielo-700);
 }
 
 /* Secciones de la portada y encabezados de sección */

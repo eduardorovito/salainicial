@@ -143,12 +143,12 @@ const jsonLd = {
     <ul class="bento">
       {
         tarjetasDeSeccion.map((c, i) => (
-          <li class:list={['bento-item', { 'bento-item--big': i === 0, 'bento-item--wide': c.id === 'proyectos' }]}>
+          <li class:list={['bento-item', { 'bento-item--big': i === 0 }]}>
             <a class="bento-card" href={c.href} data-cat={c.id}>
               <span class="bento-photo">
                 <Foto
                   id={c.foto}
-                  sizes={c.id === 'proyectos' ? '(min-width: 60rem) 28rem, 38vw' : i === 0 ? '(min-width: 60rem) 30rem, 100vw' : '(min-width: 60rem) 18rem, 50vw'}
+                  sizes={i === 0 ? '(min-width: 60rem) 48rem, 100vw' : '(min-width: 60rem) 24rem, 50vw'}
                   widths={[400, 700, 1000, 1400]}
                 />
               </span>
@@ -381,14 +381,15 @@ const jsonLd = {
   .bento-item--big {
     grid-column: 1 / -1;
   }
+  /* 9 tarjetas: la principal ocupa 2×2 y las otras 8 son iguales (3 columnas × 4 filas) */
   @media (min-width: 60rem) {
     .bento {
-      grid-template-columns: 1.25fr 1fr 1fr;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: var(--space-4);
     }
     .bento-item--big {
-      grid-column: 1;
-      grid-row: 1 / span 3;
+      grid-column: 1 / span 2;
+      grid-row: 1 / span 2;
     }
   }
   .bento-card {
@@ -397,8 +398,8 @@ const jsonLd = {
     height: 100%;
     overflow: hidden;
     border-radius: var(--radius-lg);
-    background: var(--cat);
-    color: var(--on-cat);
+    background: var(--cat-deep);
+    color: var(--on-cat-deep);
     text-decoration: none;
     transition:
       transform 200ms var(--ease-out),
@@ -434,20 +435,6 @@ const jsonLd = {
   }
   .bento-card:hover .bento-photo :global(img) {
     transform: scale(1.04);
-  }
-  .bento-item--wide {
-    grid-column: 1 / -1;
-  }
-  .bento-item--wide .bento-card {
-    flex-direction: row;
-    align-items: stretch;
-  }
-  .bento-item--wide .bento-photo {
-    flex: 0 0 38%;
-    aspect-ratio: 2 / 1;
-  }
-  .bento-item--wide .bento-body {
-    align-content: center;
   }
   .bento-body {
     display: grid;
