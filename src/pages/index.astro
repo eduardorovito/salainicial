@@ -68,10 +68,6 @@ const jsonLd = {
     </div>
     <div class="hero-inner container">
       <div class="hero-copy">
-        <p class="hero-eyebrow">
-          <span class="shapes" aria-hidden="true"><i></i><i></i><i></i></span>
-          Recursos gratis para el aula
-        </p>
         <h1 id="hero-title">Recursos para docentes de <span class="accent">educación inicial</span></h1>
         <p class="hero-lead">Fichas, juegos y planificaciones gratis para docentes con niños de 3 a 5 años.</p>
         <form class="hero-search" role="search" action="/buscar/" method="get">
@@ -80,18 +76,14 @@ const jsonLd = {
           <input id="hero-q" name="q" type="search" placeholder="Busca fichas, juegos, planificaciones…" autocomplete="off" enterkeyhint="search" />
           <button type="submit" class="hero-search-btn">Buscar</button>
         </form>
-        <div class="hero-actions">
-          <a class="button hero-action" href="/fichas/">Ver fichas para imprimir</a>
-          <a class="button button--quiet" href="/planificaciones/">Ver planificaciones</a>
-        </div>
+        <nav class="hero-links" aria-label="Accesos rápidos">
+          <ul>
+            <li><a href="/fichas/">Fichas</a></li>
+            <li><a href="/planificaciones/">Planificaciones</a></li>
+            {['3', '4', '5'].map((edad) => <li><a href={urlEdad(edad)} data-edad={edad}>{edad} años</a></li>)}
+          </ul>
+        </nav>
       </div>
-
-      <nav class="ages" aria-labelledby="ages-title">
-        <p id="ages-title">Busca por edad</p>
-        <ul>
-          {['3', '4', '5'].map((edad) => <li><a href={urlEdad(edad)} data-edad={edad}>{edad} años</a></li>)}
-        </ul>
-      </nav>
     </div>
   </section>
 
@@ -295,57 +287,68 @@ const jsonLd = {
     }
   }
   .hero-copy {
-    max-width: 35rem;
+    max-width: 38rem;
   }
-  .hero-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-2);
-    padding: 0.45em 1em 0.45em 0.8em;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.85);
-    color: var(--pizarra-700);
-    font-size: 0.8125rem;
-    font-weight: 700;
-    line-height: 1.2;
-  }
-  .shapes {
-    display: inline-flex;
-    align-items: center;
-    gap: 3px;
-  }
-  .shapes i {
-    display: block;
-    inline-size: 0.6rem;
-    block-size: 0.6rem;
-  }
-  .shapes i:nth-child(1) { background: var(--mandarina-500); border-radius: 50%; }
-  .shapes i:nth-child(2) { background: var(--sol-500); border-radius: 2px; }
-  .shapes i:nth-child(3) { background: var(--cielo-500); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
   .hero h1 {
-    margin-top: var(--space-5);
-    font-size: clamp(2.4rem, 1.6rem + 3vw, 3.9rem);
-    line-height: 1.08;
+    font-size: clamp(2.2rem, 1.5rem + 2.6vw, 3.25rem);
+    line-height: 1.12;
     text-wrap: balance;
   }
   .accent {
     color: var(--accent-ink);
   }
   .hero-lead {
-    margin-top: var(--space-5);
+    margin-top: var(--space-4);
     font-size: var(--step-1);
-    line-height: 1.55;
+    line-height: 1.5;
     color: var(--ink-2);
-    max-width: 36ch;
+    max-width: 34ch;
   }
+  .hero-links ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: var(--space-5) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hero-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 44px;
+    padding-inline: var(--space-4);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.85);
+    color: var(--ink);
+    font-size: var(--step--1);
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 160ms var(--ease-out);
+  }
+  .hero-links a:hover {
+    background: var(--white);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .hero-links a[data-edad]::before {
+    content: '';
+    inline-size: 0.65rem;
+    block-size: 0.65rem;
+    flex: none;
+    background: var(--mandarina-500);
+    border-radius: 50%;
+  }
+  .hero-links a[data-edad='4']::before { background: var(--sol-500); border-radius: 2px; }
+  .hero-links a[data-edad='5']::before { background: var(--cielo-500); border-radius: 0; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+  .hero-links li:nth-child(2) { margin-inline-end: var(--space-3); }
   .hero-search {
     display: flex;
     align-items: center;
     gap: var(--space-2);
-    max-width: 30rem;
+    max-width: 32rem;
     margin-top: var(--space-6);
-    padding: 0.25rem 0.25rem 0.25rem var(--space-4);
+    padding: 0.3rem 0.3rem 0.3rem var(--space-4);
     border: 1px solid var(--line);
     border-radius: 999px;
     background: rgba(255, 255, 255, 0.95);
@@ -381,64 +384,9 @@ const jsonLd = {
   .hero-search-btn:hover {
     background: var(--ink);
   }
-  .hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-3);
-    margin-top: var(--space-6);
-  }
 
-  .ages {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-3) var(--space-4);
-    color: var(--ink-2);
-    font-size: var(--step--1);
-    font-weight: 700;
-  }
-  .ages ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-  .ages a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: var(--space-2);
-    min-height: 44px;
-    min-inline-size: 44px;
-    padding-inline: var(--space-4);
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--white);
-    color: var(--ink);
-    text-decoration: none;
-    transition:
-      border-color 160ms var(--ease-out),
-      transform 160ms var(--ease-out);
-  }
-  .ages a:hover {
-    border-color: var(--ink);
-    transform: translateY(-2px);
-  }
-  .ages a::before {
-    content: '';
-    inline-size: 0.7rem;
-    block-size: 0.7rem;
-    flex: none;
-    background: var(--mandarina-500);
-    border-radius: 50%;
-  }
-  .ages a[data-edad='4']::before { background: var(--sol-500); border-radius: 2px; }
-  .ages a[data-edad='5']::before { background: var(--cielo-500); border-radius: 0; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
   @media (width < 48rem) {
-    .hero-actions :global(.button) { flex: 1 1 100%; }
-  }
+    }
 
   /* Fichas: tarjetas con la hoja real */
   .sheet-grid {
