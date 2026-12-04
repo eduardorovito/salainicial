@@ -1,0 +1,323 @@
+---
+import Base from '../layouts/Base.astro';
+import CatIcon from '../components/CatIcon.astro';
+import { categories } from '../site.config.mjs';
+---
+
+<Base
+  title="Buscar recursos para educación inicial"
+  description="Busca fichas, planificaciones, juegos, actividades y cuentos para docentes de educación inicial."
+  noindex
+  ads={false}
+>
+  <div class="buscar container">
+    <header class="buscar-head">
+      <h1>Buscar en salainicial</h1>
+      <p>Escribe un tema, una letra o una actividad: fichas, planificaciones, juegos, cuentos y más.</p>
+    </header>
+
+    <form class="buscar-form" role="search" action="/buscar/" method="get" id="form">
+      <label class="visually-hidden" for="q">Buscar</label>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
+      </svg>
+      <input id="q" name="q" type="search" placeholder="Ej.: letra M, otoño, rondas, laberintos…" autocomplete="off" enterkeyhint="search" />
+      <button class="button" type="submit">Buscar</button>
+    </form>
+
+    <div class="filtros" id="filtros" hidden>
+      <div class="filtro" role="group" aria-label="Filtrar por sección">
+        <button type="button" class="chip-filtro" data-cat="" aria-pressed="true">Todo</button>
+        {categories.map((c) => <button type="button" class="chip-filtro" data-cat={c.id} aria-pressed="false">{c.nav}</button>)}
+      </div>
+      <div class="filtro" role="group" aria-label="Filtrar por edad">
+        <button type="button" class="chip-filtro chip-edad" data-edad="3" aria-pressed="false">3 años</button>
+        <button type="button" class="chip-filtro chip-edad" data-edad="4" aria-pressed="false">4 años</button>
+        <button type="button" class="chip-filtro chip-edad" data-edad="5" aria-pressed="false">5 años</button>
+      </div>
+    </div>
+
+    <p class="estado" id="estado" role="status" aria-live="polite"></p>
+    <div class="resource-list" id="resultados"></div>
+
+    <div class="vacio" id="vacio" hidden>
+      <h2>No encontramos coincidencias</h2>
+      <p>Prueba con una palabra más corta o explora por sección:</p>
+      <ul class="vacio-links">
+        {categories.map((c) => <li><a class="button button--quiet" href={`/${c.id}/`}>{c.nav}</a></li>)}
+      </ul>
+    </div>
+
+    <noscript><p class="estado">La búsqueda necesita JavaScript. Mientras tanto, explora desde el menú de secciones.</p></noscript>
+
+    <!-- Íconos por sección para las filas sin foto -->
+    <div hidden id="iconos">
+      {categories.map((c) => <template data-cat={c.id}><CatIcon cat={c.id} size={64} /></template>)}
+    </div>
+  </div>
+</Base>
+
+<script>
+  type Item = { t: string; d: string; c: string; cn: string; e: string[]; m: string; u: string; x: string };
+  const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+  const input = document.getElementById('q') as HTMLInputElement;
+  const form = document.getElementById('form') as HTMLFormElement;
+  const out = document.getElementById('resultados')!;
+  const estado = document.getElementById('estado')!;
+  const vacio = document.getElementById('vacio')!;
+  const filtros = document.getElementById('filtros')!;
+  const iconos = document.getElementById('iconos')!;
+
+  let items: (Item & { _t: string; _d: string; _x: string; _c: string })[] = [];
+  let cat = '';
+  const edades = new Set<string>();
+
+  const params = new URLSearchParams(location.search);
+  input.value = params.get('q') ?? '';
+  cat = params.get('seccion') ?? '';
+
+  function puntaje(it: (typeof items)[number], toks: string[], todos: boolean) {
+    let total = 0;
+    let hits = 0;
+    for (const k of toks) {
+      let p = 0;
+      if (k.length === 1) {
+        // Una sola letra ("letra m"): solo cuenta como palabra suelta, no dentro de otras palabras
+        const suelta = (f: string) => ` ${f.replace(/[^a-z0-9]+/g, ' ')} `.includes(` ${k} `);
+        if (suelta(it._t)) p += 10;
+        if (suelta(it._d)) p += 4;
+        if (suelta(it._x)) p += 1;
+      } else {
+        const ti = it._t.indexOf(k);
+        if (ti >= 0) p += ti === 0 || it._t[ti - 1] === ' ' ? 10 : 6;
+        if (it._d.includes(k)) p += 4;
+        if (it._c.includes(k)) p += 3;
+        if (it._x.includes(k)) p += 1;
+      }
+      if (p > 0) hits++;
+      total += p;
+    }
+    if (todos && hits < toks.length) return 0;
+    return hits === 0 ? 0 : total;
+  }
+
+  function fila(it: Item) {
+    const el = document.createElement('div');
+    el.className = 'resource-row';
+    el.dataset.cat = it.c;
+    const thumb = document.createElement('span');
+    thumb.className = 'resource-thumb resource-thumb--icon';
+    thumb.setAttribute('aria-hidden', 'true');
+    const tpl = iconos.querySelector<HTMLTemplateElement>(`template[data-cat="${it.c}"]`);
+    if (tpl) thumb.appendChild(tpl.content.cloneNode(true));
+    const body = document.createElement('div');
+    body.className = 'resource-body';
+    const lab = document.createElement('span');
+    lab.className = 'section-label';
+    lab.textContent = it.cn === 'Sección' ? 'Sección' : it.cn;
+    const h = document.createElement('h2');
+    h.className = 'title';
+    const a = document.createElement('a');
+    a.className = 'resource-link';
+    a.href = it.u;
+    a.textContent = it.t;
+    h.appendChild(a);
+    const p = document.createElement('p');
+    p.textContent = it.d;
+    body.append(lab, h, p);
+    if (it.e.length || it.m) {
+      const meta = document.createElement('span');
+      meta.className = 'meta';
+      for (const e of it.e) {
+        const c = document.createElement('span');
+        c.className = 'chip';
+        c.textContent = `${e} años`;
+        meta.appendChild(c);
+      }
+      if (it.m) {
+        const m = document.createElement('span');
+        m.textContent = it.m;
+        meta.appendChild(m);
+      }
+      body.appendChild(meta);
+    }
+    el.append(thumb, body);
+    return el;
+  }
+
+  function render() {
+    const q = input.value.trim();
+    const toks = norm(q).split(/[^a-z0-9ñ]+/).filter(Boolean);
+    const url = new URL(location.href);
+    q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
+    cat ? url.searchParams.set('seccion', cat) : url.searchParams.delete('seccion');
+    history.replaceState(null, '', url);
+
+    let base = items.filter((it) => (!cat || it.c === cat) && (edades.size === 0 || it.e.length === 0 || [...edades].every((e) => it.e.includes(e))));
+    let lista: typeof items;
+    let aproximado = false;
+    if (toks.length === 0) {
+      lista = cat || edades.size ? base.filter((it) => it.cn !== 'Sección') : [];
+    } else {
+      let sc = base.map((it) => ({ it, s: puntaje(it, toks, true) })).filter((r) => r.s > 0);
+      if (sc.length === 0 && toks.length > 1) {
+        sc = base.map((it) => ({ it, s: puntaje(it, toks, false) })).filter((r) => r.s > 0);
+        aproximado = sc.length > 0;
+      }
+      lista = sc.sort((a, b) => b.s - a.s).map((r) => r.it);
+    }
+    out.replaceChildren(...lista.slice(0, 40).map(fila));
+    const vacioAhora = lista.length === 0 && (toks.length > 0 || cat !== '' || edades.size > 0);
+    vacio.hidden = !vacioAhora;
+    estado.textContent =
+      toks.length === 0 && !cat && edades.size === 0
+        ? ''
+        : lista.length === 0
+          ? ''
+          : (aproximado ? 'Resultados parecidos: ' : '') + `${lista.length} ${lista.length === 1 ? 'resultado' : 'resultados'}${lista.length > 40 ? ' (se muestran 40)' : ''}`;
+  }
+
+  function marcar() {
+    document.querySelectorAll<HTMLButtonElement>('[data-cat]').forEach((b) => {
+      if (b.classList.contains('chip-filtro')) b.setAttribute('aria-pressed', String(b.dataset.cat === cat));
+    });
+    document.querySelectorAll<HTMLButtonElement>('[data-edad]').forEach((b) => b.setAttribute('aria-pressed', String(edades.has(b.dataset.edad!))));
+  }
+
+  filtros.addEventListener('click', (ev) => {
+    const b = (ev.target as HTMLElement).closest<HTMLButtonElement>('button');
+    if (!b) return;
+    if (b.dataset.edad) {
+      edades.has(b.dataset.edad) ? edades.delete(b.dataset.edad) : edades.add(b.dataset.edad);
+    } else if (b.dataset.cat !== undefined) {
+      cat = b.dataset.cat;
+    }
+    marcar();
+    render();
+  });
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    render();
+  });
+  input.addEventListener('input', render);
+
+  fetch('/buscar.json')
+    .then((r) => r.json())
+    .then((data: Item[]) => {
+      items = data.map((it) => ({ ...it, _t: norm(it.t), _d: norm(it.d), _x: norm(it.x), _c: norm(it.cn) }));
+      filtros.hidden = false;
+      marcar();
+      render();
+      if (!input.value) input.focus({ preventScroll: true });
+    })
+    .catch(() => {
+      estado.textContent = 'No pudimos cargar la búsqueda. Recarga la página e inténtalo de nuevo.';
+    });
+</script>
+
+<style>
+  .buscar {
+    padding-block: var(--space-6) var(--space-9);
+  }
+  .buscar-head {
+    max-width: 44rem;
+  }
+  .buscar-head p {
+    margin-top: var(--space-4);
+    font-size: var(--step-1);
+    line-height: 1.5;
+    color: var(--ink-2);
+  }
+  .buscar-form {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    max-width: 44rem;
+    margin-top: var(--space-6);
+    padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    background: var(--white);
+  }
+  .buscar-form:focus-within {
+    outline: 3px solid var(--cielo-500);
+    outline-offset: 2px;
+  }
+  .buscar-form svg {
+    flex: none;
+    color: var(--ink-2);
+  }
+  .buscar-form input {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    font-size: var(--step-0);
+    color: var(--ink);
+    outline: none;
+  }
+  .filtros {
+    display: grid;
+    gap: var(--space-4);
+    margin-top: var(--space-5);
+  }
+  .filtro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  .chip-filtro {
+    min-height: 44px;
+    padding-inline: var(--space-4);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--white);
+    color: var(--ink);
+    font: inherit;
+    font-size: var(--step--1);
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .chip-filtro:hover {
+    border-color: var(--ink);
+  }
+  .chip-filtro[aria-pressed='true'] {
+    background: var(--pizarra-700);
+    border-color: var(--pizarra-700);
+    color: var(--paper);
+  }
+  .estado {
+    margin-top: var(--space-5);
+    min-height: 1.5em;
+    font-weight: 700;
+    color: var(--ink-2);
+  }
+  .buscar :global(.resource-list) {
+    margin-top: var(--space-4);
+  }
+  .vacio {
+    margin-top: var(--space-6);
+  }
+  .vacio p {
+    color: var(--ink-2);
+  }
+  .vacio-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>

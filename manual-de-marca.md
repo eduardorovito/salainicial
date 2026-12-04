@@ -60,6 +60,7 @@ Ritmo vertical (de menor a mayor jerarquía):
 - **Tarjeta de ficha:** hoja real sobre panel teñido rotativo (Mandarina, Sol, Cielo, Lila) con leve inclinación que se endereza al pasar el cursor.
 - **Tarjeta de idea:** ícono de la sección en un cuadrado teñido de 3,75 rem, etiqueta, título y detalle.
 - **Banda de comunidad:** panel Lila 700 con texto blanco, botón Papel y tres figuras (círculo, cuadrado, triángulo).
+- **Buscador:** página `/buscar/` (sin indexar y sin anuncios) que filtra en el navegador el índice `/buscar.json`, generado al compilar con todos los recursos y secciones. Ícono en el menú y campo en la portada. Si se suma una sección o campo nuevo, el índice lo toma solo desde `src/pages/buscar.json.ts`.
 - **Anuncios** (`AdSlot`): siempre con espacio propio y rótulo; nunca pegados a un título.
 
 ## 6. Imágenes
