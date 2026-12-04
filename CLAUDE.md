@@ -22,7 +22,7 @@ Sitio de **recursos docentes para educación inicial** (para docentes con niños
 
 - **Astro 6.4.8**, sitio 100 % estático. Node local 22.16 (Astro 7 pide 22.23.4 o más: no actualizar sin revisar Node).
 - `~/.npm` tiene un problema de permisos: usar `export NPM_CONFIG_CACHE="$TMPDIR/npm-cache"` antes de `npm install` o `npx`.
-- `npm install` · `npm run dev` (servidor de desarrollo en el puerto 4321) · `npx astro build` (salida en `dist/`).
+- `npm install` · `npm run dev` (servidor de desarrollo en el puerto 4321) · `npx astro build` (páginas en `dist/client/`; el servidor en `dist/server/`).
 - Antes de publicar: compilar y revisar enlaces rotos (ver "Chequeo de enlaces" al final).
 
 ## Estructura
@@ -69,6 +69,14 @@ Reglas que más se rompen (detalle en el manual):
 - **IndexNow (aviso a Bing):** la clave está en `public/<clave>.txt`. Después de cada publicación, correr en el panel de terminal `npm run indexnow` (envía las URLs del sitemap; `202` es correcto) o `npm run indexnow -- <url>` para páginas puntuales. Dentro del sandbox falla porque Node no tiene salida a internet.
 - **Buscadores:** Search Console (propiedad de dominio verificada, sitemap enviado) y Bing Webmaster (importado desde Search Console) ya están configurados.
 
+## Asistente de planificación (`/asistente/`)
+
+- El sitio sigue siendo estático. Con el adaptador `@astrojs/vercel` (v10, la v11 pide Astro 7), solo `src/pages/api/planificar.ts` corre en servidor (`prerender = false`).
+- Flujo: la docente elige edad, tema y duración → `src/lib/asistente.ts` elige hasta 10 recursos del sitio relevantes → se llama a Claude (`claude-haiku-5-5`) con la lista → la respuesta se valida y se descartan los recursos que no estén en la lista. Si no hay recursos sobre el tema, no se llama a la IA.
+- Variables en Vercel (Settings → Environment Variables, Production): `ANTHROPIC_API_KEY` (obligatoria), `ASISTENTE_ACTIVO=no` (apaga el asistente), `ASISTENTE_MODELO` (opcional).
+- **Control de gasto:** tope real = límite mensual del espacio de trabajo en la consola de Anthropic. En el código: 6 pedidos por hora por IP y 400 por día (por instancia), máximo 1.400 tokens por respuesta, solo desde salainicial.com.
+- La página no se indexa y no lleva anuncios. Mientras no esté la clave, la página avisa que no está disponible: no promocionarla en portada ni menú hasta que funcione.
+
 ## Estado al 19 de noviembre de 2026
 
 **Publicado en producción:** rediseño moderno, 7 secciones y 37 recursos.
@@ -100,8 +108,8 @@ Reglas que más se rompen (detalle en el manual):
 
 ## Chequeo de enlaces
 
-Después de `npx astro build`:
+Después de `npx astro build` (las páginas están en `dist/client`):
 
 ```bash
-node -e "const fs=require('fs'),path=require('path');const files=[];(function w(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);fs.statSync(p).isDirectory()?w(p):p.endsWith('.html')&&files.push(p)}})('dist');let bad=0;for(const f of files){const h=fs.readFileSync(f,'utf8');for(const m of h.matchAll(/href=\"(\/[^\"#?]*)/g)){let u=decodeURI(m[1]);let t=path.join('dist',u);if(u.endsWith('/'))t=path.join(t,'index.html');if(!fs.existsSync(t)){bad++;console.log(f,'->',u)}}}console.log('páginas',files.length,'rotos',bad)"
+node -e "const fs=require('fs'),path=require('path');const files=[];(function w(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);fs.statSync(p).isDirectory()?w(p):p.endsWith('.html')&&files.push(p)}})('dist/client');let bad=0;for(const f of files){const h=fs.readFileSync(f,'utf8');for(const m of h.matchAll(/href=\"(\/[^\"#?]*)/g)){let u=decodeURI(m[1]);let t=path.join('dist/client',u);if(u.endsWith('/'))t=path.join(t,'index.html');if(!fs.existsSync(t)){bad++;console.log(f,'->',u)}}}console.log('páginas',files.length,'rotos',bad)"
 ```

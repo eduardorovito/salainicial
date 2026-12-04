@@ -1,0 +1,359 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Asistente de planificación para educación inicial"
+  description="Elige la edad, el tema y la duración y arma una propuesta de clase con los recursos de salainicial."
+  noindex
+  ads={false}
+>
+  <div class="asistente container">
+    <header class="asistente-head">
+      <h1>Asistente de planificación</h1>
+      <p>Elige la edad, el tema y el tiempo. Armamos una propuesta de clase con las fichas, juegos y planificaciones del sitio.</p>
+    </header>
+
+    <form class="asistente-form" id="form" novalidate>
+      <fieldset>
+        <legend>Edad del grupo</legend>
+        <div class="opciones">
+          {['3', '4', '5'].map((e, i) => (
+            <label class="opcion"><input type="radio" name="edad" value={e} checked={i === 1} /><span>{e} años</span></label>
+          ))}
+        </div>
+      </fieldset>
+
+      <div class="campo">
+        <label for="tema">Tema o idea</label>
+        <input id="tema" name="tema" type="text" maxlength="100" required placeholder="Ej.: las texturas, los colores, el otoño, las vocales" autocomplete="off" />
+      </div>
+
+      <fieldset>
+        <legend>Duración de la clase</legend>
+        <div class="opciones">
+          {[15, 25, 40].map((d, i) => (
+            <label class="opcion"><input type="radio" name="duracion" value={d} checked={i === 1} /><span>{d} minutos</span></label>
+          ))}
+        </div>
+      </fieldset>
+
+      <input class="trampa" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <button class="button" type="submit" id="enviar">Armar propuesta</button>
+    </form>
+
+    <p class="aviso" id="aviso" role="status" aria-live="polite" hidden></p>
+    <article class="propuesta" id="propuesta" hidden></article>
+
+    <p class="nota">
+      La propuesta se arma con recursos de salainicial y la genera una inteligencia artificial.
+      Revísala y adáptala a tu grupo antes de usarla.
+    </p>
+  </div>
+</Base>
+
+<script>
+  const form = document.getElementById('form') as HTMLFormElement;
+  const enviar = document.getElementById('enviar') as HTMLButtonElement;
+  const aviso = document.getElementById('aviso')!;
+  const salida = document.getElementById('propuesta')!;
+
+  const mensajes: Record<string, string> = {
+    'sin-recursos': 'Todavía no tenemos recursos sobre ese tema para esa edad. Prueba con otra palabra o explora las secciones del menú.',
+    limite: 'Hiciste varias propuestas seguidas. Espera un rato y vuelve a intentarlo.',
+    'no-disponible': 'El asistente no está disponible por ahora. Mientras tanto, usa el buscador del sitio.',
+    datos: 'Escribe un tema de al menos tres letras.',
+  };
+
+  const el = <K extends keyof HTMLElementTagNameMap>(tag: K, texto?: string, clase?: string) => {
+    const n = document.createElement(tag);
+    if (texto) n.textContent = texto;
+    if (clase) n.className = clase;
+    return n;
+  };
+  const enlace = (r: { titulo: string; url: string }) => {
+    const a = el('a', r.titulo);
+    a.href = r.url;
+    return a;
+  };
+
+  function mostrar(p: any, edad: string) {
+    salida.replaceChildren();
+    salida.append(el('h2', p.titulo));
+    salida.append(el('p', `Para ${edad} años`, 'propuesta-sub'));
+    if (p.proposito) salida.append(el('p', p.proposito, 'propuesta-lead'));
+
+    salida.append(el('h3', 'Secuencia'));
+    const ol = el('ol', undefined, 'pasos');
+    for (const s of p.secuencia) {
+      const li = el('li');
+      li.append(el('span', `${s.momento}${s.minutos ? ` · ${s.minutos} min` : ''}`, 'paso-momento'));
+      li.append(el('p', s.actividad));
+      if (s.recursos.length) {
+        const r = el('p', undefined, 'paso-recursos');
+        r.append('Recursos: ');
+        s.recursos.forEach((x: any, i: number) => {
+          if (i) r.append(', ');
+          r.append(enlace(x));
+        });
+        li.append(r);
+      }
+      ol.append(li);
+    }
+    salida.append(ol);
+
+    if (p.materiales.length) {
+      salida.append(el('h3', 'Materiales'));
+      const ul = el('ul');
+      p.materiales.forEach((m: string) => ul.append(el('li', m)));
+      salida.append(ul);
+    }
+    if (p.adaptaciones) {
+      salida.append(el('h3', 'Adaptaciones'));
+      salida.append(el('p', p.adaptaciones));
+    }
+    if (p.recursos_usados.length) {
+      salida.append(el('h3', 'Recursos del sitio'));
+      const ul = el('ul');
+      p.recursos_usados.forEach((r: any) => {
+        const li = el('li');
+        li.append(enlace(r));
+        ul.append(li);
+      });
+      salida.append(ul);
+    }
+    const imprimir = el('button', 'Imprimir propuesta', 'button button--quiet imprimir');
+    imprimir.type = 'button';
+    imprimir.addEventListener('click', () => window.print());
+    salida.append(imprimir);
+    salida.hidden = false;
+    salida.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const datos = new FormData(form);
+    const edad = String(datos.get('edad'));
+    const tema = String(datos.get('tema') ?? '').trim();
+    aviso.hidden = true;
+    if (tema.length < 3) {
+      aviso.textContent = mensajes.datos;
+      aviso.hidden = false;
+      return;
+    }
+    enviar.disabled = true;
+    enviar.textContent = 'Armando la propuesta…';
+    salida.hidden = true;
+    try {
+      const r = await fetch('/api/planificar/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ edad, tema, duracion: Number(datos.get('duracion')), web: datos.get('web') }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.propuesta) mostrar(j.propuesta, edad);
+      else {
+        aviso.textContent = mensajes[j.error] ?? 'No pudimos armar la propuesta. Inténtalo de nuevo en un momento.';
+        aviso.hidden = false;
+      }
+    } catch {
+      aviso.textContent = 'No pudimos conectar. Revisa tu conexión e inténtalo de nuevo.';
+      aviso.hidden = false;
+    } finally {
+      enviar.disabled = false;
+      enviar.textContent = 'Armar propuesta';
+    }
+  });
+</script>
+
+<style>
+  .asistente {
+    padding-block: var(--space-6) var(--space-9);
+  }
+  .asistente-head {
+    max-width: 44rem;
+  }
+  .asistente-head p {
+    margin-top: var(--space-4);
+    font-size: var(--step-1);
+    line-height: 1.5;
+    color: var(--ink-2);
+  }
+  .asistente-form {
+    display: grid;
+    gap: var(--space-6);
+    max-width: 44rem;
+    margin-top: var(--space-6);
+    padding: var(--space-6);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--white);
+  }
+  fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  legend,
+  .campo label {
+    padding: 0;
+    margin-bottom: var(--space-3);
+    font-weight: 700;
+  }
+  .campo label {
+    display: block;
+  }
+  .campo input {
+    width: 100%;
+    min-height: 48px;
+    padding-inline: var(--space-4);
+    border: 2px solid var(--ink);
+    border-radius: var(--radius-sm);
+    font: inherit;
+    color: var(--ink);
+    background: var(--white);
+  }
+  .campo input:focus-visible {
+    outline: 3px solid var(--cielo-500);
+    outline-offset: 2px;
+  }
+  .opciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  .opcion {
+    position: relative;
+  }
+  .opcion input {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    cursor: pointer;
+  }
+  .opcion span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: var(--space-5);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--white);
+    font-weight: 700;
+    font-size: var(--step--1);
+  }
+  .opcion input:checked + span {
+    background: var(--pizarra-700);
+    border-color: var(--pizarra-700);
+    color: var(--paper);
+  }
+  .opcion input:focus-visible + span {
+    outline: 3px solid var(--cielo-500);
+    outline-offset: 2px;
+  }
+  .trampa {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .asistente-form .button {
+    justify-self: start;
+  }
+  .asistente-form .button:disabled {
+    opacity: 0.7;
+    cursor: progress;
+  }
+  .aviso {
+    max-width: 44rem;
+    margin-top: var(--space-5);
+    padding: var(--space-4) var(--space-5);
+    border-radius: var(--radius-sm);
+    background: var(--paper-2);
+    font-weight: 700;
+  }
+  .propuesta {
+    max-width: 44rem;
+    margin-top: var(--space-7);
+    padding: var(--space-6);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--white);
+  }
+  .propuesta :global(h2) {
+    font-size: var(--step-2);
+  }
+  .propuesta :global(h3) {
+    margin-top: var(--space-6);
+    font-size: var(--step-1);
+  }
+  .propuesta :global(.propuesta-sub) {
+    margin-top: var(--space-2);
+    color: var(--ink-2);
+    font-weight: 700;
+  }
+  .propuesta :global(.propuesta-lead) {
+    margin-top: var(--space-4);
+    font-size: var(--step-1);
+    line-height: 1.5;
+  }
+  .propuesta :global(.pasos) {
+    display: grid;
+    gap: var(--space-5);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .propuesta :global(.pasos li) {
+    padding: var(--space-4) var(--space-5);
+    border-radius: var(--radius-sm);
+    background: var(--paper);
+  }
+  .propuesta :global(.paso-momento) {
+    font-weight: 700;
+    color: var(--pizarra-700);
+  }
+  .propuesta :global(.pasos p) {
+    margin-top: var(--space-2);
+    line-height: 1.6;
+  }
+  .propuesta :global(.paso-recursos) {
+    font-size: var(--step--1);
+  }
+  .propuesta :global(ul) {
+    margin: var(--space-3) 0 0;
+    padding-inline-start: 1.25em;
+  }
+  .propuesta :global(li + li) {
+    margin-top: var(--space-2);
+  }
+  .propuesta :global(a) {
+    color: var(--accent-ink);
+    font-weight: 700;
+  }
+  .propuesta :global(.imprimir) {
+    margin-top: var(--space-6);
+  }
+  .nota {
+    max-width: 44rem;
+    margin-top: var(--space-6);
+    font-size: var(--step--1);
+    color: var(--ink-2);
+  }
+  @media print {
+    .asistente-head,
+    .asistente-form,
+    .aviso,
+    .nota,
+    :global(.imprimir) {
+      display: none;
+    }
+    .propuesta {
+      border: 0;
+      padding: 0;
+      margin: 0;
+    }
+  }
+</style>
