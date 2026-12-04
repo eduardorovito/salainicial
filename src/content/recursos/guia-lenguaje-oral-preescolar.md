@@ -1,10 +1,12 @@
 ---
 title: 'Lenguaje oral en preescolar: propuestas por edad'
-description: 'Guía para docentes con juegos para describir, escuchar rimas, reconocer sílabas y conversar a partir de cuentos en grupos de 3 a 5 años.'
+description: 'Guía de lenguaje oral para docentes con grupos de 3 a 5 años. Incluye una conversación de cinco minutos, ejemplos por edad y juegos para el aula.'
 category: blog
 edades: ['3', '4', '5']
 duration: '6 minutos de lectura'
 published: 2026-11-20
+updated: 2026-12-04
+draft: false
 ---
 
 Para elegir una propuesta, observa qué hace el grupo durante un momento cotidiano. Si necesita oportunidades para explicar sus ideas, prueba un juego de pistas. Si ya disfruta repitiendo palabras, explora cómo empiezan o terminan. También puedes empezar por un cuento y volver a leer una escena al día siguiente.
@@ -25,6 +27,29 @@ Para elegir una propuesta, observa qué hace el grupo durante un momento cotidia
 
 No todas las familias usan las mismas palabras para un objeto. Puedes nombrar las variantes con el grupo y acordar cuáles sirven para cada juego sonoro. Reconoce la participación con gestos, señas, dibujos y las lenguas que usan en casa.
 
+## Una conversación de cinco minutos al ordenar el aula
+
+Prueba este guion con tres o cuatro niñas y niños cuando quieras escuchar cómo toman y retoman una idea. Al terminar una actividad de pintura, reúne tres pinceles limpios y dos recipientes de plástico con bocas de distinto ancho. El grupo va a elegir dónde guardarlos para poder sacarlos con facilidad en la próxima actividad.
+
+1. **Plantea la decisión.** Pon ambos recipientes al alcance y pregunta «¿Dónde guardamos estos pinceles para encontrarlos y sacarlos mañana?». Espera unos segundos. Si alguien señala, puedes decir «Estás señalando este. Probemos qué pasa».
+2. **Retoma su idea y agrega una palabra.** Si alguien dice «Aquí entran todos», responde «En la boca más ancha entran los tres. ¿Qué pasa cuando intentas sacar uno?». Deja que pruebe y muestre lo que encontró.
+3. **Invita a responder a otra persona.** «Ya vimos que aquí sale uno con facilidad. ¿Qué viste tú al probar el otro recipiente?». Acuerden cuál van a usar y dejen los pinceles donde eligieron.
+
+Si alguien ocupa la mayor parte de la charla, dale una tarea breve, como sostener uno de los recipientes. Invita a otra persona a mostrar su elección y espera antes de ofrecer una respuesta.
+
+### Cómo acompañar la misma conversación a los 3, 4 y 5 años
+
+- **3 años.** Ofrece un solo pincel al principio. Acerca los recipientes y pregunta «¿En este o en este?». Acepta que lo coloque o señale dónde va. Describe su elección en una frase y deja que otro niño pruebe.
+- **4 años.** Pide que muestre o cuente qué le resultó más fácil. Si dice «Aquí sale», puedes ampliar «Sale más fácil por la boca ancha». Invita a otra persona a probar si le ocurre lo mismo.
+- **5 años.** Invita a comparar los dos recipientes y a explicar qué prueba apoya su elección. «Primero elegiste este. Después de sacar los pinceles, ¿qué piensas?». Si alguien propone un criterio distinto, como dejarlos a la vista, hagan una segunda prueba.
+
+### Un registro de una línea para elegir qué hacer mañana
+
+Anota **qué hizo o dijo, qué apoyo tuvo y qué ofrecerás después**. Ejemplo ficticio: «Guardó un pincel al elegir entre dos recipientes. Le acerqué ambos y esperé. Mañana le pediré que le muestre dónde quedaron a una compañera». Si ya retoma una idea de otra persona, puedes probar una decisión nueva, como dónde dejar los paños húmedos. Para comparar observaciones en distintos momentos, consulta el [modelo de registro de observación](/blog/registro-de-observacion-nivel-inicial/).
+
+## Fuentes y lecturas complementarias
+
 - [Programa de preescolar de la SEP, México](https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf)
 - [Currículo de Educación Infantil de España, área de comunicación](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/comunicacion/criterios-evaluacion-segundo-ciclo.html)
 - [Guía del Institute of Education Sciences sobre lenguaje y lectura compartida](https://ies.ed.gov/ncee/wwc/practiceguide/30)
+- [Cuentos y lecturas, del Ministerio de Educación, en Educ.ar](https://www.educ.ar/recursos/90240/cuentos-y-lecturas), propuestas de lectura literaria para nivel inicial.
