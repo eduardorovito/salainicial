@@ -42,7 +42,7 @@ const tarjetasDeSeccion = [
     name: 'Proyectos docentes',
     short: 'Proyectos de aula compartidos en la comunidad',
     href: '/comunidad/aportes/?tipo=proyecto',
-    foto: 'proyectos-materiales' as const,
+    foto: 'origami' as const,
   },
 ];
 const fotoPrincipal = 'portada-bloques';
@@ -392,38 +392,52 @@ const jsonLd = {
       grid-row: 1 / span 2;
     }
   }
+  /* Tarjeta: foto a pleno, degradé oscuro abajo y título blanco encima. El color de la sección queda en la barrita. */
   .bento-card {
+    position: relative;
+    isolation: isolate;
     display: flex;
-    flex-direction: column;
+    align-items: flex-end;
     height: 100%;
+    aspect-ratio: 1;
     overflow: hidden;
     border-radius: var(--radius-lg);
-    background: var(--cat-deep);
-    color: var(--on-cat-deep);
+    background: var(--ink);
+    color: var(--white);
     text-decoration: none;
     transition:
       transform 200ms var(--ease-out),
       box-shadow 200ms var(--ease-out);
+  }
+  .bento-item--big .bento-card {
+    aspect-ratio: 16 / 9;
+  }
+  @media (min-width: 48rem) {
+    .bento-card {
+      aspect-ratio: 4 / 3;
+    }
+  }
+  @media (min-width: 60rem) {
+    .bento-item--big .bento-card {
+      aspect-ratio: auto;
+      min-height: 22rem;
+    }
   }
   .bento-card:hover {
     transform: translateY(-3px);
     box-shadow: var(--shadow);
   }
   .bento-photo {
-    position: relative;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
     display: block;
-    overflow: hidden;
-    aspect-ratio: 16 / 10;
   }
-  .bento-item--big .bento-photo {
-    aspect-ratio: 16 / 9;
-  }
-  @media (min-width: 60rem) {
-    .bento-item--big .bento-photo {
-      aspect-ratio: auto;
-      flex: 1;
-      min-height: 15rem;
-    }
+  .bento-photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(15, 20, 30, 0.82) 0%, rgba(15, 20, 30, 0.45) 42%, rgba(15, 20, 30, 0) 72%);
   }
   .bento-photo :global(img) {
     position: absolute;
@@ -439,8 +453,16 @@ const jsonLd = {
   .bento-body {
     display: grid;
     gap: var(--space-1);
-    padding: var(--space-4) var(--space-4) var(--space-5);
+    padding: var(--space-4);
     justify-items: start;
+  }
+  .bento-body::before {
+    content: '';
+    inline-size: 2rem;
+    block-size: 5px;
+    margin-bottom: var(--space-1);
+    border-radius: 999px;
+    background: var(--cat);
   }
   @media (min-width: 48rem) {
     .bento-body {
@@ -452,12 +474,14 @@ const jsonLd = {
     font-weight: 600;
     font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.35rem);
     line-height: 1.25;
+    color: var(--white);
   }
   .bento-item--big .bento-name {
     font-size: var(--step-2);
   }
   .bento-short {
     font-size: var(--step--1);
+    color: rgba(255, 255, 255, 0.92);
   }
   @media (max-width: 40rem) {
     .bento-item:not(.bento-item--big) .bento-short {
