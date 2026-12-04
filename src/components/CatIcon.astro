@@ -71,6 +71,16 @@ const { cat, size = 48 } = Astro.props;
     )
   }
   {
+    cat === 'artistas' && (
+      <g>
+        <path d="M24 7C14 7 7 14 7 23c0 9 7 18 17 18 3 0 4-2 3-4-1-3 1-5 4-5h5c4 0 5-3 5-6C41 14 34 7 24 7z" />
+        <circle cx="16" cy="22" r="2.4" fill="var(--cat)" />
+        <circle cx="22" cy="15" r="2.4" fill="var(--cat)" />
+        <circle cx="31" cy="16.5" r="2.4" fill="var(--cat)" />
+      </g>
+    )
+  }
+  {
     cat === 'blog' && (
       <g>
         <path d="M13 19h22c0 11.5-4 22-11 22S13 30.5 13 19z" />

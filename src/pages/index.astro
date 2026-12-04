@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import AdSlot from '../components/AdSlot.astro';
+import CatIcon from '../components/CatIcon.astro';
 import ResourceRow from '../components/ResourceRow.astro';
 import Foto from '../components/Foto.astro';
 import { sheets } from '../components/sheets';
@@ -36,6 +37,7 @@ const tarjetasDeSeccion = [
     ...categoria,
     href: `/${categoria.id}/`,
     foto: fotosDeTarjeta[categoria.id] ?? fotoDeRecurso(categoria.id),
+    total: recursos.filter((r) => r.data.category === categoria.id).length,
   })),
   {
     id: 'proyectos',
@@ -43,6 +45,7 @@ const tarjetasDeSeccion = [
     short: 'Proyectos de aula compartidos en la comunidad',
     href: '/comunidad/aportes/?tipo=proyecto',
     foto: 'origami' as const,
+    total: 0,
   },
 ];
 const fotoPrincipal = 'portada-bloques';
@@ -59,22 +62,30 @@ const jsonLd = {
 ---
 
 <Base jsonLd={jsonLd} ogImage="/og/inicio.jpg">
-  <section class="hero container" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <h1 id="hero-title">Recursos para docentes de <span class="accent">educación inicial</span></h1>
-      <p class="hero-lead">Fichas, juegos y planificaciones gratis para docentes con niños de 3 a 5 años.</p>
-      <a class="button hero-action" href="/fichas/">Ver fichas para imprimir</a>
-    </div>
-
-  <nav class="ages" aria-labelledby="ages-title">
-    <p id="ages-title">Busca por edad</p>
-    <ul>
-      {['3', '4', '5'].map((edad) => <li><a href={urlEdad(edad)}>{edad} años</a></li>)}
-    </ul>
-  </nav>
-
+  <section class="hero" aria-labelledby="hero-title">
     <div class="hero-media">
-      <Foto id={fotoPrincipal} class="hero-photo" sizes="(min-width: 78rem) 43rem, (min-width: 60rem) 56vw, calc(100vw - 2rem)" widths={[480, 800, 1200, 1600, 1800]} eager />
+      <Foto id={fotoPrincipal} class="hero-photo" sizes="100vw" widths={[800, 1200, 1600, 1800]} eager />
+    </div>
+    <div class="hero-inner container">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">
+          <span class="shapes" aria-hidden="true"><i></i><i></i><i></i></span>
+          Recursos gratis para el aula
+        </p>
+        <h1 id="hero-title">Recursos para docentes de <span class="accent">educación inicial</span></h1>
+        <p class="hero-lead">Fichas, juegos y planificaciones gratis para docentes con niños de 3 a 5 años.</p>
+        <div class="hero-actions">
+          <a class="button hero-action" href="/fichas/">Ver fichas para imprimir</a>
+          <a class="button button--quiet" href="/planificaciones/">Ver planificaciones</a>
+        </div>
+      </div>
+
+      <nav class="ages" aria-labelledby="ages-title">
+        <p id="ages-title">Busca por edad</p>
+        <ul>
+          {['3', '4', '5'].map((edad) => <li><a href={urlEdad(edad)} data-edad={edad}>{edad} años</a></li>)}
+        </ul>
+      </nav>
     </div>
   </section>
 
@@ -121,6 +132,7 @@ const jsonLd = {
         {destacados.map(({ recurso, accion }) => (
           <li>
             <a class="idea-card" href={urlDe(recurso)} data-cat={recurso.data.category}>
+              <span class="idea-icon"><CatIcon cat={recurso.data.category} size={36} /></span>
               <span class="section-label">{accion}</span>
               <h3>{recurso.data.title}</h3>
               <span class="idea-detail">{recurso.data.duration} <span aria-hidden="true">→</span></span>
@@ -145,6 +157,8 @@ const jsonLd = {
         tarjetasDeSeccion.map((c, i) => (
           <li class:list={['bento-item', { 'bento-item--big': i === 0 }]}>
             <a class="bento-card" href={c.href} data-cat={c.id}>
+              {c.total > 0 && <span class="bento-count">{c.total} {c.total === 1 ? 'recurso' : 'recursos'}</span>}
+              <span class="bento-arrow" aria-hidden="true">→</span>
               <span class="bento-photo">
                 <Foto
                   id={c.foto}
@@ -161,6 +175,21 @@ const jsonLd = {
         ))
       }
     </ul>
+  </section>
+
+  <section class="community-band container" aria-labelledby="comunidad-title">
+    <div class="community-band-inner">
+      <div class="community-band-copy">
+        <p class="community-band-eyebrow">Comunidad docente</p>
+        <h2 id="comunidad-title">Forma parte de la comunidad</h2>
+        <p>Comparte tus proyectos de aula, descubre ideas de otras docentes y ayuda a que la biblioteca de recursos siga creciendo.</p>
+        <div class="community-band-actions">
+          <a class="button community-band-main" href="/comunidad/">Conocer la comunidad</a>
+          <a class="community-band-link" href="/comunidad/aportes/">Ver aportes docentes <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="community-band-art" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
   </section>
 
   <section class="section container latest" aria-labelledby="new-title">
@@ -204,52 +233,118 @@ const jsonLd = {
 </script>
 
 <style>
-  /* Portada */
+  /* Portada: foto de punta a punta con velo crema donde va el texto */
   .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    margin-top: var(--space-2);
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    background: var(--paper);
+  }
+  .hero-media {
+    position: relative;
+    aspect-ratio: 4 / 3;
+  }
+  .hero-media :global(.hero-photo) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-media::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(255, 248, 236, 0) 40%, var(--paper) 100%);
+  }
+  .hero-inner {
     display: grid;
     gap: var(--space-6);
-    padding-top: var(--space-7);
+    padding-block: var(--space-2) var(--space-7);
   }
   @media (min-width: 60rem) {
-    .hero {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
-      align-items: center;
-      gap: var(--space-7);
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      aspect-ratio: auto;
+    }
+    .hero-media :global(.hero-photo) {
+      object-position: 72% 40%;
+    }
+    .hero-media::after {
+      background: linear-gradient(
+        90deg,
+        var(--paper) 0%,
+        rgba(255, 248, 236, 0.96) 30%,
+        rgba(255, 248, 236, 0.72) 46%,
+        rgba(255, 248, 236, 0) 68%
+      );
+    }
+    .hero-inner {
+      min-height: clamp(32rem, 66vh, 40rem);
+      align-content: center;
+      padding-block: var(--space-8);
     }
   }
+  .hero-copy {
+    max-width: 35rem;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: 0.45em 1em 0.45em 0.8em;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.85);
+    color: var(--pizarra-700);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .shapes {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+  }
+  .shapes i {
+    display: block;
+    inline-size: 0.6rem;
+    block-size: 0.6rem;
+  }
+  .shapes i:nth-child(1) { background: var(--mandarina-500); border-radius: 50%; }
+  .shapes i:nth-child(2) { background: var(--sol-500); border-radius: 2px; }
+  .shapes i:nth-child(3) { background: var(--cielo-500); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
   .hero h1 {
-    font-size: clamp(2.25rem, 1.5rem + 2.75vw, 3.5rem);
-    line-height: 1.1;
+    margin-top: var(--space-5);
+    font-size: clamp(2.4rem, 1.6rem + 3vw, 3.9rem);
+    line-height: 1.08;
     text-wrap: balance;
   }
   .accent {
     color: var(--accent-ink);
   }
   .hero-lead {
-    margin-top: var(--space-4);
+    margin-top: var(--space-5);
     font-size: var(--step-1);
-    line-height: 1.5;
+    line-height: 1.55;
     color: var(--ink-2);
     max-width: 36ch;
   }
-  .hero-action {
-    margin-top: var(--space-5);
-  }
-  .hero-media :global(.hero-photo) {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-    border-radius: var(--radius-lg);
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
   }
 
   .ages {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0 var(--space-4);
-    margin-top: var(--space-5);
+    gap: var(--space-3) var(--space-4);
     color: var(--ink-2);
     font-size: var(--step--1);
     font-weight: 700;
@@ -257,7 +352,7 @@ const jsonLd = {
   .ages ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 0 var(--space-4);
+    gap: var(--space-2);
     list-style: none;
     margin: 0;
     padding: 0;
@@ -265,22 +360,36 @@ const jsonLd = {
   .ages a {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
     min-height: 44px;
-    text-underline-offset: 0.2em;
+    min-inline-size: 44px;
+    padding-inline: var(--space-4);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--white);
+    color: var(--ink);
+    text-decoration: none;
+    transition:
+      border-color 160ms var(--ease-out),
+      transform 160ms var(--ease-out);
   }
-
-  /* Put the age shortcuts before the photograph on phones. */
-  .hero > .ages { margin-top: 0; }
-  .hero > .ages a { min-width: 44px; justify-content: center; }
-  @media (min-width: 60rem) {
-    .hero > .ages { grid-row: 2; grid-column: 1 / -1; }
-    .hero-media { grid-column: 2; grid-row: 1; }
+  .ages a:hover {
+    border-color: var(--ink);
+    transform: translateY(-2px);
   }
+  .ages a::before {
+    content: '';
+    inline-size: 0.7rem;
+    block-size: 0.7rem;
+    flex: none;
+    background: var(--mandarina-500);
+    border-radius: 50%;
+  }
+  .ages a[data-edad='4']::before { background: var(--sol-500); border-radius: 2px; }
+  .ages a[data-edad='5']::before { background: var(--cielo-500); border-radius: 0; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
   @media (width < 48rem) {
-    .hero { padding-top: var(--space-5); gap: var(--space-4); }
-    .hero-action { margin-top: var(--space-4); }
-    .hero > .ages { gap: 0 0.75rem; }
-    .hero > .ages ul { gap: 0 0.75rem; }
+    .hero-actions :global(.button) { flex: 1 1 100%; }
   }
 
   /* Fichas: tarjetas con la hoja real */
@@ -300,16 +409,32 @@ const jsonLd = {
   }
   .sheet-card {
     display: grid;
-    gap: var(--space-3);
+    align-content: start;
+    height: 100%;
+    gap: var(--space-4);
+    padding: var(--space-3) var(--space-3) var(--space-5);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--white);
     color: var(--ink);
     text-decoration: none;
+    transition:
+      transform 200ms var(--ease-out),
+      box-shadow 200ms var(--ease-out);
   }
+  .sheet-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+  }
+  .sheet-grid > li:nth-child(4n + 1) { --tint: var(--mandarina-500); --tilt: -2deg; }
+  .sheet-grid > li:nth-child(4n + 2) { --tint: var(--sol-500); --tilt: 1.5deg; }
+  .sheet-grid > li:nth-child(4n + 3) { --tint: var(--cielo-500); --tilt: -1.5deg; }
+  .sheet-grid > li:nth-child(4n) { --tint: var(--lila-500); --tilt: 2deg; }
   .sheet-thumb {
     display: block;
-    padding: clamp(0.75rem, 2.5vw, 1.25rem);
-    border-radius: var(--radius);
-    background: var(--paper-2);
-    transition: background-color 200ms var(--ease-out);
+    padding: clamp(1.25rem, 4vw, 2rem) clamp(1.5rem, 5vw, 2.5rem);
+    border-radius: calc(var(--radius) - 8px);
+    background: color-mix(in srgb, var(--tint, var(--sol-500)) 22%, var(--paper));
   }
   .sheet-thumb :global(svg) {
     display: block;
@@ -317,40 +442,67 @@ const jsonLd = {
     height: auto;
     border-radius: 4px;
     box-shadow: var(--shadow-sm);
+    transform: rotate(var(--tilt, 0deg));
     transition:
       transform 220ms var(--ease-out),
       box-shadow 220ms var(--ease-out);
   }
+  .sheet-card:hover .sheet-thumb :global(svg) {
+    transform: rotate(0deg) translateY(-4px) scale(1.02);
+    box-shadow: var(--shadow);
+  }
+  .sheet-name,
+  .sheet-meta {
+    padding-inline: var(--space-3);
+  }
   .ideas-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-    gap: var(--space-4);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: var(--space-5);
     padding: 0;
     list-style: none;
+  }
+  @media (min-width: 64rem) {
+    .ideas-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
   }
   .idea-card {
     display: grid;
     align-content: start;
-    gap: var(--space-2);
+    justify-items: start;
     height: 100%;
-    padding: var(--space-5);
+    padding: var(--space-5) var(--space-5) var(--space-6);
     border: 1px solid var(--line);
     border-radius: var(--radius);
     background: var(--white);
     color: var(--ink);
     text-decoration: none;
+    transition:
+      transform 200ms var(--ease-out),
+      box-shadow 200ms var(--ease-out);
+  }
+  .idea-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+  }
+  .idea-icon {
+    display: grid;
+    place-items: center;
+    inline-size: 3.75rem;
+    block-size: 3.75rem;
+    margin-bottom: var(--space-5);
+    border-radius: 18px;
+    background: color-mix(in srgb, var(--cat) 24%, var(--paper));
+    color: var(--cat-deep);
+  }
+  .idea-card .section-label {
+    margin-bottom: var(--space-3);
   }
   .idea-card:hover h3 { text-decoration: underline; }
   .idea-card h3 { font-size: var(--step-1); line-height: 1.3; }
-  .idea-detail { font-size: var(--step--1); color: var(--ink-2); }
+  .idea-detail { margin-top: var(--space-4); font-size: var(--step--1); color: var(--ink-2); }
   .idea-detail span { margin-inline-start: var(--space-1); }
-  .sheet-card:hover .sheet-thumb {
-    background: var(--sol-500);
-  }
-  .sheet-card:hover .sheet-thumb :global(svg) {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow);
-  }
   .sheet-name {
     font-family: var(--font-display);
     font-weight: 600;
@@ -427,6 +579,49 @@ const jsonLd = {
     transform: translateY(-3px);
     box-shadow: var(--shadow);
   }
+  .bento-count {
+    position: absolute;
+    inset-block-start: var(--space-4);
+    inset-inline-start: var(--space-4);
+    z-index: 1;
+    padding: 0.35em 0.8em;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--ink);
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .bento-arrow {
+    position: absolute;
+    inset-block-start: var(--space-4);
+    inset-inline-end: var(--space-4);
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    inline-size: 2.5rem;
+    block-size: 2.5rem;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--ink);
+    font-weight: 700;
+    opacity: 0;
+    transform: translate(-6px, 6px);
+    transition:
+      opacity 200ms var(--ease-out),
+      transform 200ms var(--ease-out);
+  }
+  .bento-card:hover .bento-arrow,
+  .bento-card:focus-visible .bento-arrow {
+    opacity: 1;
+    transform: none;
+  }
+  @media (hover: none) {
+    .bento-arrow {
+      opacity: 1;
+      transform: none;
+    }
+  }
   .bento-photo {
     position: absolute;
     inset: 0;
@@ -480,13 +675,126 @@ const jsonLd = {
     font-size: var(--step-2);
   }
   .bento-short {
+    margin-top: var(--space-1);
     font-size: var(--step--1);
+    line-height: 1.45;
     color: rgba(255, 255, 255, 0.92);
   }
   @media (max-width: 40rem) {
     .bento-item:not(.bento-item--big) .bento-short {
       display: none;
     }
+  }
+
+  /* Banda que invita a la comunidad */
+  .community-band {
+    margin-top: var(--space-9);
+  }
+  .community-band-inner {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: center;
+    overflow: hidden;
+    padding: var(--space-7) var(--space-5);
+    border-radius: var(--radius-lg);
+    background: var(--lila-700);
+    color: var(--white);
+  }
+  @media (min-width: 48rem) {
+    .community-band-inner {
+      grid-template-columns: minmax(0, 1fr) 16rem;
+      gap: var(--space-7);
+      padding: var(--space-8) var(--space-8);
+    }
+  }
+  .community-band-copy {
+    max-width: 38rem;
+  }
+  .community-band-eyebrow {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.85);
+  }
+  .community-band h2 {
+    margin-top: var(--space-3);
+    font-size: var(--step-3);
+    line-height: 1.15;
+    color: var(--white);
+  }
+  .community-band-copy > p:not(.community-band-eyebrow) {
+    margin-top: var(--space-4);
+    font-size: var(--step-1);
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.94);
+  }
+  .community-band-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-4) var(--space-5);
+    margin-top: var(--space-6);
+  }
+  .community-band .community-band-main {
+    background: var(--paper);
+    border-color: var(--paper);
+    color: var(--ink);
+  }
+  .community-band .community-band-main:hover {
+    background: var(--white);
+    color: var(--ink);
+  }
+  .community-band-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--white);
+    font-weight: 700;
+    text-underline-offset: 0.25em;
+  }
+  .community-band-link:hover {
+    color: var(--white);
+  }
+  .community-band-art {
+    position: relative;
+    display: none;
+    block-size: 12rem;
+  }
+  @media (min-width: 48rem) {
+    .community-band-art {
+      display: block;
+    }
+  }
+  .community-band-art i {
+    position: absolute;
+    display: block;
+  }
+  .community-band-art i:nth-child(1) {
+    inset-block-start: 0;
+    inset-inline-start: 1rem;
+    inline-size: 7rem;
+    block-size: 7rem;
+    border-radius: 50%;
+    background: var(--mandarina-500);
+  }
+  .community-band-art i:nth-child(2) {
+    inset-block-end: 0;
+    inset-inline-start: 0;
+    inline-size: 5.5rem;
+    block-size: 5.5rem;
+    border-radius: 14px;
+    background: var(--sol-500);
+    transform: rotate(-10deg);
+  }
+  .community-band-art i:nth-child(3) {
+    inset-block-end: 0.5rem;
+    inset-inline-end: 0;
+    inline-size: 7.5rem;
+    block-size: 6.5rem;
+    background: var(--cielo-500);
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
   }
 
   /* Últimos recursos + próxima fecha */

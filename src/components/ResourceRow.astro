@@ -1,5 +1,6 @@
 ---
 import Foto from './Foto.astro';
+import CatIcon from './CatIcon.astro';
 import type { FotoId } from '../data/fotos';
 import { urlDe, categoriaDe, type Recurso } from '../lib/recursos';
 
@@ -14,12 +15,18 @@ const { title, description, edades, duration, category } = recurso.data;
 const Heading = `h${level}` as 'h2' | 'h3';
 ---
 
-<div class:list={['resource-row', { 'resource-row--text': !foto }]} data-cat={category}>
-  {foto && (
-    <span class="resource-thumb has-photo" aria-hidden="true">
-      <Foto id={foto} sizes="(min-width: 48rem) 11rem, 100vw" widths={[320, 640, 960]} />
-    </span>
-  )}
+<div class="resource-row" data-cat={category}>
+  {
+    foto ? (
+      <span class="resource-thumb has-photo" aria-hidden="true">
+        <Foto id={foto} sizes="(min-width: 48rem) 11rem, 100vw" widths={[320, 640, 960]} />
+      </span>
+    ) : (
+      <span class="resource-thumb resource-thumb--icon" aria-hidden="true">
+        <CatIcon cat={category} size={64} />
+      </span>
+    )
+  }
   <div class="resource-body">
     {showCategory && <span class="section-label">{categoriaDe(category).name}</span>}
     <Heading class="title"><a class="resource-link" href={urlDe(recurso)}>{title}</a></Heading>
