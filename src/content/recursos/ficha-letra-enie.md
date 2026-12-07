@@ -4,38 +4,30 @@ description: 'Ficha de la letra Ñ para docentes con niños de 4 y 5 años: repa
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'Ñ'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra Ñ. Tiene la Ñ y la ñ grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las Ñ entre otras letras y un recuadro para dibujar algo que empiece con Ñ. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la Ñ mayúscula y la ñ minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con Ñ
+## Palabras y sonidos
 
-Ñandú, ñoquis y ñu. Pregunta al grupo: ¿alguien tiene un nombre que empiece con Ñ? ¿Y algún familiar, una mascota o un personaje?
+**Ñandú**, **ñoquis** y **ñu** tienen Ñ al comienzo. También aparece en medio de palabras más conocidas como **niño**, **moño** y **araña**. La rayita que distingue Ñ de N se llama virgulilla.
 
-## Cómo suena la eñe
-
-La Ñ es una letra muy especial: existe en español y en muy pocos idiomas más. Suena como en niño o araña.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > El ñandú corre por el campo,<br />
 > con sus patas largas, ¡qué salto!
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con Ñ.
+## La rayita que cambia la letra
 
-## Cómo usar la ficha
+Haz una N grande de cartón y una rayita móvil. Escribe *nido* en una tarjeta y *ñandú* en otra. Lee ambas y deja que pongan o retiren la rayita de la N de cartón para construir la letra que ven al principio del rótulo.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las Ñ y las ñ, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con Ñ. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, añade un dibujo de una araña y señala la ñ en su nombre cuando vuelvas a decirlo. A los 5, da los rótulos *moño* y *niño* para encontrar la letra dentro de la palabra. Si la consigna de dibujo resulta difícil, ofrece un dibujo de referencia del ñandú.
 
-## Una actividad para completar
-
-Busquen palabras que tengan Ñ en el medio: niño, araña, montaña, piña, sueño.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

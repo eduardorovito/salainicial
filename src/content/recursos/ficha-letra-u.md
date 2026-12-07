@@ -4,38 +4,30 @@ description: 'Ficha de la letra U para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'U'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra U. Tiene la U y la u grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las U entre otras letras y un recuadro para dibujar algo que empiece con U. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la U mayúscula y la u minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con U
+## Palabras y sonidos
 
-Uva, uña y unicornio. Pregunta al grupo: ¿alguien tiene un nombre que empiece con U? ¿Y algún familiar, una mascota o un personaje?
+En **uva**, **uña** y **unicornio** se oye /u/ al comienzo. Nombra los dibujos sin decir *un* o *una* delante para que esa palabra añadida no confunda la escucha.
 
-## Cómo suena la U
-
-La U es una vocal: se dice con los labios hacia adelante, como para dar un beso.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > Una uva verde, una uva morada,<br />
 > el unicornio las come en la ensalada.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con U.
+## El racimo de la U
 
-## Cómo usar la ficha
+Dibuja un racimo con círculos grandes. Nombra dibujos de una uva, una uña, un unicornio y una mano. Peguen un círculo de papel en el racimo cada vez que alguien encuentre un nombre que empieza con /u/.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las U y las u, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con U. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, contrasta *uva* y *mano* a partir de los dibujos. A los 5, compara *uña* y *luna* para que expliquen en cuál se oye primero la U. Si el grupo necesita apoyo, vuelve a decirlas alargando solo la vocal del inicio de *uña*.
 
-## Una actividad para completar
-
-Cuenten uvas o tapitas y armen racimos de 1 a 5.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

@@ -4,38 +4,30 @@ description: 'Ficha de la letra E para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'E'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra E. Tiene la E y la e grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las E entre otras letras y un recuadro para dibujar algo que empiece con E. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la E mayúscula y la e minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con E
+## Palabras y sonidos
 
-Estrella, elefante y escalera. Pregunta al grupo: ¿alguien tiene un nombre que empiece con E? ¿Y algún familiar, una mascota o un personaje?
+En **estrella**, **elefante** y **escalera** el primer sonido es /e/. Trabaja con el nombre solo; si dices *la estrella* o *un elefante*, el grupo oirá antes el artículo.
 
-## Cómo suena la E
-
-La E es una vocal: se dice con la boca un poco abierta, como en una sonrisa.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > La estrella Estela brilla en el cielo,<br />
 > el elefante la mira desde el suelo.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con E.
+## La escalera de la E
 
-## Cómo usar la ficha
+Dibuja tres escalones y escribe E en la parte alta. Nombra imágenes de una estrella, un elefante, una escalera y una luna. Cada vez que reconozcan una palabra que empieza con /e/, una figura sube un escalón.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las E y las e, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con E. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, vuelve a decir cada palabra antes de mover la figura. A los 5, prueba con *erizo* y *mesa*. Escucha si el grupo separa los casos en que la E abre la palabra de aquellos en que aparece después.
 
-## Una actividad para completar
-
-Recorten estrellas de papel y cuenten cuántas puntas tiene cada una.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

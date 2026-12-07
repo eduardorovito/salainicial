@@ -4,38 +4,30 @@ description: 'Ficha de la letra W para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'W'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra W. Tiene la W y la w grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las W entre otras letras y un recuadro para dibujar algo que empiece con W. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la W mayúscula y la w minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con W
+## Palabras y sonidos
 
-Wafle, kiwi y web. Pregunta al grupo: ¿alguien tiene un nombre que empiece con W? ¿Y algún familiar, una mascota o un personaje?
+La W aparece sobre todo en palabras de otros idiomas. Está al inicio de **web** y **wafle**, y dentro de **kiwi**. Su pronunciación varía según la palabra y el uso.
 
-## Cómo suena la W
-
-La W casi no se usa en español: aparece en palabras que vienen de otros idiomas, como wafle o kiwi.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > Un wafle con miel<br />
 > para el oso Gabriel.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con W.
+## La W cambia de lugar
 
-## Cómo usar la ficha
+Escribe *web* y *kiwi* en tarjetas. Junto a *web*, dibuja una pantalla con la página del aula; junto a *kiwi*, dibuja la fruta. Lee los rótulos y cubre la W de cada uno con un papel pequeño. Pide al grupo que diga si quedó cubierta la primera letra o una del medio.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las W y las w, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con W. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, emparejen las W escritas con una tarjeta modelo. A los 5, pide que encuentren la letra dentro de *kiwi* y al inicio de *web*. Para el recuadro que pide una W al principio, pueden dibujar un wafle o una página web.
 
-## Una actividad para completar
-
-Busquen la W en carteles, envases y juguetes del aula: ¿dónde aparece?
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

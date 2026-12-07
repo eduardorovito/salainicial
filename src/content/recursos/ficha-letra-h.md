@@ -4,38 +4,30 @@ description: 'Ficha de la letra H para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'H'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra H. Tiene la H y la h grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las H entre otras letras y un recuadro para dibujar algo que empiece con H. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la H mayúscula y la h minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con H
+## Palabras y sonidos
 
-Helado, hoja y huevo. Pregunta al grupo: ¿alguien tiene un nombre que empiece con H? ¿Y algún familiar, una mascota o un personaje?
+En **helado**, **hoja** y **huevo**, la H inicial se escribe y no representa un sonido. Para decidir si un nombre empieza con H, hace falta verlo escrito.
 
-## Cómo suena la H
-
-La H es muda: se escribe, pero no suena. Es una letra que sorprende mucho a los niños.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > La H es callada, no dice nada,<br />
 > pero está en el helado y en la hamaca colgada.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con H.
+## El pedido de la heladería
 
-## Cómo usar la ficha
+Prepara tarjetas con *helado*, *hoja* y *oso*, junto con sus dibujos. Lee los nombres antes de mostrarlos. Al revelar las tarjetas, pide que encuentren la H y comparen *hoja* con *oso*. El primer sonido es /o/ en ambas, pero la primera letra cambia.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las H y las h, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con H. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, ofrece la letra H al lado de los carteles para que puedan emparejarla. A los 5, deja una tarjeta nueva, *hilo*, y pregunta cómo saben que pertenece al grupo. Observa si señalan la letra que ven.
 
-## Una actividad para completar
-
-Jueguen a la H silenciosa: muestren con mímica un helado, una hoja y un huevo, sin hablar.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

@@ -5,6 +5,7 @@ category: fichas
 edades: ['4', '5']
 duration: '15 minutos'
 published: 2026-11-20
+updated: 2026-11-29
 sheet: parejas-rimas
 ---
 
@@ -19,6 +20,12 @@ Si la tarea resulta difícil, reduce la actividad a dos opciones. También puede
 ## Qué observar
 
 Mira si puede reconocer el parecido al escuchar las palabras, aun cuando los objetos sean distintos. Para ampliar, pide que inventen una palabra que rime, incluso si no existe.
+
+### Una segunda ronda sin depender de los dibujos
+
+Di «gato» y ofrece dos respuestas en voz alta: «perro» y «pato». Los dos primeros animales pueden aparecer juntos en un cuento, así que pregunta qué final se parece al de «gato» y repite ambos pares. Para una segunda comparación, prueba «luna, luz, cuna». En este caso, «luz» comparte el comienzo y «cuna» comparte el final. Puedes usar dos tarjetas para recordar las opciones si al grupo le cuesta retenerlas.
+
+Anota qué pista usó cada pareja: el significado, el comienzo o el final. Si elige por el comienzo, vuelve a un par conocido y repítelo en una frase breve, por ejemplo «El gato mira al pato». Recupera la ronda oral al día siguiente con las opciones en otro orden para ver si el parecido se reconoce al escucharlo nuevamente.
 
 - [Juega con una bolsa de rimas](/juegos/juego-bolsa-de-las-rimas/)
 - [Programa de preescolar de la SEP, México](https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf)

@@ -4,38 +4,30 @@ description: 'Ficha de la letra P para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'P'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra P. Tiene la P y la p grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las P entre otras letras y un recuadro para dibujar algo que empiece con P. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la P mayúscula y la p minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con P
+## Palabras y sonidos
 
-Pez, pato y pelota. Pregunta al grupo: ¿alguien tiene un nombre que empiece con P? ¿Y algún familiar, una mascota o un personaje?
+En **pez**, **pato** y **pelota**, la P es breve: los labios se abren inmediatamente para dar paso a la vocal. Pronuncia la palabra completa o su primera sílaba al dar la consigna.
 
-## Cómo suena la P
-
-La P se dice juntando los labios y soltando el aire de golpe, como un pequeño globo que explota: p.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > El pato Pepe y el pez Paco<br />
 > juegan a la pelota en el charco.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con P.
+## El pase de la pelota
 
-## Cómo usar la ficha
+Siéntense en rueda con una pelota blanda y tres o cuatro dibujos. Quien recibe la pelota elige una imagen y dice su nombre. Si empieza como *pelota*, el grupo la coloca en el centro; si empieza de otra manera, la deja junto a la docente.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las P y las p, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con P. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, ofrece *pato* y *gato* como primer contraste. A los 5, usa *pez* y *pato* y pregunta qué comparten. Observa si reconocen la P aunque la sílaba inicial no sea idéntica.
 
-## Una actividad para completar
-
-Jueguen a pasarse la pelota en ronda y cuenten cuántos pases logran sin que caiga.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

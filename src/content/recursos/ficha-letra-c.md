@@ -4,38 +4,30 @@ description: 'Ficha de la letra C para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'C'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra C. Tiene la C y la c grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las C entre otras letras y un recuadro para dibujar algo que empiece con C. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la C mayúscula y la c minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con C
+## Palabras y sonidos
 
-Casa, conejo y cuchara. Pregunta al grupo: ¿alguien tiene un nombre que empiece con C? ¿Y algún familiar, una mascota o un personaje?
+En **casa**, **conejo** y **cuchara**, la C representa /k/. En **cebra** y **cine** se pronuncia de otra manera: como /s/ en gran parte de América y como /z/ en las variedades que distinguen ambos sonidos.
 
-## Cómo suena la C
-
-La C suena fuerte con a, o, u (casa, cono, cuna) y suave con e, i (cebra, cielo). Es una buena letra para jugar a escuchar.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > En la casa del conejo<br />
 > hay una cuchara y un espejo.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con C.
+## Una casa con dos puertas
 
-## Cómo usar la ficha
+Dibuja una casa con dos entradas. Junto a una pon la palabra *casa* y junto a la otra, *cine*. Nombra los dibujos de un conejo, una cebra y una cuchara. Invita al grupo a llevarlos a la puerta que comparte su comienzo sonoro y muestra después cómo se escriben.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las C y las c, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con C. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, compara *casa* con *cine* antes de presentar más ejemplos. A los 5, subrayen CA, CO, CU, CE o CI en los rótulos. Observa quién reconoce la C escrita incluso cuando escucha comienzos distintos.
 
-## Una actividad para completar
-
-Armen una casa con cajas de cartón y busquen en el aula objetos que empiecen con C.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

@@ -4,38 +4,30 @@ description: 'Ficha de la letra T para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'T'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra T. Tiene la T y la t grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las T entre otras letras y un recuadro para dibujar algo que empiece con T. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la T mayúscula y la t minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con T
+## Palabras y sonidos
 
-Tortuga, taza y tren. Pregunta al grupo: ¿alguien tiene un nombre que empiece con T? ¿Y algún familiar, una mascota o un personaje?
+En **tortuga**, **taza** y **tren** se reconoce la T inicial. Empieza con *taza* y *tortuga* antes de pasar a *tren*, donde se escucha la R enseguida.
 
-## Cómo suena la T
-
-La T se dice con la punta de la lengua detrás de los dientes, soltando el aire de golpe: t.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > La tortuga Tina se sube al tren,<br />
 > va despacito, pero llega bien.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con T.
+## Los vagones del tren
 
-## Cómo usar la ficha
+Dibuja un tren con vagones vacíos. Ofrece dibujos de una taza, una tortuga, un tomate y una pelota. Al nombrarlos, cada vagón recibe uno de los dibujos que empieza con T. Escribe la palabra en el vagón para que puedan buscar la letra escrita.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las T y las t, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con T. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, alterna entre una palabra que va en el tren y una que queda fuera. A los 5, pide que elijan si el dibujo de un *tractor* también puede subir. Observa si logran comparar *tractor* y *taza*.
 
-## Una actividad para completar
-
-Jueguen al tren en fila: cada vagón dice una palabra que empiece con T.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

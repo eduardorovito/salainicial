@@ -4,38 +4,30 @@ description: 'Ficha de la letra Y para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'Y'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra Y. Tiene la Y y la y grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las Y entre otras letras y un recuadro para dibujar algo que empiece con Y. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la Y mayúscula y la y minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con Y
+## Palabras y sonidos
 
-Yoyó, yogur y yema. Pregunta al grupo: ¿alguien tiene un nombre que empiece con Y? ¿Y algún familiar, una mascota o un personaje?
+La Y abre **yoyó**, **yogur** y **yema**. En muchas regiones ese comienzo suena igual que el de *llave*. Cuando la palabra **y** une dos nombres, se pronuncia como I.
 
-## Cómo suena la Y
-
-La Y suena parecido a la LL (yo, llave). Sola, cuando significa y, suena como la I.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > El yoyó sube, el yoyó baja,<br />
 > el yogur se esconde en una caja.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con Y.
+## La Y que conecta dos dibujos
 
-## Cómo usar la ficha
+Escribe *yema y yogur* debajo de dos dibujos. Lee toda la frase y después señala las tres Y. Pon una tira de papel bajo la que está sola y una ficha junto a cada Y que inicia una palabra. El grupo puede señalar mientras tú lees.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las Y y las y, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con Y. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, compara una Y al inicio con la Y suelta. A los 5, dicta con el grupo otra combinación, como *yogur y yoyó*, y pregunta dónde tendrás que escribir la letra.
 
-## Una actividad para completar
-
-Preparen una merienda con yogur y frutas cortadas, y cuenten qué ingredientes usaron.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

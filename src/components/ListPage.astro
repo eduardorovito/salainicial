@@ -21,7 +21,7 @@ const { title, heading, intro, description, recursos, cat, foto, showCategory = 
 const filas = fotosSinRepetir(recursos, foto ? [foto] : []);
 ---
 
-<Base title={title} description={description} ogImage={ogImage}>
+<Base ads={false} title={title} description={description} ogImage={ogImage}>
   <header class="container list-head" data-cat={cat ?? 'fichas'} data-plain={cat ? undefined : ''}>
     <div class="list-head-inner">
       <div class="list-text">

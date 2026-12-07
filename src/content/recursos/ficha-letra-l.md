@@ -4,38 +4,30 @@ description: 'Ficha de la letra L para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'L'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra L. Tiene la L y la l grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las L entre otras letras y un recuadro para dibujar algo que empiece con L. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la L mayúscula y la l minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con L
+## Palabras y sonidos
 
-Luna, león y lápiz. Pregunta al grupo: ¿alguien tiene un nombre que empiece con L? ¿Y algún familiar, una mascota o un personaje?
+**Luna**, **león** y **lápiz** comienzan con /l/. Para comparar la L mayúscula y la l minúscula, usa el modelo que aparece en la ficha y un rótulo escrito a mano.
 
-## Cómo suena la L
-
-La L se dice apoyando la lengua detrás de los dientes de arriba y dejando salir el aire por los costados.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > La luna Lola se asoma a la ventana,<br />
 > el león la saluda hasta la mañana.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con L.
+## La ruta de la luna
 
-## Cómo usar la ficha
+Dibuja una luna en una punta de la mesa. Agrega marcas que formen un camino. Nombra los dibujos de un león, un lápiz, una lupa y una nube: los tres que empiezan como *luna* completan el camino.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las L y las l, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con L. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, usa dos dibujos y repite sus nombres cuando se los pidan. A los 5, muestra juntos *LUNA* y *luna* y pregunta dónde se ve la letra del comienzo. Si la confunden con I, deja visibles los modelos de ambas mientras eligen.
 
-## Una actividad para completar
-
-Dibujen la luna con tiza o lápiz blanco sobre papel negro.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

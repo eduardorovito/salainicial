@@ -1,43 +1,42 @@
 ---
-title: 'Ficha de figuras geométricas para repasar y pintar'
-description: 'Ficha para imprimir con círculo, cuadrado, triángulo y rectángulo punteados para repasar, y una casa hecha con figuras para reconocerlas y pintarlas.'
+title: 'Figuras geométricas para repasar y buscar en una casa'
+description: 'Ficha A4 para docentes con niños de 3 a 5 años. Repasen cuatro contornos y encuentren un cuadrado girado, círculos, un triángulo y rectángulos.'
 category: fichas
 edades: ['3', '4', '5']
+duration: '15 a 20 minutos'
 published: 2026-11-18
+updated: 2026-12-01
 sheet: figuras
 ---
 
-Cuatro figuras grandes punteadas (círculo, cuadrado, triángulo y rectángulo) para repasar con el dedo y con lápiz, cada una con un punto negro que indica dónde empezar. Abajo, una casa con sol dibujada solo con figuras, para reconocerlas y pintarlas con un código de colores.
+Usa esta ficha cuando el grupo reconoce una figura suelta y quieres ver si también la encuentra dentro de una imagen. En la parte superior hay cuatro contornos para repasar. Abajo, la casa y el sol reúnen esas formas en distintos tamaños y posiciones. La ventana cuadrada está girada. Puedes empezar por buscar figuras sin usar lápiz.
 
-## Para qué sirve
+## Preparación
 
-La ficha combina dos cosas: el trazo (seguir el contorno, frenar en las esquinas, cerrar la figura) y el reconocimiento (encontrar las mismas figuras dentro de un dibujo). Los marcos curriculares de muchos países piden trabajar las formas a partir de lo que los niños ven a su alrededor, no como una lista de nombres para memorizar.
+Imprime una hoja A4. Recorta un círculo y un cuadrado grandes o dibuja sus contornos sobre dos tarjetas que se puedan girar. Ten a mano un crayón y, si el grupo quiere usar la clave, cuatro colores. La actividad también funciona señalando o colocando una ficha grande junto a la forma elegida.
 
-## Antes de la ficha
+## Explorar los contornos y la casa
 
-- **Búsqueda del tesoro de figuras:** ¿qué cosas del aula son redondas? ¿Y cuadradas? (relojes, ventanas, la tapa de una caja).
-- **Figuras con el cuerpo:** en grupos, acostados en el piso, formen un círculo, un cuadrado, un triángulo.
-- **Bolsa misteriosa:** figuras de cartón o madera dentro de una bolsa. Se toca una sin mirar y se adivina cuál es.
+1. **Compara dos figuras fuera de la hoja.** Muestra el círculo y el cuadrado. Pasa el dedo por el borde mientras dices: «Aquí el dedo cambia de dirección al llegar a una esquina. ¿En cuál de las dos figuras pasa eso?». Gira el cuadrado lentamente y vuelve a recorrer sus lados.
+2. **Repasa el contorno.** En la hoja, elijan una figura y partan del punto oscuro. Primero síganla con el dedo. Si alguien quiere volver a pasar con crayón, dale tiempo para detenerse en las esquinas o para retomar donde quedó.
+3. **Busca esa forma dentro de la casa.** Pregunta: «¿Qué parte de la casa se parece a nuestro cuadrado? Gira la tarjeta hasta que sus esquinas apunten como las de la ventana». Deja que prueben antes de mostrar la respuesta.
+4. **Comprueba una segunda figura.** Busca el techo o una de las formas redondas. Pide que señalen el borde que usaron como pista. Después pueden marcar las figuras o pintarlas según la clave impresa.
 
-## Cómo usarla
+## Clave de la ilustración
 
-1. Primero repasan cada figura con el dedo, despacio, empezando en el punto negro.
-2. Después, con lápiz o crayón. En el cuadrado y el rectángulo, muestra que en cada esquina "se frena y se cambia de dirección".
-3. Nombren cada figura y lean juntos su nombre.
-4. En la casa, pregunta: "¿Qué figuras ves?". Luego pinten siguiendo el código: círculos de rojo, cuadrados de azul, triángulos de amarillo y rectángulos de verde.
+- **Dos círculos.** El sol y la ventana redonda.
+- **Un cuadrado.** La ventana girada. Tiene cuatro lados de igual longitud y sus esquinas conservan la misma apertura al girarla.
+- **Un triángulo.** El techo. Su borde tiene tres lados.
+- **Dos rectángulos alargados.** La pared exterior y la puerta. En la clave de colores, el cuadrado tiene una marca aparte para que el grupo compare los dos modelos de cuatro lados.
+
+## Ajustes y decisiones por edad
+
+- **3 años.** Empieza con el círculo y el sol. Presenta después el cuadrado en una tarjeta y gíralo al lado de la ventana. Señalar o recorrer un borde con el dedo ya permite participar.
+- **4 años.** Ofrece dos figuras de la parte superior para buscar en la casa. Pide que muestren una pista, como una esquina o un contorno sin esquinas.
+- **5 años.** Compara la ventana girada con la puerta. Usen una tira de papel para trasladar la longitud de un lado y ver si coincide con el siguiente.
 
 ## Qué observar
 
-- ¿Cierra las figuras o deja el trazo abierto?
-- ¿Diferencia el cuadrado del rectángulo? ¿Cómo lo explica?
-- En la casa, ¿reconoce el triángulo del techo aunque esté "parado" distinto?
+Si reconoce la figura en la tarjeta pero duda cuando está girada, vuelve a mover la misma tarjeta a la vista y deja que alinee sus esquinas. Si la reconoce en ambas posiciones, pídele encontrarla en otro dibujo o formar una casa nueva con las figuras. Para organizar piezas sueltas por dos criterios, usa las [tarjetas de formas y tamaños](/fichas/ficha-clasificar-formas-y-tamanos/). Para descubrir qué pieza se repite y cuál sigue, usa la [ficha de patrones](/fichas/ficha-patrones-series/).
 
-## Variantes
-
-- **Con 3 años:** usen solo el círculo y el cuadrado, con crayones gruesos, y pinten la casa libremente.
-- **Con 5 años:** en el dorso, que dibujen otra cosa usando solo figuras (un robot, un tren, un castillo).
-
-## Consejos
-
-- Si la ficha queda grande para repasar con lápiz, úsala con un plastificado o dentro de un folio y marcador borrable: sirve muchas veces.
-- Combínala con la [ficha de patrones](/fichas/ficha-patrones-series/), que usa las mismas figuras.
+Si quieres continuar la búsqueda en obras de arte, el Museo Nacional de Bellas Artes propone mirar figuras en paisajes, personajes y objetos. [Aventuras con formas y figuras, Museo Nacional de Bellas Artes en Educ.ar](https://www.educ.ar/recursos/158614/aventuras-con-formas-y-figuras).

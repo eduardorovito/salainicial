@@ -4,38 +4,30 @@ description: 'Ficha de la letra D para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'D'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra D. Tiene la D y la d grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las D entre otras letras y un recuadro para dibujar algo que empiece con D. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la D mayúscula y la d minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con D
+## Palabras y sonidos
 
-Dado, dedo y delfín. Pregunta al grupo: ¿alguien tiene un nombre que empiece con D? ¿Y algún familiar, una mascota o un personaje?
+**Dado**, **dedo** y **delfín** ofrecen tres sílabas iniciales para comparar: DA, DE y DEL. Al decirlas, modela la palabra completa para que el sonido breve de la D se escuche con la vocal.
 
-## Cómo suena la D
-
-La D se dice apoyando la punta de la lengua detrás de los dientes de arriba.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > Con un dedo cuento: uno, dos y tres,<br />
 > el delfín salta y salta otra vez.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con D.
+## El dado de las palabras
 
-## Cómo usar la ficha
+Pega dibujos de un dado, un dedo, un delfín y otros tres objetos en un cubo de papel. Tiren el cubo, nombren la imagen y decidan si va en el cartel de la D. En el cartel puedes escribir la palabra que eligió el grupo.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las D y las d, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con D. Si quieren, escribe el nombre debajo mientras lo dictan.
+Para un grupo de 4 años, alterna solo *dado* y *mano* hasta que se entienda la regla. A los 5, pide que comparen *dedo* y *dado* y encuentren qué comparten aunque cambie la vocal.
 
-## Una actividad para completar
-
-Jueguen con un dado grande: lo que marca el dado es la cantidad de saltos que da cada uno.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

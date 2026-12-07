@@ -4,38 +4,30 @@ description: 'Ficha de la letra G para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'G'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra G. Tiene la G y la g grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las G entre otras letras y un recuadro para dibujar algo que empiece con G. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la G mayúscula y la g minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con G
+## Palabras y sonidos
 
-Gato, globo y gusano. Pregunta al grupo: ¿alguien tiene un nombre que empiece con G? ¿Y algún familiar, una mascota o un personaje?
+En **gato**, **globo** y **gusano**, la G tiene el mismo sonido. En **gente** y **girasol**, suena como J. En *guitarra* o *guerra*, la U ayuda a conservar el sonido de *gato* delante de I o E.
 
-## Cómo suena la G
-
-La G suena fuerte con a, o, u (gato, gota, gusano) y como la J con e, i (gente, girasol).
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > El gato Gaspar juega con un globo,<br />
 > lo sube, lo baja, y lo pierde de a poco.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con G.
+## Dos recorridos para la G
 
-## Cómo usar la ficha
+Escribe *gato* y *girasol* en dos flechas de papel. Nombra cada palabra con el grupo y hagan dos recorridos: el del gato con *globo* y *gusano* y el del girasol con *gente*. Después muestra que todos esos nombres empiezan con G.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las G y las g, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con G. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, alcanza con elegir entre los dibujos del gato y del girasol. A los 5, incorpora *guitarra* y compara qué se oye al comienzo con lo que se ve en el rótulo.
 
-## Una actividad para completar
-
-Inflen globos y jueguen a que no toquen el piso, pasándolos con las manos.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

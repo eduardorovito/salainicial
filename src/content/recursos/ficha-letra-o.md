@@ -4,38 +4,30 @@ description: 'Ficha de la letra O para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'O'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra O. Tiene la O y la o grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las O entre otras letras y un recuadro para dibujar algo que empiece con O. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la O mayúscula y la o minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con O
+## Palabras y sonidos
 
-Oso, ojo y oveja. Pregunta al grupo: ¿alguien tiene un nombre que empiece con O? ¿Y algún familiar, una mascota o un personaje?
+**Oso**, **ojo** y **oveja** empiezan con /o/. Puedes comparar *oso* con *sol*: el sonido aparece en ambas palabras, pero ocupa un lugar diferente.
 
-## Cómo suena la O
-
-La O es una vocal: se dice con la boca redonda, como la forma de la letra.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > El oso Omar se despierta despacito,<br />
 > abre un ojo y después el otro ojito.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con O.
+## La ronda del oso
 
-## Cómo usar la ficha
+Dibuja un círculo grande y pon un oso de papel en el centro. Ofrece dibujos de un ojo, una oveja y un sol. El oso invita a la ronda a quienes tengan nombres que empiecen como el suyo. Di cada nombre sin el artículo antes de que el grupo decida.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las O y las o, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con O. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, modela el contraste entre *ojo* y *sol*. A los 5, añade *oreja* y *boca* y pregunta dónde se oye la O en cada nombre. Observa si pueden distinguir el inicio del resto de la palabra.
 
-## Una actividad para completar
-
-Formen la O con el cuerpo, con los dedos, con una soga en el piso y con plastilina.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

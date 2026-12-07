@@ -20,7 +20,7 @@ const celdas = [
 });
 ---
 
-<SheetFrame title="Repasa las figuras" label="Ficha de figuras geométricas: círculo, cuadrado, triángulo y rectángulo punteados para repasar, y una casa con sol dibujada con figuras para pintar">
+<SheetFrame title="Busca las figuras en la casa" label="Ficha A4 con cuatro contornos punteados y una casa con techo triangular, puerta y pared rectangulares, ventanas circular y cuadrada girada y un sol circular">
   <text x="15" y="49" font-size="4" fill="#4a423d" font-family={body}>
     Repasa cada figura con el dedo y después con un lápiz. Empieza en el punto negro.
   </text>
@@ -36,17 +36,19 @@ const celdas = [
   }
   <rect x="15" y="228" width="180" height="50" rx="4" fill="none" stroke="#c9c1bb" stroke-width="0.4" />
   <g fill="none" stroke={ink} stroke-width="0.8" stroke-linejoin="round">
-    <path d="M22,250 L39,236 L56,250 Z" />
-    <rect x="24.5" y="250" width="29" height="24" />
-    <rect x="34.5" y="262" width="9" height="12" />
-    <circle cx="48" cy="256" r="3" />
-    <circle cx="72" cy="240" r="6" />
+    <path d="M19 250 46 234 73 250Z" />
+    <rect x="21" y="250" width="50" height="24" />
+    <rect x="41" y="259" width="10" height="15" />
+    <rect x="28.5" y="257.5" width="9" height="9" transform="rotate(45 33 262)" />
+    <circle cx="61" cy="262" r="4.5" />
+    <circle cx="77" cy="239" r="5" />
   </g>
   <g font-family={body} fill={ink}>
-    <text x="90" y="246" font-size="5" font-weight="700">¿Qué figuras hay en este dibujo?</text>
-    <text x="90" y="255" font-size="4">Pinta los círculos de rojo</text>
-    <text x="90" y="261.5" font-size="4">y los cuadrados de azul,</text>
-    <text x="90" y="268" font-size="4">los triángulos de amarillo</text>
-    <text x="90" y="274.5" font-size="4">y los rectángulos de verde.</text>
+    <text x="90" y="239" font-size="5" font-weight="700">Señala las figuras que encuentres.</text>
+    <text x="90" y="247" font-size="4.2">Si quieres, píntalas con esta clave.</text>
+    <text x="90" y="255" font-size="4.2">Círculos en rojo.</text>
+    <text x="90" y="261.5" font-size="4.2">Cuadrado en azul.</text>
+    <text x="90" y="268" font-size="4.2">Triángulo en amarillo.</text>
+    <text x="90" y="274.5" font-size="4.2">Rectángulos alargados en verde.</text>
   </g>
 </SheetFrame>

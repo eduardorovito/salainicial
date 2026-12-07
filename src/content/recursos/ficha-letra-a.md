@@ -4,38 +4,30 @@ description: 'Ficha de la letra A para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'A'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra A. Tiene la A y la a grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las A entre otras letras y un recuadro para dibujar algo que empiece con A. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la A mayúscula y la a minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con A
+## Palabras y sonidos
 
-Abeja, árbol y avión. Pregunta al grupo: ¿alguien tiene un nombre que empiece con A? ¿Y algún familiar, una mascota o un personaje?
+En **abeja**, **árbol** y **avión** se escucha /a/ al principio. En **casa** también se escucha, pero después de la consonante. Usa el contraste para mostrar qué significa que una palabra empiece con A.
 
-## Cómo suena la A
-
-La A es una vocal y suena siempre igual: hay que abrir bien la boca.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > La abeja Ana vuela y vuela,<br />
 > se posa en el árbol y en la ciruela.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con A.
+## El vuelo de la abeja
 
-## Cómo usar la ficha
+Pon en la mesa dibujos de una abeja, un avión, un árbol y una casa. Nombra cada dibujo. Una abeja de papel aterriza sobre los que empiezan con /a/. Cuando llegue a *casa*, dilo despacio, haciendo una pausa antes de repetir el primer sonido.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las A y las a, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con A. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, ofrece dos dibujos por turno y pide que señalen dónde aterriza la abeja. A los 5, pide que propongan otro destino y comprueben su sonido diciendo la palabra. Observa si se guían por el comienzo o por cualquier A que oigan.
 
-## Una actividad para completar
-
-Bailen como abejas, zumbando con el sonido de la A, y armen un afiche con dibujos de cosas que empiecen con A.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

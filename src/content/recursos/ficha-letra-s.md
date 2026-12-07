@@ -4,38 +4,30 @@ description: 'Ficha de la letra S para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'S'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra S. Tiene la S y la s grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las S entre otras letras y un recuadro para dibujar algo que empiece con S. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la S mayúscula y la s minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con S
+## Palabras y sonidos
 
-Sol, sapo y silla. Pregunta al grupo: ¿alguien tiene un nombre que empiece con S? ¿Y algún familiar, una mascota o un personaje?
+En **sol**, **sapo** y **silla** se oye /s/ al comienzo. En muchas variedades del español, una palabra con Z o con C delante de E o I puede empezar con ese mismo sonido. Los carteles ayudan a distinguir la escritura.
 
-## Cómo suena la S
-
-La S suena como una serpiente: ssss.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > Sale el sol y el sapo canta,<br />
 > se sienta en la silla y se levanta.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con S.
+## El camino del sapo
 
-## Cómo usar la ficha
+Recorta tres círculos de papel a modo de piedras. Presenta a un sapo que busca llegar al sol. Las imágenes de *sapo*, *silla* y *sol* forman el camino cuando el grupo reconoce cómo empiezan sus nombres. Un dibujo de una mesa queda fuera.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las S y las s, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con S. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, deja que elijan y señalen una imagen antes de nombrarla en grupo. A los 5, agrega los rótulos *sapo* y *zapato* para comparar la primera letra, usando la pronunciación de la región.
 
-## Una actividad para completar
-
-Hagan serpientes de plastilina y usen una para formar la letra S.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

@@ -4,38 +4,30 @@ description: 'Ficha de la letra Q para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'Q'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra Q. Tiene la Q y la q grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las Q entre otras letras y un recuadro para dibujar algo que empiece con Q. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la Q mayúscula y la q minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con Q
+## Palabras y sonidos
 
-Queso, quena y quince. Pregunta al grupo: ¿alguien tiene un nombre que empiece con Q? ¿Y algún familiar, una mascota o un personaje?
+La Q de **queso**, **quena** y **quince** se escribe con U delante de E o I. En estas palabras la U no se oye: QUE y QUI empiezan con /k/.
 
-## Cómo suena la Q
-
-La Q siempre va con una U que no suena: que, qui. Por eso suena como la C de casa.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > El ratón quiere queso,<br />
 > lo come y le da un beso.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con Q.
+## Buscar QU en el menú
 
-## Cómo usar la ficha
+Dibuja un menú con *queso*, *quince* y *pan*. Lee los rótulos y pide que marquen juntos QU en los dos primeros. Compáralos después con *casa*. Al escuchar, todos empiezan como *queso* salvo *pan*; al mirar, solo *queso* y *quince* llevan Q.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las Q y las q, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con Q. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, ofrece el modelo QU para que lo busquen en dos tarjetas. A los 5, pregunta qué letra viene después de QU en cada caso. Si buscan la U por su sonido, vuelve a leer *queso* mientras señalas las dos letras juntas.
 
-## Una actividad para completar
-
-Escuchen música de quena, una flauta de los Andes, y acompañen con palmas.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

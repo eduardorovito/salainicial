@@ -4,12 +4,13 @@ description: 'Las 27 letras en fichas para imprimir, de la A a la Z con la Ñ: p
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 image: fichas
 ---
 
 Una ficha para cada una de las **27 letras del abecedario español**, de la A a la Z, con la Ñ. Todas tienen la misma estructura, así los niños saben qué hacer en cada una: la letra grande para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda de letras y un recuadro para dibujar algo que empiece con esa letra.
 
-Cada ficha trae además palabras de ejemplo, cómo suena la letra, una rima para decir juntos y una actividad para completar.
+Cada ficha trae palabras de ejemplo, una rima y un juego para presentar la letra. Usa la lista para elegir la letra que te interesa o consulta la [guía de uso](#como-usar-las-fichas) para preparar la actividad.
 
 ## Todas las letras
 
@@ -43,10 +44,13 @@ Cada ficha trae además palabras de ejemplo, cómo suena la letra, una rima para
   <li><a href="/fichas/ficha-letra-z/"><span class="lg-l">Zz</span><span class="lg-w">zapato, zorro, zanahoria</span></a></li>
 </ul>
 
-## Cómo trabajar las letras en el nivel inicial
+<h2 id="como-usar-las-fichas">Cómo usar las fichas en el aula</h2>
 
-- **Empieza por el nombre propio.** Las primeras letras que importan a cada niño son las de su nombre. Una buena manera de elegir el orden es seguir las iniciales del grupo.
-- **No hace falta seguir el orden alfabético.** Muchas docentes empiezan por las vocales (tienes la [ficha de vocales](/fichas/ficha-vocales-para-repasar/)) y después por letras frecuentes como M, P, L, S y T.
-- **Primero el cuerpo, después la hoja.** Hacer la letra en el aire, en arena, con plastilina o en el piso con tiza prepara la mano antes de repasarla con lápiz. La [ficha de trazos](/fichas/ficha-de-trazos/) ayuda con eso.
-- **Una letra, muchas palabras.** Lo importante no es la ficha en sí, sino jugar con los sonidos: ¿qué palabras empiezan igual? ¿Qué rima con...?
-- **Sin apuro.** A los 4 y 5 años, cada niño tiene su propio ritmo para reconocer letras. Las fichas son un apoyo, no una evaluación.
+Empieza por una letra que el grupo encuentre en sus nombres o en un cartel del aula. Puedes combinar la ficha de esa letra con [Mi nombre y mis letras](/fichas/ficha-mi-nombre-y-mis-letras/) o usar la [ficha de vocales](/fichas/ficha-vocales-para-repasar/) cuando el grupo ya juega a reconocerlas en palabras conocidas.
+
+1. **Presenta la letra con tarjetas y dibujos.** Elige dos o tres palabras, dilas en voz alta y muestra cómo se escriben. Juega a comparar sus comienzos. En letras como H, B y V, la palabra escrita da una pista que el oído por sí solo no ofrece.
+2. **Muestra la mayúscula y la minúscula.** Deja visibles ambas formas, recorre la letra grande con el dedo y muestra el trazo antes de pasar al lápiz. A los 4 años puedes ofrecer solo la letra grande y una fila de búsqueda. A los 5, invita a buscar las dos formas y a señalar en cuál se fijaron.
+3. **Revisa la búsqueda con el grupo.** En cada cuadrícula hay seis letras buscadas: tres mayúsculas y tres minúsculas. Señala una fila a la vez y comprueba junto al grupo las letras que se parecen. Guarda el número total para el final, cuando comparen lo que encontraron.
+4. **Cierra con un dibujo y su nombre.** Pide que nombren lo que dibujan. Si hace falta, ofrece dos ejemplos o escribe debajo la palabra que te dicten. En las fichas de Ñ, W y X encontrarás opciones para las letras que aparecen al comienzo de pocas palabras conocidas.
+
+Durante el juego, observa si pueden identificar una letra con el modelo a la vista, encontrarla en un nombre conocido o señalar dónde aparece. Si todavía necesitan apoyo, repite con dos tarjetas y usa [caminos de trazos](/fichas/ficha-de-trazos/) cuando al grupo le venga bien practicar el movimiento del lápiz por separado.

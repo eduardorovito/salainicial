@@ -4,38 +4,30 @@ description: 'Ficha de la letra N para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'N'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra N. Tiene la N y la n grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las N entre otras letras y un recuadro para dibujar algo que empiece con N. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la N mayúscula y la n minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con N
+## Palabras y sonidos
 
-Nube, nariz y nido. Pregunta al grupo: ¿alguien tiene un nombre que empiece con N? ¿Y algún familiar, una mascota o un personaje?
+En **nube**, **nariz** y **nido** se oye /n/ al comienzo. Al escribir, compara N con Ñ usando primero dos rótulos en mayúsculas para ver con claridad la rayita sobre la Ñ.
 
-## Cómo suena la N
-
-La N se dice con la lengua arriba y el sonido sale por la nariz: nnn.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > En el nido hay un pajarito,<br />
 > mira la nube y se queda quietito.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con N.
+## Encontrar el nido
 
-## Cómo usar la ficha
+Dibuja un nido vacío y prepara tarjetas con *nube*, *nariz*, *nido* y *ñandú*. Pon el dibujo junto a cada rótulo, léelos y dejen cerca del nido los que empiezan con N. Si hay dudas, compara NIDO con ÑANDÚ sin cambiar el tamaño de la letra.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las N y las n, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con N. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, compara dos tarjetas con sus dibujos a la vista. A los 5, quita los dibujos y pide que encuentren la N inicial o que dibujen la raya sobre una N para convertirla en Ñ.
 
-## Una actividad para completar
-
-Lean el [cuento de la nube Pipa](/cuentos/cuento-la-nube-pipa/) y busquen formas en las nubes.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

@@ -4,38 +4,30 @@ description: 'Ficha de la letra X para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'X'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra X. Tiene la X y la x grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las X entre otras letras y un recuadro para dibujar algo que empiece con X. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la X mayúscula y la x minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con X
+## Palabras y sonidos
 
-Xilófono, taxi y examen. Pregunta al grupo: ¿alguien tiene un nombre que empiece con X? ¿Y algún familiar, una mascota o un personaje?
+En **taxi** o **examen**, la X aparece dentro de la palabra. En **xilófono** va al comienzo y suele pronunciarse /s/. En **México**, representa el sonido de la J.
 
-## Cómo suena la X
-
-La X suena como ks (taxi, xilófono). En algunas palabras, como México, suena como la J.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > Toca el xilófono Ximena,<br />
 > tin, tin, tin, ¡qué música tan buena!
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con X.
+## Una X en la calle
 
-## Cómo usar la ficha
+Dibuja un taxi de papel y simula un recorrido hasta un xilófono. Pon los rótulos *taxi* y *xilófono* en el camino. Lee cada palabra y marca la X con una tarjeta transparente o con el dedo. Muevan el taxi según dónde encuentren la letra.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las X y las x, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con X. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, ofrece la X grande como modelo y señala con el grupo. A los 5, agrega *examen* y pide que ubiquen la X sin leer toda la palabra. Para el recuadro de la ficha, deja a mano un dibujo de un xilófono.
 
-## Una actividad para completar
-
-Armen un xilófono con botellas o vasos de vidrio con distinta cantidad de agua y escuchen cómo cambia el sonido (con supervisión de un adulto).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

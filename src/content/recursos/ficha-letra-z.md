@@ -4,38 +4,30 @@ description: 'Ficha de la letra Z para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'Z'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra Z. Tiene la Z y la z grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las Z entre otras letras y un recuadro para dibujar algo que empiece con Z. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la Z mayúscula y la z minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con Z
+## Palabras y sonidos
 
-Zapato, zorro y zanahoria. Pregunta al grupo: ¿alguien tiene un nombre que empiece con Z? ¿Y algún familiar, una mascota o un personaje?
+**Zapato**, **zorro** y **zanahoria** empiezan con Z. En gran parte de América Latina, la Z suena igual que la S. En variedades que distinguen ambos sonidos, puedes usar la pronunciación local.
 
-## Cómo suena la Z
-
-En gran parte de América Latina, la Z suena igual que la S.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > El zorro Zacarías busca su zapato,<br />
 > lo encuentra en la cocina, debajo del plato.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con Z.
+## Zapatos con etiqueta
 
-## Cómo usar la ficha
+Dibuja dos zapatos. Sobre uno escribe *zapato* y sobre el otro *sandalia*. Lee los dos rótulos y pide al grupo que ponga junto al zapato los dibujos con nombres que empiezan con Z: un zorro y una zanahoria, con sus etiquetas.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las Z y las z, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con Z. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, deja la Z grande como referencia para comparar los rótulos. A los 5, mezcla *zorro* con *sapo* y pregunta qué letra vieron antes de elegir. Si en su región ambas palabras empiezan con el mismo sonido, lean los carteles para decidir.
 
-## Una actividad para completar
-
-Mezclen las zapatillas del grupo en una ronda y jueguen a encontrar cada par.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

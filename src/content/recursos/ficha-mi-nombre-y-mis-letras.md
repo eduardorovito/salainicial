@@ -5,6 +5,7 @@ category: fichas
 edades: ['4', '5']
 duration: '15 a 20 minutos'
 published: 2026-11-20
+updated: 2026-11-29
 sheet: mi-nombre
 ---
 
@@ -17,6 +18,12 @@ Usa la hoja con un cartel del nombre que la niña o el niño utiliza. Escribe el
 3. **Mi firma.** Ofrece un espacio para escribir, copiar, dibujar una marca propia o dictar cómo firmar una producción.
 
 Con 4 años, trabaja primero con el nombre completo como una señal del aula. Con 5, comparen nombres familiarmente conocidos y expliquen cómo se diferencian. Evita pedir que publiquen fotografías de fichas que incluyan nombres o datos del grupo.
+
+## Cuando dos nombres empiezan igual
+
+Prepara dos tarjetas del mismo color y tamaño. Puedes usar nombres inventados, como **Lina** y **Lino**. Pídele al grupo que busque cuál dice «Lina» y que señale la parte que le ayudó. Si alguien señala solo la L, acerca las tarjetas y recorre con el dedo las letras que coinciden hasta llegar al final. Luego invita a colocar cada tarjeta junto al dibujo del personaje correspondiente.
+
+Al día siguiente, cambia las tarjetas de posición y observa si reconoce el nombre sin apoyarse en el lugar donde estaba. Registra qué pista utilizó: la forma general, la inicial o una letra posterior. Esa información te ayuda a decidir si la próxima vez conviene usar dos nombres con iniciales distintas o volver a comparar los que se parecen.
 
 - [Secuencia para trabajar los nombres en el aula](/planificaciones/secuencia-nuestros-nombres/)
 - [Guía del Institute of Education Sciences sobre el uso de nombres y letras en la clase](https://ies.ed.gov/ncee/wwc/practiceguide/30)

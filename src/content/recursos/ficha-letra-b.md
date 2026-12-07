@@ -4,38 +4,30 @@ description: 'Ficha de la letra B para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'B'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra B. Tiene la B y la b grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las B entre otras letras y un recuadro para dibujar algo que empiece con B. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la B mayúscula y la b minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con B
+## Palabras y sonidos
 
-Ballena, barco y botón. Pregunta al grupo: ¿alguien tiene un nombre que empiece con B? ¿Y algún familiar, una mascota o un personaje?
+En **barco**, **ballena** y **botón**, los labios se juntan al comienzo. La B y la V representan el mismo sonido en español. Si una palabra tiene V, muéstrala escrita para saber cuál lleva.
 
-## Cómo suena la B
-
-La B se dice juntando los labios: b, b, b. Suena igual que la V; más adelante aprenderán cuándo se escribe cada una.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > Un barco grande y otro chiquito,<br />
 > la ballena Bruna les hace un saludito.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con B.
+## Un barco con rótulos
 
-## Cómo usar la ficha
+Prepara dibujos con sus nombres escritos: *barco*, *ballena*, *botón* y *vaso*. Lee cada rótulo y búscalo con el grupo. Todos los dibujos pueden viajar en el barco, pero solo los nombres que empiezan con B van en la primera fila.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las B y las b, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con B. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, deja una B grande de referencia junto a los rótulos. A los 5, esconde la referencia y pídeles que expliquen dónde miraron. Si alguien elige *vaso* al escucharlo, vuelve a mostrar el rótulo para resolverlo en conjunto.
 
-## Una actividad para completar
-
-Junten botones de distintos tamaños y colores y clasifíquenlos en cajitas.
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

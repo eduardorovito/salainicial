@@ -10,7 +10,7 @@ interface Props {
 const { title, description, updated } = Astro.props;
 ---
 
-<Base title={title} description={description}>
+<Base ads={false} title={title} description={description}>
   <article class="container text-page">
     <h1>{title}</h1>
     {updated && <p class="updated">Última actualización: {updated}</p>}

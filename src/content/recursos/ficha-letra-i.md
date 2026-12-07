@@ -4,38 +4,30 @@ description: 'Ficha de la letra I para docentes con niños de 4 y 5 años: repas
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-11-29
 sheet: letra
 letra: 'I'
 serie: abecedario
 ---
 
-Una ficha para conocer la letra I. Tiene la I y la i grandes para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda para rodear todas las I entre otras letras y un recuadro para dibujar algo que empiece con I. Es parte del [abecedario para imprimir](/fichas/abecedario-para-imprimir/), con las 27 letras.
+Usa esta ficha A4 para reconocer la I mayúscula y la i minúscula después de jugar con palabras que incluyen la letra.
 
-## Palabras con I
+## Palabras y sonidos
 
-Isla, iglú y imán. Pregunta al grupo: ¿alguien tiene un nombre que empiece con I? ¿Y algún familiar, una mascota o un personaje?
+**Isla**, **iglú** e **imán** empiezan con /i/. La I mayúscula y la i minúscula pueden verse muy diferentes. Muéstralas juntas antes de buscarlas en la hoja.
 
-## Cómo suena la I
-
-La I es una vocal: se dice con los labios estirados, como en una sonrisa grande.
-
-## Una rima para decir juntos
+### Una rima para leer al grupo
 
 > En una isla chiquita, chiquita,<br />
 > vive una iguana muy bonita.
 
-Díganla en voz alta varias veces, marcando con palmas las palabras que empiezan con I.
+## Un puente a la isla
 
-## Cómo usar la ficha
+Dibuja dos orillas y arma un puente con tarjetas. Den vuelta dibujos de una isla, un imán, un iglú y una uva. Digan sus nombres; solo las palabras que empiezan con /i/ completan el puente. Después ubica I e i juntas como cartel de llegada.
 
-1. **La letra grande:** decórenla con papelitos de colores, plastilina, lentejas o crayones.
-2. **Repasar:** primero con el dedo en el aire y sobre la hoja, después con lápiz. Muestra que las letras se empiezan desde arriba.
-3. **Buscar y rodear:** encuentren todas las I y las i, y cuenten cuántas hay. Hay seis escondidas.
-4. **Dibujar:** en el recuadro, un dibujo de algo que empiece con I. Si quieren, escribe el nombre debajo mientras lo dictan.
+A los 4 años, deja dos imágenes visibles y nómbralas. A los 5, pide que encuentren la i minúscula en un rótulo como *isla*. Fíjate si usan el punto como pista y si también reconocen la mayúscula.
 
-## Una actividad para completar
-
-Prueben qué cosas atrae un imán, como en los [experimentos sencillos](/actividades/experimentos-sencillos-nivel-inicial/).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 
