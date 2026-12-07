@@ -6,6 +6,7 @@ edades: ['4', '5']
 duration: '20 a 25 minutos'
 published: 2026-11-20
 image: luz-y-sombras
+draft: false
 ---
 
 Con una linterna, una figura de cartón y una hoja blanca, el grupo puede investigar cómo cambia una sombra. Coloca todo sobre una mesa estable. Dirige la luz hacia la hoja y evita apuntarla hacia los ojos.
@@ -26,4 +27,3 @@ Con 4 años, ofrece dos posiciones y una pregunta breve. Con 5, deja que elijan 
 
 - [Imprimir la ficha de objetos y sombras](/fichas/ficha-unir-sombras/)
 - [Currículo de Educación Infantil de España sobre exploración del entorno](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/descubrimiento.html)
-- [Consultar orientaciones de Head Start sobre la indagación en el aula](https://www.headstart.gov/es/teaching-practices/article/interacciones-y-entornos-para-fomentar-la-participacion)

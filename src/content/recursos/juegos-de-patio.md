@@ -4,6 +4,8 @@ description: 'Juegos tradicionales y de movimiento para el patio, con cómo se j
 category: juegos
 edades: ['3', '4', '5']
 published: 2026-11-14
+updated: 2026-12-07
+draft: false
 ---
 
 El patio no es solo un recreo: es un espacio para aprender a esperar el turno, a respetar una regla, a coordinar el cuerpo con el de los demás. Estos diez juegos se pueden hacer con muy pocos materiales y se adaptan a cualquier edad cambiando una regla o el tamaño del espacio.
@@ -54,11 +56,11 @@ El patio no es solo un recreo: es un espacio para aprender a esperar el turno, a
 
 ## 7. La gallina ciega
 
-**Cómo se juega:** un niño con los ojos vendados intenta atrapar a los demás, que se mueven dentro de un espacio marcado. Cuando atrapa a alguien, intenta adivinar quién es tocándole el pelo o la ropa.
+**Cómo se juega:** una persona se queda sentada junto a la docente, de espaldas al grupo. La docente invita a otra a decir «Aquí estoy». Quien escucha señala de dónde vino la voz o intenta reconocerla. Cambien los roles cuando el grupo quiera.
 
-**Variantes:** con niños de 3 años, reemplaza la venda por cerrar los ojos un ratito, porque a muchos niños les da miedo.
+**Variantes:** con 3 años, ofrece dos lugares cercanos desde donde se pueda oír la voz. Con 5, alterna las posiciones y pide que cuenten qué escucharon para decidir. Si alguien prefiere usar pistas visuales, puede mostrar desde qué lugar se dio la señal.
 
-**Qué pone en juego:** orientación espacial, percepción táctil, confianza.
+**Qué pone en juego:** escucha, orientación y espera del turno.
 
 ## 8. La rayuela
 

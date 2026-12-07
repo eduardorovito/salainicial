@@ -6,11 +6,12 @@ edades: ['3', '4', '5']
 duration: '3 encuentros de 25 minutos'
 published: 2026-11-25
 image: portada-bloques
+draft: false
 ---
 
 <!-- BORRADOR: cotejar los objetivos con el diseño curricular vigente antes de publicar. -->
 
-Xul Solar (Alejandro Xul Solar, 1887–1963) fue un pintor argentino que imaginó ciudades, casas y mundos fantásticos. Inventó además idiomas y juegos. Su casa en Buenos Aires, en Laprida 1212, es hoy el [Museo Xul Solar](https://www.xulsolar.org.ar/museo-e.html), que abrió en 1993.
+Xul Solar (Alejandro Xul Solar, 1887–1963) fue un pintor argentino que imaginó ciudades, casas y mundos fantásticos. Inventó además idiomas y juegos. Su casa en Buenos Aires, en Laprida 1212, es hoy el [Museo Xul Solar](https://www.xulsolar.org.ar/), que abrió en 1993.
 
 En el aula, el proyecto invita a imaginar un barrio con formas, caminos y señales, a partir de la mirada en sus obras.
 
@@ -51,4 +52,4 @@ Registra cómo los niños ubican los lugares, qué señales inventan y cómo exp
 
 ## Fuentes
 
-- Museo Xul Solar, Fundación Pan Klub: [xulsolar.org.ar](https://www.xulsolar.org.ar/museo-e.html).
+- [Archivo del artista](https://archivo.xulsolar.org.ar/collections/show/10), Fundación Pan Klub y Museo Xul Solar.

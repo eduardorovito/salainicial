@@ -54,7 +54,7 @@ const secciones = [
     foto: 'juegos',
     short: 'Juegos de patio, de mesa y de movimiento',
     intro:
-      'Juegos probados en el aula y en el patio, con variantes por edad, materiales y lo que cada uno pone en juego. Muchos son tradicionales en toda América Latina y se arman con lo que hay en cualquier escuela.',
+      'Juegos para el aula y el patio, con variantes por edad, materiales y el propósito de cada propuesta. Incluye juegos tradicionales que se pueden adaptar al espacio de la escuela.',
   },
   {
     id: 'actividades',

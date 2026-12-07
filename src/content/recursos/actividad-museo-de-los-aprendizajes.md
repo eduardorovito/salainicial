@@ -1,10 +1,11 @@
 ---
 title: 'Un museo de los aprendizajes: cerrar el año contando historias'
-description: 'Una actividad de cierre para niños de 3 a 5 años que combina juego simbólico, expresión oral y documentación de experiencias del aula.'
+description: 'Actividad de cierre para docentes con grupos de 3 a 5 años. Armen un museo del aula con producciones, cartelas y relatos del grupo.'
 category: actividades
 edades: ['3', '4', '5']
 duration: 'Dos encuentros de 20 a 30 minutos'
 published: 2026-12-04
+draft: false
 ---
 
 Un museo no necesita vitrinas ni objetos extraordinarios. Una construcción de bloques, un dibujo o una herramienta utilizada durante un proyecto pueden convertirse en piezas de una exposición que los niños preparen y expliquen. La propuesta invita a recuperar experiencias del año sin convertir el cierre en una prueba de rendimiento.

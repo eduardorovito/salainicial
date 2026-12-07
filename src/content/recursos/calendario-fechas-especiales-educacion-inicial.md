@@ -4,7 +4,9 @@ description: 'Días internacionales para trabajar en el aula con niños de 3 a 5
 category: efemerides
 edades: []
 published: 2026-11-18
+updated: 2026-12-07
 image: efemerides
+draft: false
 ---
 
 Cada país tiene sus fechas patrias, pero hay días que se celebran en toda América Latina y en España. Este calendario reúne los días internacionales que mejor funcionan con niños de 3 a 5 años, con una idea breve para llevar al aula. Combínalo con el calendario escolar oficial de tu país.
@@ -47,13 +49,13 @@ Cada país tiene sus fechas patrias, pero hay días que se celebran en toda Amé
 | Fecha | Día | Una idea para el aula |
 | --- | --- | --- |
 | 20 de noviembre | [Día Mundial de las Infancias](https://www.unicef.org/es/actua/iniciativas/dia-mundial-de-la-infancia) | Conversar sobre los derechos de niñas y niños. Dibuja con el grupo dónde pueden jugar, aprender y pedir ayuda. |
-| 3 de diciembre | Día Internacional de las Personas con Discapacidad | Jugar a juegos que se hacen sin mirar o sin hablar, y conversar sobre cómo nos comunicamos. |
+| 3 de diciembre | Día Internacional de las Personas con Discapacidad | Revisar un juego conocido y acordar cómo facilitar que participe una persona que necesite otra forma de recibir la consigna. Prueben combinar un gesto, un dibujo y una indicación oral. |
 
 ## Fechas que cambian según el país
 
 Algunas fechas importantes en la escuela se celebran en días distintos en cada país:
 
-- **Día del Niño:** el nombre y la fecha cambian según el país. En México se celebra el 30 de abril, en Chile el segundo domingo de agosto y en Argentina el tercer domingo de agosto, según el [Decreto 562/2025](https://www.argentina.gob.ar/normativa/nacional/decreto-562-2025-416054/texto).
+- **Día de las Infancias:** el nombre y la fecha cambian según el país. En [México se celebra el 30 de abril](https://www.gob.mx/conapo/articulos/dia-de-la-nina-y-el-nino-300594?idiom=es). En Argentina es el tercer domingo de agosto, con la denominación oficial «Día del Niño» en el [Decreto 562/2025](https://www.argentina.gob.ar/normativa/nacional/decreto-562-2025-416054/texto). En Chile, consulta el calendario local para el año de trabajo.
 - **Día de la Madre y del Padre:** varían de país en país.
 - **Día del Maestro:** el 15 de mayo en México, el 11 de septiembre en Argentina, el 6 de julio en Perú, entre otros.
 - **Fiestas patrias:** cada país tiene las suyas. Para Argentina, mira las [efemérides de Argentina para nivel inicial](/efemerides/efemerides-argentina-nivel-inicial/).

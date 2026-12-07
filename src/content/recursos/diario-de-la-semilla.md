@@ -4,7 +4,9 @@ description: 'Ficha para imprimir con seis recuadros para dibujar una planta del
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
+updated: 2026-12-07
 sheet: diario-semilla
+draft: false
 ---
 
 Una hoja para registrar cómo crece una semilla durante dos semanas. Tiene seis recuadros (días 1, 3, 5, 7, 10 y 14), cada uno con una maceta dibujada para completar la planta y una columna de cuadritos para "medirla" en dedos.
@@ -37,7 +39,7 @@ Elige semillas que germinen rápido y se vean bien:
 ## Variantes
 
 - **Con 4 años:** hagan una sola planta grupal y completen un diario entre todos, en un afiche grande.
-- **Con 5 años:** siembren dos semillas iguales, una con luz y otra en un armario, y comparen los dos diarios.
+- **Con 5 años:** cuando las dos plantas hayan brotado, pongan una en un lugar luminoso y la otra en un sitio con menos luz. Usen el mismo tipo de recipiente, mantengan condiciones parecidas de temperatura y riego, y comparen lo que observan en los dos diarios. Si falta un brote el día de registro, dibujen lo que ven y acuerden cuándo mirarán de nuevo.
 
 ## Consejos
 

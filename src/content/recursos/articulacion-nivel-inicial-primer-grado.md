@@ -5,6 +5,7 @@ category: planificaciones
 edades: ['5']
 duration: '3 encuentros de 20 a 35 minutos'
 published: 2026-11-20
+draft: false
 ---
 
 Esta propuesta ayuda a conocer el próximo espacio escolar. Puedes adaptarla si en tu país se habla de kínder, preescolar, sala de 5 o primero de primaria. Acuerda con el otro equipo docente una actividad compartida, por ejemplo una lectura breve y una exploración de materiales.
@@ -27,4 +28,4 @@ Registra cómo busca información, qué apoyo usa para participar y qué idea ca
 
 - [Planificación para cerrar el ciclo](/planificaciones/planificacion-cierre-de-ciclo-nivel-inicial/)
 - [Serie Transiciones de la Dirección Nacional de Educación Primaria de Argentina](https://www.argentina.gob.ar/nivelesymodalidades/direccion-nacional-de-educacion-primaria)
-- [Recursos de Head Start sobre entornos y transiciones](https://www.headstart.gov/es/teaching-practices/article/interacciones-y-entornos-para-fomentar-la-participacion)
+- [Orientaciones para transiciones educativas de la Subsecretaría de Educación Parvularia de Chile](https://parvularia.mineduc.cl/recursos/orientaciones-transiciones-ep/)

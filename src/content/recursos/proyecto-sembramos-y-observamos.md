@@ -5,8 +5,10 @@ category: planificaciones
 edades: ['4', '5']
 duration: '3 a 5 semanas'
 published: 2026-11-18
+updated: 2026-12-07
 image: semillas
 fotoComplementaria: true
+draft: false
 ---
 
 Cada niño siembra su propia semilla, la cuida todos los días y registra lo que cambia en un diario. En paralelo, el grupo arma una pequeña huerta o almácigo. La idea está inspirada en una práctica muy extendida en las escuelas de Japón, donde los niños más pequeños cultivan una planta propia y la observan durante semanas.
@@ -25,7 +27,7 @@ Cuidar algo vivo enseña cosas que no se aprenden de otra manera: la paciencia, 
 ## Contenidos
 
 **Indagación del ambiente natural**
-- Las plantas como seres vivos: necesitan agua, luz y tierra.
+- Las plantas como seres vivos: observar qué cambia cuando una semilla brota y cómo influyen el agua y la luz en distintos momentos del crecimiento.
 - Partes de la planta: raíz, tallo, hojas.
 - Cambios en el crecimiento a lo largo de los días.
 
@@ -54,7 +56,7 @@ Cuidar algo vivo enseña cosas que no se aprenden de otra manera: la paciencia, 
 5. **El diario de la semilla.** Entrega la [ficha del diario](/fichas/diario-de-la-semilla/) y completen el primer recuadro el mismo día.
 6. **Encargados del riego.** Armen un cuadro de responsables para regar, como los encargados del día que se usan en los jardines japoneses.
 7. **Observaciones.** Cada dos o tres días, miren las plantas, comparen con el dibujo anterior y midan con los dedos.
-8. **Un experimento.** Pongan una planta lejos de la luz y otra junto a la ventana. Anticipen qué va a pasar y comprueben al cabo de una semana.
+8. **Un experimento.** Cuando ambas hayan brotado, coloca una planta en un lugar luminoso y otra en un sitio con menos luz. Usa plantas de la misma especie en recipientes similares. Mantén parecidas la temperatura y la cantidad de agua. Observen al inicio y al cabo de una semana. El grupo puede comparar color, hojas y altura y señalar si algún otro cambio pudo influir.
 9. **La huerta o almácigo.** Trasplanten las plantas más fuertes a un cantero o a macetas grandes. Si es posible, sumen lechuga, perejil o rabanito, que crecen rápido.
 
 ### Cierre: ¿qué aprendimos?

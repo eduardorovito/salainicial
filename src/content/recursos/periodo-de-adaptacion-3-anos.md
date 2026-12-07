@@ -1,13 +1,15 @@
 ---
-title: 'Período de adaptación con niños de 3 años: cómo organizarlo'
-description: 'Guía práctica para el período de adaptación: la entrevista con las familias, el horario progresivo, los rituales y qué hacer cuando un niño llora.'
+title: 'Período de adaptación a los 3 años: guía para docentes'
+description: 'Cómo acordar con las familias el ingreso al aula de 3 años. Incluye un guion de bienvenida y un registro para decidir el próximo apoyo.'
 category: blog
 edades: ['3']
 published: 2026-11-01
+updated: 2026-12-07
+draft: false
 image: portada
 ---
 
-Para muchos niños de 3 años, el jardín es la primera vez que pasan varias horas lejos de su familia, en un lugar nuevo y con adultos que no conocen. El período de adaptación es el tiempo que les damos para construir confianza. Bien organizado, deja una base que dura todo el año.
+En el ingreso al aula de 3 años, las niñas y los niños conocen un espacio, rutinas y personas nuevas. Usa esta guía para acordar con las familias cómo será la llegada, preparar una primera propuesta de juego y decidir qué apoyo repetir al día siguiente.
 
 ## Antes del primer día
 
@@ -19,45 +21,58 @@ Para muchos niños de 3 años, el jardín es la primera vez que pasan varias hor
 - ¿Usa pañal, chupete o algún objeto para dormir?
 - ¿Hay algo que nos quieran contar para conocerlo mejor?
 
-Anota las respuestas en una ficha por niño. El primer día, saber que a Joaquín lo tranquiliza que le canten va a hacer la diferencia.
+Registra lo necesario para acompañar el ingreso y conserva esa información en el registro privado del centro. Acuerda quién recibe al niño, cómo será la despedida y en qué momento volverá la persona que lo acompaña.
 
-**El aula preparada.** Pocos materiales, a la vista y al alcance, en sectores claros. Un exceso de estímulos abruma a los niños más que ayudarlos.
+**El aula preparada.** Deja dos opciones sencillas cerca de la entrada, como bloques grandes y un libro con ilustraciones. Mantén un lugar donde se pueda mirar la actividad antes de incorporarse.
 
 ## Un horario progresivo
 
-El horario se extiende de a poco, según cómo responda cada grupo. Un esquema posible para dos semanas:
+Acuerda con el equipo y la familia qué posibilidades ofrece tu centro. Si el horario es fijo, puedes mantener los mismos apoyos de llegada y ajustar la primera actividad, la persona que acompaña y el lugar donde recibe al grupo.
 
-| Días | Duración | Familias |
-| --- | --- | --- |
-| 1 y 2 | 1 hora | Se quedan en el aula |
-| 3 y 4 | 1 hora y media | Se quedan los primeros minutos y después esperan cerca |
-| 5 a 7 | 2 horas | Se despiden en la puerta |
-| 8 a 10 | Horario completo | Se despiden en la puerta |
+- **Si necesita conocer el espacio con su acompañante.** Cuando el centro lo permite, comparte una actividad breve y anticipa cómo se despedirán.
+- **Si ya reconoce a quien le recibe.** Mantén el mismo saludo y acuerda un lugar conocido para despedirse. Ofrece la misma actividad inicial durante los primeros encuentros.
+- **Si comienza a participar y busca ayuda cuando la necesita.** Anticipa la siguiente rutina y comprueba cómo responde antes de cambiar otro apoyo.
 
-Es una guía, no una regla. Cada niño tiene su tiempo, y conviene acordar con cada familia si necesita algunos días más.
+Usa lo que observas para decidir cuándo repetir o ajustar cada paso. Acuerden con la familia cuándo revisar el plan.
 
 ## Rituales que dan seguridad
 
-Los niños de 3 años se tranquilizan cuando saben qué viene después. Algunas rutinas que ayudan:
+Para anticipar qué viene después, puedes repetir algunas rutinas de llegada:
 
 - **Un saludo de llegada** que se repita todos los días, como una canción o un lugar para dejar la mochila con su foto.
 - **Un momento de ronda** corto, para mirarse y saber quién vino.
-- **Un orden fijo** del día: juego en sectores, merienda, patio, cuento, despedida.
+- **Una secuencia reconocible** del día. Muestra con una imagen la actividad que sigue y avisa cuando haya un cambio.
 - **Un cartel de rutinas** con fotos, para que puedan anticipar qué sigue.
 
 ## Cuando un niño llora
 
-Llorar es una reacción esperable y no significa que el período de adaptación esté saliendo mal.
+El llanto puede aparecer durante la despedida. Observa qué pasa después y qué formas de acompañamiento acepta.
 
-- **Nombra lo que siente:** "Estás triste porque mamá se fue. Va a volver después del patio".
-- **No lo distraigas con engaños.** Que la familia se despida siempre, aunque cueste. Irse a escondidas genera más angustia.
-- **Ofrece un objeto de casa**, como un muñeco o una foto de la familia, que puede guardar en su mochila.
-- **Dale tiempo.** Algunos niños necesitan quedarse en brazos o mirar desde un costado antes de animarse a jugar.
+- **Nombra lo que ves y ofrece compañía.** «Te veo llorar. Me quedo aquí contigo».
+- **Anticipa el reencuentro con algo que vaya a ocurrir de verdad.** «Tu abuelo volverá después de la merienda», si ese es el horario acordado.
+- **Ofrece una referencia conocida.** Puede ser un objeto acordado con la familia o un lugar cercano a quien le recibió.
+- **Da tiempo para mirar.** Deja abierta la opción de participar cuando quiera y vuelve a ofrecerla más adelante.
 
-Si después de varias semanas un niño sigue muy angustiado, conversa con la familia y con el equipo de conducción para pensar juntos otras estrategias.
+Si la angustia se repite y le cuesta aceptar compañía o encontrar momentos de calma, comparte observaciones concretas con la familia y el equipo para ajustar el apoyo.
+
+## Un guion para los primeros minutos en la puerta
+
+Antes de recibir al grupo, prepara los bloques y el libro. Ten a mano una imagen de la actividad que ocurrirá justo antes de la salida. El guion dura unos minutos y puedes pausarlo si la niña o el niño necesita más tiempo.
+
+1. **Saluda y muestra una opción.** «Hola, hoy te recibo yo. Aquí están los bloques. Puedes mirar o elegir uno».
+2. **Acompaña la despedida acordada.** Cuando sea el momento, deja que la persona que le acompaña se despida. Después, señala la imagen: «Cuando terminemos la merienda, vendrán a buscarte».
+3. **Ofrece una acción pequeña.** «Puedes poner un bloque conmigo». Si prefiere mirar, acerca la bandeja y deja el espacio disponible para cuando quiera tomar una pieza.
+
+### Registro para preparar el próximo ingreso
+
+Anota **cómo entró, qué apoyo aceptó y qué vas a repetir o ajustar**. Ejemplo ficticio: «Entró de la mano y se quedó junto a la puerta. Aceptó sentarse cerca de mí cuando acerqué los bloques. Mañana esperaré en el mismo lugar y dejaré la bandeja a su alcance». Puedes seguir el progreso con el [modelo de registro de observación](/blog/registro-de-observacion-nivel-inicial/).
 
 ## El trabajo con las familias
 
-Las familias también atraviesan el período de adaptación. Cuéntales qué hizo su hijo durante el día, muéstrales fotos de los primeros juegos y escucha sus miedos. Una familia tranquila transmite tranquilidad.
+Al final de la jornada, comparte una observación breve por el canal acordado con la familia y escucha qué notaron en casa. «Hoy miró desde la puerta y después eligió un bloque» describe algo que ocurrió y ayuda a decidir qué repetir mañana.
 
-> **Un recurso simple:** al final de cada jornada, un cuaderno o un mensaje con una frase sobre cada niño ("Hoy Sofía jugó en el sector de bloques y se rió mucho"). Para la familia, vale oro.
+Para organizar entrevistas y mantener el intercambio durante el año, consulta [Trabajo con las familias en el aula](/blog/trabajo-con-las-familias-en-sala/).
+
+## Lectura complementaria
+
+- [Orientaciones para la acogida y familiarización en el inicio del año](https://parvularia.mineduc.cl/recursos/orientaciones-familiarizacion/), de la Subsecretaría de Educación Parvularia de Chile. Reúne pautas para coordinar el acompañamiento entre equipos educativos y familias.

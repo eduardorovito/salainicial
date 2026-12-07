@@ -1,23 +1,24 @@
 ---
 title: 'Pensamiento lógico en preescolar: actividades por edad'
-description: 'Guía para docentes con fichas, juegos y actividades de conteo, clasificación, medición y orientación espacial para grupos de 3 a 5 años.'
+description: 'Guía para docentes con grupos de 3 a 5 años. Usa un reto de diez minutos para elegir entre actividades de conteo, clasificación y patrones.'
 category: blog
 edades: ['3', '4', '5']
 duration: '7 minutos de lectura'
 published: 2026-11-20
+updated: 2026-12-05
+draft: false
 ---
 
 Elige un reto que puedas presentar con objetos, movimiento o imágenes. Las propuestas de esta guía se pueden combinar durante la semana. Usa las edades como orientación y ajusta la dificultad según lo que observes en el grupo.
 
 ## ¿Qué quieres trabajar?
 
-| Propósito | Para empezar | Para ampliar |
-| --- | --- | --- |
-| Contar una colección | [Mercado de las cantidades](/juegos/mercado-de-las-cantidades/) | [Números del 11 al 20 con marcos de diez](/fichas/ficha-numeros-del-11-al-20/) |
-| Agrupar por un criterio | [Tarjetas de forma y tamaño](/fichas/ficha-clasificar-formas-y-tamanos/) | [Inventar o continuar un patrón](/fichas/ficha-patrones-series/) |
-| Describir un recorrido | [Circuito con palabras de posición](/juegos/juego-circuito-espacial/) | [Laberintos sencillos](/fichas/ficha-laberintos-preescolar/) |
-| Comparar longitudes | Alinea dos objetos y compara dónde terminan. | [Secuencia para medir con bloques](/planificaciones/secuencia-medimos-con-bloques/) |
-| Ordenar pasos | [Tarjetas de secuencias temporales](/fichas/ficha-secuencias-temporales/) | [Unir puntos en orden numérico](/fichas/ficha-unir-puntos-del-1-al-12/) |
+- **Contar una colección.** En el [mercado de las cantidades](/juegos/mercado-de-las-cantidades/), pide una cantidad que el grupo pueda preparar y comprobar moviendo un objeto por cada número. La [ficha de conteo del 1 al 5](/fichas/ficha-contar-del-1-al-5/) sirve para registrar colecciones pequeñas. Los [marcos de diez del 11 al 20](/fichas/ficha-numeros-del-11-al-20/) vienen después, cuando el grupo puede formar una decena y contar los objetos que quedan.
+- **Agrupar por un criterio.** Usa las [tarjetas de forma y tamaño](/fichas/ficha-clasificar-formas-y-tamanos/) para agrupar por forma. Mezcla las piezas de nuevo y vuelve a agrupar por tamaño.
+- **Reconocer qué parte se repite.** Arma una fila con objetos o gestos y repite el mismo grupo de principio a fin. Cuando puedan mostrar qué dos o tres elementos se repiten, prueba una fila de la [ficha de patrones](/fichas/ficha-patrones-series/).
+- **Describir un recorrido.** Haz el [circuito con palabras de posición](/juegos/juego-circuito-espacial/) con el cuerpo. Para pasar al papel, anticipa con el dedo el siguiente tramo de un [laberinto sencillo](/fichas/ficha-laberintos-preescolar/).
+- **Comparar longitudes.** [Alinea dos tiras](/fichas/ficha-comparar-longitudes-con-tiras/) desde el mismo punto y mira dónde terminan. Para medir con una unidad que se repite, usa la [secuencia de medición con bloques](/planificaciones/secuencia-medimos-con-bloques/).
+- **Ordenar los pasos de una acción.** Elige una rutina conocida y muéstrala con [tarjetas de secuencias temporales](/fichas/ficha-secuencias-temporales/). Pide que expliquen qué pasa primero y qué necesita ocurrir después.
 
 ## Una idea para cada grupo
 
@@ -27,6 +28,23 @@ Elige un reto que puedas presentar con objetos, movimiento o imágenes. Las prop
 
 Cierra con una pregunta que dé lugar a varias estrategias. Puedes preguntar qué pista usaron para clasificar o por qué el resultado de una medición cambió. Recoge una respuesta oral, un dibujo o una demostración para decidir el siguiente desafío.
 
+## Un reto de diez minutos para elegir la próxima actividad
+
+Reúne a tres o cuatro niñas y niños. Ten a mano cuatro vasos plásticos y cuatro bloques grandes. Usa objetos de un mismo color si quieres que la forma o el tipo de objeto destaquen. Haz las propuestas de a una y quédate en la que permita al grupo mostrar cómo piensa.
+
+1. **Agrupar.** Pon un vaso y un bloque como muestras. Entrega dos objetos mezclados y pregunta «¿Dónde pondrías este?». Si la persona duda, acerca el objeto a las dos muestras y deja que lo coloque. Anota si puede usar la misma regla con la segunda pieza.
+2. **Contar.** Junta tres vasos. Pide «Dame tres vasos para esta mesa». Después pregunta «¿Cómo podemos comprobar que son tres?». Si cuenta el mismo vaso dos veces, haz un lugar para los vasos ya contados y deja que los mueva uno por uno.
+3. **Continuar un patrón.** Arma vaso, bloque, vaso, bloque. Muestra la fila y ofrece un vaso y un bloque: «¿Qué pondrías ahora? ¿Y después?». Si elige solo la primera pieza, toca las dos primeras y luego las dos siguientes para mostrar los grupos. Pide que complete otro grupo con las dos piezas.
+
+**Ajusta el punto de partida.** A los 3 años, comienza con dos objetos para agrupar o con un pedido de uno o dos vasos. A los 4, invita a hacer el pedido y después a copiar una fila breve con objetos grandes. A los 5, propón que una pareja arme una fila y otra la continúe con gestos, por ejemplo, una palmada y un toque en las piernas. Usa estos ejemplos según lo que cada grupo puede mostrar con apoyo.
+
+### Qué anotar para decidir mañana
+
+Apunta **lo que hizo, el apoyo que recibió y la siguiente propuesta**. Ejemplo ficticio: «Agrupó vasos con vasos. Al contar tres, volvió a señalar uno. Después de moverlos de a uno, terminó el pedido. Mañana repetiremos el mercado con pedidos pequeños antes de pasar a la ficha». Para guardar este tipo de notas, usa el [modelo de registro de observación](/blog/registro-de-observacion-nivel-inicial/).
+
+## Fuentes para docentes
+
 - [Programa de preescolar de la SEP, México](https://educacionbasica.sep.gob.mx/wp-content/uploads/2024/06/Programa_Sintetico_Fase-2.pdf)
 - [Currículo de Educación Infantil de España](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/descubrimiento/criterios-evaluacion-segundo-ciclo.html)
 - [Guía del Institute of Education Sciences sobre matemáticas tempranas](https://ies.ed.gov/ncee/wwc/practiceguide/18)
+- [Clasificamos el mundo: colores, tamaños y formas](https://descargas.intef.es/recursos_educativos/RED_ES/01_Infantil/3/I_3_003_2025_0053/index.html), de Planificación de Entornos Tecnológicos (PENTEC), publicado por el INTEF. Secuencia de varias sesiones para docentes de grupos de 5 años que quieran ampliar el trabajo de clasificación.
