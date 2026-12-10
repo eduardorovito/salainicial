@@ -1,44 +1,51 @@
 ---
 title: 'Trabajo con las familias en la sala de nivel inicial'
-description: 'Cómo construir una relación de confianza con las familias: la comunicación diaria, las entrevistas y las formas de compartir lo que pasa en la sala.'
+description: 'Guía para docentes con grupos de 3 a 5 años. Acuerda un canal, prepara un mensaje semanal y organiza las conversaciones privadas.'
 category: blog
 edades: ['3', '4', '5']
 published: 2026-11-24
+updated: 2026-12-10
+draft: false
 ---
 
-En nivel inicial, la familia es la primera referencia del niño. Cuando el adulto de la casa y la docente trabajan con la misma información y el mismo propósito, el niño se siente más seguro y las propuestas de la sala tienen más sentido para él.
+Puedes dar a las familias una idea concreta de lo que ocurre en el aula y abrir un espacio para que cuenten lo que observan en casa. Empieza con un canal acordado, un mensaje breve y una pregunta que se pueda responder sin preparar materiales.
 
-Esa alianza no aparece sola. Se construye con comunicación frecuente, respeto por lo que cada familia sabe de su hijo y acuerdos claros sobre cómo se trabaja en la sala.
+## Acuerda cómo van a comunicarse
 
-## Empezar con una entrevista
+En la primera conversación, pregunta cómo prefiere la familia recibir información y en qué momentos puede responder. Si el canal escrito le resulta difícil, acuerda una alternativa que tu centro pueda sostener, como una nota en el cuaderno, una llamada breve o una conversación en un horario pactado. Pregunta también en qué lengua prefiere conversar.
 
-Antes o durante los primeros días, una conversación breve sirve para conocer al niño desde su casa: qué le gusta, qué lo calma, cómo duerme, si tiene algún objeto que lo acompañe y qué expectativas tiene la familia. Anota lo que te cuentan y vuelve a esas notas cuando observes al niño en la sala.
+Informa al grupo de familias qué tipo de avisos compartes por el canal habitual y cómo contactarte para tratar un tema personal. Si estás recibiendo al grupo al inicio del ciclo, puedes sumar estas preguntas a la [organización del período de adaptación](/blog/periodo-de-adaptacion-3-anos/).
 
-Pregunta también cómo prefiere la familia recibir la información. Algunas personas quieren mensajes diarios cortos, otras prefieren un encuentro semanal. Acordarlo al principio evita malentendidos.
+## Prepara un mensaje semanal en diez minutos
 
-## Comunicar lo que pasa en la sala
+1. **Elige una escena del grupo.** Recupera una actividad que puedas describir con un detalle observable. Usa una nota del aula o una producción colectiva sin datos identificables.
+2. **Escribe tres líneas.** Cuenta qué hicieron, qué pregunta quedó abierta y cómo pueden responder quienes quieran hacerlo. Usa el canal y el horario acordados.
+3. **Recupera una idea en el aula.** Lee las respuestas antes de la siguiente actividad. Si una familia propone un material o una forma de jugar, puedes retomarla con el grupo sin mencionar quién la envió. Cuenta después qué pudieron probar.
 
-Cuando la familia sabe qué se hizo en el día, puede conversar con el niño con más preguntas concretas que "¿qué hiciste hoy?". Algunas formas simples:
+### Modelo para copiar
 
-- **Una frase por niño al final del día**, sobre algo que hizo o aprendió. Que sea positivo y real.
-- **Fotos de procesos, no solo de resultados**: el niño construyendo, probando, equivocándose y corrigiendo.
-- **Un cuaderno o carpeta viajera** con dibujos, fichas y pequeños registros que el niño pueda mostrar en casa.
-- **Un espacio para preguntas**, con un horario claro para contestarlas.
+> Esta semana exploramos **[actividad]**. Vimos que **[detalle concreto]**. Si en casa quieren conversar, pueden preguntar **[pregunta breve]**. Quien quiera compartir una idea puede **[forma y momento para responder]**.
 
-Evita publicar fotos de otros niños sin permiso. Y no compartas datos personales de terceros en grupos abiertos.
+### Ejemplo ficticio para un grupo de 4 años
 
-## Cuando algo no va bien
+> Esta semana hicimos sombras con una linterna. Al acercar un bloque a la luz, su sombra ocupó más espacio en la pared. Si aparece una sombra en casa o en el camino, pueden preguntar «¿Qué está haciendo esa sombra?». Si quieren, envíen una frase o un audio corto por el canal del centro antes del jueves.
 
-Hay momentos difíciles: un niño que llora al entrar, un conflicto con otro compañero, un cambio en casa que se nota en la sala. En esos casos conviene hablar en persona o por una vía privada, con tiempo, sin tomar el tema en la puerta. Describe lo que observaste con hechos concretos ("hoy se quedó en el rincón de lectura y no quiso sumarse al círculo") antes de sacar conclusiones.
+En el siguiente encuentro puedes retomar una idea que llegue, como mover el objeto, y pedir al grupo que señale qué cambió. Prepara la exploración con el [experimento de luz y sombras](/actividades/experimento-luz-y-sombras/).
 
-Si hace falta, propone un acuerdo pequeño y revisarlo en unos días. Un cambio chico y sostenido suele funcionar mejor que muchos cambios juntos.
+## Ajusta la pregunta al grupo
 
-## Lo que sostiene la confianza
+- **3 años.** Invita a mirar y señalar algo cotidiano. «¿Dónde ves una sombra?». La familia puede contar el gesto que hizo la niña o el niño.
+- **4 años.** Propón mirar el efecto de un movimiento. «¿Qué hizo tu sombra cuando moviste el brazo?». Pueden mostrarlo con un gesto o contarlo.
+- **5 años.** Pide que expliquen un cambio con una observación concreta. «¿Qué cambió en la sombra cuando acercaste el bloque a la linterna?». Un dibujo o una demostración también sirven.
 
-La coherencia es lo que más importa: que lo que decís hoy sea lo mismo que hacés mañana, que los horarios se cumplan y que los acuerdos se revisen cuando ya no sirven. Cuando una familia ve que la docente conoce a su hijo, está más dispuesta a acompañar las propuestas de la sala.
+La invitación es opcional e incluye al grupo completo. En el aula, retoma la propuesta con todas las niñas y los niños.
 
-Para profundizar en el valor de las relaciones cálidas y constantes en la primera infancia, el [Center on the Developing Child de Harvard](https://developingchild.harvard.edu/) tiene materiales en español.
+## Usa un canal privado para situaciones individuales
 
-## Fuentes
+Si necesitas hablar de un cambio que observaste, concierta un momento y prepara una escena breve con la [guía de registro de observación](/blog/registro-de-observacion-nivel-inicial/). Puedes empezar así: «Hoy, al organizar los materiales, se quedó cerca de mí y señaló la caja cuando le pregunté qué quería usar. ¿En casa hay alguna forma de ofrecer opciones que les haya servido?». Escucha la respuesta y acuerda una acción pequeña que puedas retomar con el equipo. Usa los canales autorizados por el centro para los registros y las imágenes.
 
-- Center on the Developing Child, Universidad de Harvard: [developingchild.harvard.edu](https://developingchild.harvard.edu/).
+Después de dos envíos, revisa qué tipo de respuestas llegaron y si pudiste recuperar alguna idea en el aula. Si hay poca participación, pregunta en un intercambio habitual si resulta más fácil responder en otro momento o de otra forma.
+
+## Lectura complementaria
+
+- Instituto Nacional de las Cualificaciones, España. [Guía de evidencias ECP1027_3, intercambio de información con las familias](https://incual.educacion.gob.es/documents/20195/21039754/GEC_ECP1027_3.pdf/81ad00d7-b2c1-ec58-b7ba-2a4d509dff06?download=true&t=1753087253435&version=1.0#page=4).
