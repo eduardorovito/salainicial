@@ -8,7 +8,7 @@ import CatIcon from '../../components/CatIcon.astro';
 import Foto from '../../components/Foto.astro';
 import { fotos, fotoDeRecurso, fotosSinRepetir } from '../../data/fotos';
 import { site } from '../../site.config.mjs';
-import { getRecursos, categoriaDe, formatoFecha, fechaDe, urlDe, edadesTexto, type Recurso } from '../../lib/recursos';
+import { getRecursos, categoriaDe, formatoFecha, fechaDe, urlDe, edadesTexto, esIndexable, type Recurso } from '../../lib/recursos';
 
 export async function getStaticPaths() {
   const recursos = await getRecursos();
@@ -74,7 +74,7 @@ const jsonLd = {
 };
 ---
 
-<Base title={title} description={description} type="article" jsonLd={jsonLd} ogImage={`/og/${category}/${recurso.id}.jpg`}>
+<Base title={title} description={description} type="article" jsonLd={jsonLd} ogImage={`/og/${category}/${recurso.id}.jpg`} noindex={!esIndexable(recurso)}>
   <article class="container recurso">
     <nav class="breadcrumb no-print" aria-label="Ruta">
       <a href="/">Inicio</a>

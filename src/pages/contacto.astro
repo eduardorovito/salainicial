@@ -18,8 +18,12 @@ import { site, redes } from '../site.config.mjs';
     Si nos envías fotos de producciones de los niños, por favor no incluyas caras ni nombres completos. Cuidar su
     privacidad también es parte de nuestro trabajo.
   </p>
-  <h2 id="redes">Redes sociales</h2>
-  <ul>
-    {redes.map(({ id, nombre }) => <li id={id}><strong>{nombre}</strong> · Próximamente</li>)}
-  </ul>
+  {redes.length > 0 && (
+    <>
+      <h2 id="redes">Redes sociales</h2>
+      <ul>
+        {redes.map(({ id, nombre, url }) => <li id={id}><a href={url} rel="noopener"><strong>{nombre}</strong></a></li>)}
+      </ul>
+    </>
+  )}
 </TextPage>
