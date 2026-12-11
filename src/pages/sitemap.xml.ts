@@ -1,9 +1,9 @@
 import type { APIRoute } from 'astro';
 import { site, categories, edades } from '../site.config.mjs';
-import { getRecursos, urlDe, fechaDe, urlEdad } from '../lib/recursos';
+import { getRecursos, urlDe, fechaDe, urlEdad, esIndexable } from '../lib/recursos';
 
 export const GET: APIRoute = async () => {
-  const recursos = await getRecursos();
+  const recursos = (await getRecursos()).filter(esIndexable);
   const entries: { loc: string; lastmod?: string }[] = [
     { loc: '/' },
     ...categories.map((c) => ({ loc: `/${c.id}/` })),

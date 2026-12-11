@@ -39,14 +39,18 @@ const tarjetasDeSeccion = [
     foto: fotosDeTarjeta[categoria.id] ?? fotoDeRecurso(categoria.id),
     total: recursos.filter((r) => r.data.category === categoria.id).length,
   })),
-  {
-    id: 'proyectos',
-    name: 'Proyectos docentes',
-    short: 'Proyectos de aula compartidos en la comunidad',
-    href: '/comunidad/aportes/?tipo=proyecto',
-    foto: 'origami-rojo' as const,
-    total: 0,
-  },
+  ...(site.comunidadVisible
+    ? [
+        {
+          id: 'proyectos',
+          name: 'Proyectos docentes',
+          short: 'Proyectos de aula compartidos en la comunidad',
+          href: '/comunidad/aportes/?tipo=proyecto',
+          foto: 'origami-rojo' as const,
+          total: 0,
+        },
+      ]
+    : []),
 ];
 const fotoPrincipal = 'portada-bloques';
 const filasUltimas = fotosSinRepetir(ultimos, [fotoPrincipal, ...tarjetasDeSeccion.map((tarjeta) => tarjeta.foto)]);
@@ -175,6 +179,7 @@ const jsonLd = {
     </ul>
   </section>
 
+  {site.comunidadVisible && (
   <section class="community-band container" aria-labelledby="comunidad-title">
     <div class="community-band-inner">
       <div class="community-band-copy">
@@ -189,6 +194,7 @@ const jsonLd = {
       <div class="community-band-art" aria-hidden="true"><i></i><i></i><i></i></div>
     </div>
   </section>
+  )}
 
   <section class="section container latest" aria-labelledby="new-title">
     <div class="latest-main">
