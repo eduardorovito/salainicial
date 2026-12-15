@@ -19,6 +19,14 @@ import { site } from '../site.config.mjs';
     Puedes cambiar tu decisión en «Preferencias de medición», en el pie de cada página.
   </p>
 
+  <h2>Responsable del sitio</h2>
+  <p>
+    {site.name} es un sitio de {site.responsable}, con domicilio en la Ciudad Autónoma de Buenos Aires, Argentina. Para
+    cualquier consulta sobre tus datos o para pedir que los borremos, {site.email
+      ? <>escríbenos a <a href={`mailto:${site.email}`}>{site.email}</a></>
+      : <>escríbenos desde la <a href="/contacto/">página de contacto</a></>}.
+  </p>
+
   <h2>Qué datos recogemos</h2>
   <p>
     Puedes consultar los recursos sin crear una cuenta. Si nos escribes por correo electrónico, usamos tu dirección y

@@ -12,6 +12,7 @@ export const site = {
   locale: 'es',
   ogLocale: 'es_LA',
   author: 'Equipo de salainicial',
+  responsable: 'Eduardo Rovito',
   email: import.meta.env?.PUBLIC_SALAINICIAL_CONTACT_EMAIL?.trim() ?? '',
   analyticsId: 'G-94F7Q7EJFK',
 

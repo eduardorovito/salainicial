@@ -55,7 +55,7 @@ const jsonLd = {
       inLanguage: site.locale,
       datePublished: published.toISOString(),
       dateModified: dateModified.toISOString(),
-      author: { '@type': 'Organization', name: site.author, url: new URL('/quienes-somos/', site.url).href },
+      author: { '@type': 'Person', name: site.responsable, url: new URL('/quienes-somos/', site.url).href },
       publisher: { '@type': 'Organization', name: site.name, url: site.url },
       mainEntityOfPage: url,
       image: new URL(`/og/${category}/${recurso.id}.jpg`, site.url).href,
@@ -102,6 +102,10 @@ const jsonLd = {
             </div>
           )
         }
+        <div>
+          <dt>Autor</dt>
+          <dd><a href="/quienes-somos/">{site.responsable}</a></dd>
+        </div>
         <div>
           <dt>Publicado</dt>
           <dd><time datetime={published.toISOString().slice(0, 10)}>{formatoFecha(published)}</time></dd>
