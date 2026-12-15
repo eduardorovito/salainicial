@@ -32,4 +32,4 @@ Cuando alguien elija la silueta de la taza, pídele que señale en ambos dibujos
 Para cerrar, proyecta la sombra de una taza propia del aula. Deja la luz fija y gira la taza hasta que el asa quede de frente a la luz. Pregunta qué pista dejó de verse y qué otra podría ayudar a reconocer el objeto. Anota si el grupo se fija en un detalle del borde o reconoce la figura por su forma general.
 
 - [Experimentar con luz y sombras](/actividades/experimento-luz-y-sombras/)
-- [Buscar figuras en objetos del aula](/fichas/ficha-figuras-geometricas/)
+- [Repasar figuras geométricas y buscarlas en casa](/fichas/ficha-figuras-geometricas/)

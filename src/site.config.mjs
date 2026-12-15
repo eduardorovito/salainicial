@@ -12,19 +12,25 @@ export const site = {
   locale: 'es',
   ogLocale: 'es_LA',
   author: 'Equipo de salainicial',
+  responsable: 'Eduardo Rovito',
   email: import.meta.env?.PUBLIC_SALAINICIAL_CONTACT_EMAIL?.trim() ?? '',
   analyticsId: 'G-94F7Q7EJFK',
 
   adsense: {
     client: 'ca-pub-1288652910520806',
   },
+
+  // La comunidad se muestra en la cabecera y la portada solo cuando tenga conversaciones y aportes publicados.
+  // Mientras tanto queda en el pie, sin indexar.
+  comunidadVisible: false,
 };
 
+// Solo se muestran las redes que tienen `url`. Sin perfiles activos no aparece ningún bloque de redes.
 export const redes = [
-  { id: 'instagram', nombre: 'Instagram' },
-  { id: 'facebook', nombre: 'Facebook' },
-  { id: 'pinterest', nombre: 'Pinterest' },
-];
+  { id: 'instagram', nombre: 'Instagram', url: '' },
+  { id: 'facebook', nombre: 'Facebook', url: '' },
+  { id: 'pinterest', nombre: 'Pinterest', url: '' },
+].filter((red) => red.url);
 
 // Orden = orden del menú. Las fichas van primero porque son el recurso principal del sitio.
 // `foto` es la clave de la foto de la sección en src/data/fotos.ts.

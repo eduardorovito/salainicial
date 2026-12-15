@@ -10,6 +10,12 @@ export async function getRecursos(): Promise<Recurso[]> {
   return all.sort((a, b) => fechaDe(b).getTime() - fechaDe(a).getTime());
 }
 
+// Las fichas sueltas de una serie en plantilla (las 27 letras del abecedario) no se indexan:
+// la página índice de la serie es la que se posiciona. Siguen publicadas y enlazadas.
+export function esIndexable(r: Recurso): boolean {
+  return !r.data.letra;
+}
+
 export function fechaDe(r: Recurso): Date {
   return r.data.updated ?? r.data.published;
 }

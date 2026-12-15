@@ -40,12 +40,14 @@ const year = new Date().getFullYear();
     </nav>
   </div>
   <div class="container footer-bottom">
-    <nav class="footer-social" aria-label="Redes sociales">
-      <p>Redes sociales · Próximamente</p>
-      <ul>
-        {redes.map(({ id, nombre }) => <li><a href={`/contacto/#${id}`}>{nombre}</a></li>)}
-      </ul>
-    </nav>
+    {redes.length > 0 && (
+      <nav class="footer-social" aria-label="Redes sociales">
+        <p>Redes sociales</p>
+        <ul>
+          {redes.map(({ nombre, url }) => <li><a href={url} rel="noopener">{nombre}</a></li>)}
+        </ul>
+      </nav>
+    )}
     <p>© {year} {site.name}. Puedes imprimir y usar estos recursos en tu aula. No se permite republicarlos en otros sitios.</p>
   </div>
 </footer>
