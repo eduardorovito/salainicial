@@ -1,67 +1,60 @@
 ---
 title: 'Secuencia didáctica: reconocer y nombrar emociones'
-description: 'Secuencia de seis actividades para 3 a 5 años para reconocer emociones, ponerles nombre y encontrar formas de calmarse. Con ficha para imprimir.'
+description: 'Seis encuentros para docentes con grupos de 3 a 5 años. Usa cuentos, títeres y una ficha A4 para conversar sobre emociones y practicar cómo pedir ayuda.'
 category: planificaciones
 edades: ['3', '4', '5']
-duration: '2 semanas'
+duration: '6 encuentros de 10 a 15 minutos'
 published: 2026-11-18
+updated: 2026-12-14
+draft: false
 ---
 
-Seis actividades cortas para que el grupo aprenda a reconocer emociones en sí mismo y en los demás, a ponerles nombre y a encontrar maneras de calmarse. Se puede hacer en dos semanas o repartir a lo largo del año, sobre todo después de vacaciones o en momentos de conflicto en el grupo.
+Planea seis encuentros breves a lo largo de dos semanas. Empieza por los gestos y las pistas de un cuento, usa una ficha para comparar interpretaciones y termina ensayando cómo pedir ayuda o hacer una pausa. El grupo puede participar mostrando un gesto, señalando, dibujando o escuchando. Si alguien quiere contar algo propio, puedes ofrecerle un momento tranquilo.
 
-## Fundamentación
+## Preparación
 
-Los marcos curriculares más reconocidos coinciden en que el desarrollo socioemocional no es un "extra" de la educación inicial, sino una de sus bases. El programa de jardín de infantes de Ontario (Canadá) organiza todo el aprendizaje en cuatro ejes, y uno de ellos es *autorregulación y bienestar*. El marco de Head Start en Estados Unidos tiene un dominio completo de *desarrollo social y emocional*. Nombrar lo que uno siente es el primer paso para poder manejarlo: un niño que puede decir "estoy enojado" tiene más herramientas que uno que solo puede patear.
+Reúne dos títeres o muñecos, un espejo irrompible que puedas sostener tú, un cuento breve, lápices, papel y copias de la [ficha de emociones](/fichas/ficha-emociones/). Si puedes, prepara tres tarjetas con dibujos sencillos que representen pedir compañía, sentarse un momento y volver a jugar. Prueba que el espacio y los materiales sean accesibles para el grupo.
 
-## Propósitos
+## Seis encuentros
 
-- Ayudar a los niños a reconocer emociones básicas en gestos, voces y situaciones.
-- Ampliar el vocabulario para hablar de lo que sienten.
-- Construir juntos estrategias para calmarse.
-- Favorecer la empatía: darse cuenta de cómo se siente otro.
+### 1. Un gesto cambia
 
-## Contenidos
+Muestra cómo un títere abre los ojos al oír un sonido y luego se relaja cuando se detiene. «¿Qué cambió en su cara o en su cuerpo?». Invita a señalar el detalle en el muñeco o a probar el gesto frente al espejo. Recupera una descripción concreta que el grupo pueda usar en el siguiente encuentro, por ejemplo «levantó las cejas».
 
-- Emociones básicas: alegría, tristeza, enojo, miedo, sorpresa y calma.
-- Expresión de las emociones con el cuerpo, la cara y la voz.
-- Situaciones que provocan distintas emociones.
-- Estrategias de calma: respirar, pedir ayuda, alejarse un momento.
+### 2. Una pista en el cuento
 
-## Secuencia de actividades
+Lee [El enojo de Tomás](/cuentos/cuento-el-enojo-de-tomas/) o elige una historia en la que se vea qué pasó antes de que un personaje cambie de expresión. Detente en el momento en que cae la torre. «Además de su cara, ¿qué pasó en el cuento que nos ayuda a imaginar lo que siente?». Vuelve a leer la frase o mostrar la escena que el grupo señale.
 
-### 1. El espejo de las emociones
+### 3. Una cara para el personaje
 
-Con un espejo grande (o espejitos individuales), jueguen a poner caras: de alegría, de enojo, de sorpresa. Pregunta qué cambia en la boca, en los ojos, en las cejas. Termina con la cara de calma: ojos cerrados, respiración lenta.
+Cuenta dos versiones de una misma escena. En una, alguien abre una caja y encuentra los materiales que esperaba. En la otra, la caja está vacía. Muestra dos o tres caras de la ficha y pregunta «¿Cuál podría quedar con esta parte de la historia?». Invita a dibujar la cara del personaje en el círculo o a señalarla. Si dos personas eligen distinto, pide a cada una que indique la pista que usó. Una misma escena puede admitir más de una respuesta.
 
-### 2. Un cuento para sentir
+### 4. Un movimiento para dos sonidos
 
-Lee un cuento en el que el personaje pase por distintas emociones. Detén la lectura en momentos clave: "¿Cómo se siente ahora? ¿Cómo lo saben?". Al final, pregunta si alguna vez se sintieron así.
+Haz dos sonidos suaves con las manos o golpeando con los dedos sobre la mesa. Un títere se queda quieto con el primero y empieza a bailar con el segundo. Invita al grupo a elegir con qué movimiento representaría a ese personaje y luego a mostrar otra posibilidad. «¿Podría bailar alguien que está sorprendido?». Recoge un ejemplo de una misma emoción expresada de dos maneras.
 
-### 3. La ficha: ¿cómo se siente?
+### 5. Ensayamos cómo pedir compañía
 
-Usa la [ficha de emociones](/fichas/ficha-emociones/). Con 3 años, muestra solo dos o tres expresiones conocidas y juega a imitarlas frente al espejo. Deja que cada niño elija señalando o con un gesto. Con 4 y 5 años, nombren las caras y elijan cuál se parece a cómo se sienten hoy. Quien quiera puede dibujar su propia cara.
+Muestra un títere cuyo dibujo se arrugó mientras lo guardaba. Ofrece dos opciones y muéstralas con las tarjetas: «Puedes pedirme que me siente contigo o llevarme el dibujo para mirarlo juntos». Practica una vez con el grupo cómo pedir cada opción con palabras o con un gesto. Deja las tarjetas a su alcance para que puedan usarlas durante el día.
 
-### 4. Música y emociones
+### 6. Probamos una pausa y un regreso
 
-Escuchen fragmentos de música muy distintos (una canción alegre, una lenta, una con suspenso) y muévanse como les hace sentir cada una. Después, pinten con colores que vayan con la música.
+Elige con el grupo un lugar tranquilo del aula donde puedan estar con una persona adulta cerca. Representa con un muñeco cómo indica que quiere sentarse un momento y cómo avisa cuando quiere volver. Ensayen con una situación imaginada. «¿Qué puede hacer el personaje para que sepamos que quiere regresar?». Deja visibles las tarjetas de compañía, pausa y regreso.
 
-### 5. ¿Qué hago cuando...?
+## Ajustes según la edad
 
-Presenta situaciones con títeres: "A Tomás le rompieron la torre", "Ana no encuentra a su mamá en la plaza". Pregunta cómo se siente cada uno y qué podría hacer. Anota las ideas del grupo en un afiche.
+- **3 años.** Haz un episodio por encuentro y muestra hasta dos opciones. Modela la respuesta con el títere. Acepta señalar, mirar o acercar una tarjeta.
+- **4 años.** Incorpora un detalle nuevo y pregunta si cambia lo que imaginan. Haz los ensayos de pedir ayuda en parejas con una persona adulta cerca.
+- **5 años.** Invita a comparar dos interpretaciones de una escena y a proponer otra forma de acompañar al personaje. Pueden mostrarla con un muñeco o contarla con una frase.
 
-### 6. El rincón de la calma
+## Registro para planificar el próximo encuentro
 
-Armen entre todos un rincón con almohadones, un peluche, un frasco con brillantina para mirar caer y una tarjeta con la "respiración de la vela" (oler una flor, soplar una vela). Acuerden que cualquiera puede ir cuando lo necesite, sin que sea un castigo.
+**Escena:** ______ · **Pista que señaló o nombró el grupo:** ______ · **Apoyo que usó para responder o pedir compañía:** ______ · **Qué mantendré o cambiaré:** ______
 
-## Evaluación
+**Ejemplo ficticio.** En el encuentro 3, el grupo eligió una cara alegre en ambos finales hasta que la docente volvió a mostrar la caja vacía. En la próxima lectura, deja los objetos de la escena a la vista al hacer la pregunta. Si un grupo ya pide compañía con una tarjeta, ensaya un turno para indicar cuándo quiere volver al juego.
 
-- ¿Reconoce las emociones básicas en imágenes y en situaciones?
-- ¿Usa palabras para decir cómo se siente?
-- ¿Propone o usa alguna estrategia para calmarse?
-- ¿Se da cuenta de cómo se siente un compañero y responde a eso?
+Para continuar con juegos breves de espera y turnos, consulta los [juegos para practicar el autocontrol](/juegos/juegos-para-el-autocontrol/).
 
-## Recursos
+## Lectura complementaria
 
-- Espejo, títeres, cuentos sobre emociones, música variada.
-- [Ficha de emociones para imprimir](/fichas/ficha-emociones/).
-- Juegos complementarios: [juegos para practicar el autocontrol](/juegos/juegos-para-el-autocontrol/).
+- Ministerio de Educación de la Nación, Argentina. [Referentes Escolares de ESI. Educación inicial, apartado sobre afectividad](https://www.educ.ar/recursos/adjuntos/descarga/48423/referentes-escolares-de-esi-educacion-inicial?disposition=inline#page=55). Presenta orientaciones para reconocer y expresar emociones y respetar la intimidad en el nivel inicial.
