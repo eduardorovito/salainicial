@@ -9,6 +9,7 @@ Sitio de **recursos docentes para educación inicial** (para docentes con niños
 ## Cómo trabajar con el dueño
 
 - Escribirle en **español rioplatense** (vos), claro y sin tecnicismos.
+- **Vocabulario (pedido del dueño, 16/12/2026):** en los textos visibles no se usa "fichas": se dice **"actividades para imprimir"** (sección `fichas`, URL `/fichas/` sin cambios) y **"experiencias y salidas"** (sección `actividades`, URL `/actividades/` sin cambios). "Ficha" solo se conserva como pieza física de juego (fichas de dominó, tapitas). Los identificadores internos (`category: fichas`, `ficha-*.md`) no se renombran.
 - **Público:** el sitio es para **adultos (docentes)** que trabajan con niños. Ningún título, descripción, badge ni imagen para compartir debe decir "para niños de X años": usar **"para docentes con niños de X años"**. Aplica a todo contenido nuevo y a lo ya publicado. Motivo: AdSense y la clasificación de sitios dirigidos a menores de 13 años (ver "Estado").
 - El **contenido del sitio** va en **español neutro con "tú"** (niños, aula, "3 años", juegos con nombres conocidos en toda la región). Nada de voseo ni regionalismos en las páginas.
 - Revisa la edad a la que corresponde tanto el objetivo como la consigna (comprensión oral, manejo del lápiz, registro y explicación). Para los grupos de 3 años, describe cómo acompaña la docente y qué se puede hacer con objetos, con el cuerpo o señalando. Si esa variante prepara para la ficha pero la hoja exige otros aprendizajes, etiqueta la ficha con las edades para las que está diseñada la hoja.

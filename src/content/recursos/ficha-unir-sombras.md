@@ -1,6 +1,6 @@
 ---
 title: 'Une cada objeto con su sombra'
-description: 'Ficha A4 de correspondencia visual para docentes de preescolar. Comparen el contorno de cuatro objetos con sus siluetas.'
+description: 'Actividad A4 de correspondencia visual para docentes de preescolar. Comparen el contorno de cuatro objetos con sus siluetas.'
 category: fichas
 edades: ['4', '5']
 duration: '15 minutos'

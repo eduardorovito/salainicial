@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra K para imprimir'
-description: 'Ficha de la letra K para docentes con niños de 4 y 5 años: repasar la K mayúscula y la k minúscula, buscarla entre otras letras y dibujar algo que empiece con K.'
+title: 'Actividad de la letra K para imprimir'
+description: 'Actividad de la letra K para docentes con niños de 4 y 5 años: repasar la K mayúscula y la k minúscula, buscarla entre otras letras y dibujar algo que empiece con K.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'K'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la K mayúscula y la k minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la K mayúscula y la k minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Arma un puesto con dibujos de un kiwi, una pera y una caja. Muéstrales el rótu
 
 A los 4 años, dejen una K grande en la mesa para comparar formas. A los 5, busca con el grupo las dos primeras letras de *kiwi* y *kilo*. Escucha si al explicar su elección mencionan lo que vieron en la tarjeta.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

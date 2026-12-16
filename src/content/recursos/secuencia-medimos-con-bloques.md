@@ -38,7 +38,7 @@ Al comparar los registros, puedes preguntar: «Un equipo anotó cuatro y otro an
 | El grupo mezcla bloques largos y cortos en una fila. | Invita a medir otra vez usando un único tamaño. Deja la fila anterior al lado para comparar dónde termina cada bloque. |
 | La fila termina antes del borde del objeto. | Pide que señalen el tramo que quedó libre. Registra «cuatro bloques y un poco más» si esa es la medida observada. |
 
-Si el grupo todavía necesita practicar el punto de inicio, usa la [ficha Comparar longitudes con tiras](/fichas/ficha-comparar-longitudes-con-tiras/). Si ya mantiene el inicio y el tamaño del bloque, ofrece dos objetos para que decida cuál medirá y le explique su procedimiento a otra pareja.
+Si el grupo todavía necesita practicar el punto de inicio, usa la [actividad Comparar longitudes con tiras](/fichas/ficha-comparar-longitudes-con-tiras/). Si ya mantiene el inicio y el tamaño del bloque, ofrece dos objetos para que decida cuál medirá y le explique su procedimiento a otra pareja.
 
 - [Ideas para observar y registrar estrategias](/blog/registro-de-observacion-nivel-inicial/)
 - [Guía de pensamiento lógico por edad](/blog/guia-pensamiento-logico-preescolar/)

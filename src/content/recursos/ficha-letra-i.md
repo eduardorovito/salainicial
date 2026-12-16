@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra I para imprimir'
-description: 'Ficha de la letra I para docentes con niños de 4 y 5 años: repasar la I mayúscula y la i minúscula, buscarla entre otras letras y dibujar algo que empiece con I.'
+title: 'Actividad de la letra I para imprimir'
+description: 'Actividad de la letra I para docentes con niños de 4 y 5 años: repasar la I mayúscula y la i minúscula, buscarla entre otras letras y dibujar algo que empiece con I.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'I'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la I mayúscula y la i minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la I mayúscula y la i minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Dibuja dos orillas y arma un puente con tarjetas. Den vuelta dibujos de una isla
 
 A los 4 años, deja dos imágenes visibles y nómbralas. A los 5, pide que encuentren la i minúscula en un rótulo como *isla*. Fíjate si usan el punto como pista y si también reconocen la mayúscula.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

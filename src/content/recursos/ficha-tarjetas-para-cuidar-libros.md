@@ -1,6 +1,6 @@
 ---
 title: 'Tarjetas imprimibles para cuidar los libros del aula'
-description: 'Ficha A4 para docentes con grupos de 3 a 5 años. Cuatro tarjetas ilustradas para practicar el cuidado de los libros en el rincón de lectura.'
+description: 'Actividad A4 para docentes con grupos de 3 a 5 años. Cuatro tarjetas ilustradas para practicar el cuidado de los libros en el rincón de lectura.'
 category: fichas
 edades: ['3', '4', '5']
 duration: '15 a 20 minutos'
@@ -9,7 +9,7 @@ sheet: cuidar-libros
 draft: true
 ---
 
-En el rincón de lectura, una imagen cerca de los libros puede recordar cómo pasar una página o qué hacer si un ejemplar se rompe. La ficha reúne cuatro tarjetas. Puedes usarlas por separado, mostrar dos a la vez o dejar la hoja completa junto a la biblioteca.
+En el rincón de lectura, una imagen cerca de los libros puede recordar cómo pasar una página o qué hacer si un ejemplar se rompe. La actividad reúne cuatro tarjetas. Puedes usarlas por separado, mostrar dos a la vez o dejar la hoja completa junto a la biblioteca.
 
 **Objetivo:** relacionar un pictograma con una acción de cuidado y aplicar esa acción durante una lectura compartida.
 

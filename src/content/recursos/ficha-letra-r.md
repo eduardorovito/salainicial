@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra R para imprimir'
-description: 'Ficha de la letra R para docentes con niños de 4 y 5 años: repasar la R mayúscula y la r minúscula, buscarla entre otras letras y dibujar algo que empiece con R.'
+title: 'Actividad de la letra R para imprimir'
+description: 'Actividad de la letra R para docentes con niños de 4 y 5 años: repasar la R mayúscula y la r minúscula, buscarla entre otras letras y dibujar algo que empiece con R.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'R'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la R mayúscula y la r minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la R mayúscula y la r minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Deja dos círculos de papel en el suelo. En uno pon un dibujo de una rana y en e
 
 A los 4 años, permite que señalen sin pedir que pronuncien la R solos. A los 5, compara *pera* y *perra* con sus rótulos y mira si detectan cuál se escribe con dos erres.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

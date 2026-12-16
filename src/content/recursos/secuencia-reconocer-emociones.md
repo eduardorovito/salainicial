@@ -1,6 +1,6 @@
 ---
 title: 'Secuencia didáctica: reconocer y nombrar emociones'
-description: 'Seis encuentros para docentes con grupos de 3 a 5 años. Usa cuentos, títeres y una ficha A4 para conversar sobre emociones y practicar cómo pedir ayuda.'
+description: 'Seis encuentros para docentes con grupos de 3 a 5 años. Usa cuentos, títeres y una actividad A4 para conversar sobre emociones y practicar cómo pedir ayuda.'
 category: planificaciones
 edades: ['3', '4', '5']
 duration: '6 encuentros de 10 a 15 minutos'
@@ -9,11 +9,11 @@ updated: 2026-12-14
 draft: false
 ---
 
-Planea seis encuentros breves a lo largo de dos semanas. Empieza por los gestos y las pistas de un cuento, usa una ficha para comparar interpretaciones y termina ensayando cómo pedir ayuda o hacer una pausa. El grupo puede participar mostrando un gesto, señalando, dibujando o escuchando. Si alguien quiere contar algo propio, puedes ofrecerle un momento tranquilo.
+Planea seis encuentros breves a lo largo de dos semanas. Empieza por los gestos y las pistas de un cuento, usa una actividad para comparar interpretaciones y termina ensayando cómo pedir ayuda o hacer una pausa. El grupo puede participar mostrando un gesto, señalando, dibujando o escuchando. Si alguien quiere contar algo propio, puedes ofrecerle un momento tranquilo.
 
 ## Preparación
 
-Reúne dos títeres o muñecos, un espejo irrompible que puedas sostener tú, un cuento breve, lápices, papel y copias de la [ficha de emociones](/fichas/ficha-emociones/). Si puedes, prepara tres tarjetas con dibujos sencillos que representen pedir compañía, sentarse un momento y volver a jugar. Prueba que el espacio y los materiales sean accesibles para el grupo.
+Reúne dos títeres o muñecos, un espejo irrompible que puedas sostener tú, un cuento breve, lápices, papel y copias de la [actividad de emociones](/fichas/ficha-emociones/). Si puedes, prepara tres tarjetas con dibujos sencillos que representen pedir compañía, sentarse un momento y volver a jugar. Prueba que el espacio y los materiales sean accesibles para el grupo.
 
 ## Seis encuentros
 
@@ -27,7 +27,7 @@ Lee [El enojo de Tomás](/cuentos/cuento-el-enojo-de-tomas/) o elige una histori
 
 ### 3. Una cara para el personaje
 
-Cuenta dos versiones de una misma escena. En una, alguien abre una caja y encuentra los materiales que esperaba. En la otra, la caja está vacía. Muestra dos o tres caras de la ficha y pregunta «¿Cuál podría quedar con esta parte de la historia?». Invita a dibujar la cara del personaje en el círculo o a señalarla. Si dos personas eligen distinto, pide a cada una que indique la pista que usó. Una misma escena puede admitir más de una respuesta.
+Cuenta dos versiones de una misma escena. En una, alguien abre una caja y encuentra los materiales que esperaba. En la otra, la caja está vacía. Muestra dos o tres caras de la actividad y pregunta «¿Cuál podría quedar con esta parte de la historia?». Invita a dibujar la cara del personaje en el círculo o a señalarla. Si dos personas eligen distinto, pide a cada una que indique la pista que usó. Una misma escena puede admitir más de una respuesta.
 
 ### 4. Un movimiento para dos sonidos
 

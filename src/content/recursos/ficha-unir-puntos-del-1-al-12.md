@@ -1,6 +1,6 @@
 ---
 title: 'Unir puntos del 1 al 12 para imprimir'
-description: 'Ficha A4 con dos dibujos para completar siguiendo los números del 1 al 12. Incluye pautas de uso para docentes de preescolar.'
+description: 'Actividad A4 con dos dibujos para completar siguiendo los números del 1 al 12. Incluye pautas de uso para docentes de preescolar.'
 category: fichas
 edades: ['4', '5']
 duration: '15 minutos'
@@ -22,7 +22,7 @@ Deja a la vista una recta numérica si el grupo aún necesita apoyo. Si alguien 
 
 Distingue si la dificultad es reconocer un número escrito, recordar cuál sigue o trazar la línea. Para investigar qué apoyo le sirve, prueba una recta visible o turnos en pareja. Terminen inventando una ruta corta con cuatro números en otra hoja.
 
-- [Ficha para repasar del 1 al 10](/fichas/ficha-numeros-del-1-al-10/)
-- [Ficha de números del 11 al 20](/fichas/ficha-numeros-del-11-al-20/)
+- [Actividad para repasar del 1 al 10](/fichas/ficha-numeros-del-1-al-10/)
+- [Actividad de números del 11 al 20](/fichas/ficha-numeros-del-11-al-20/)
 - [Elige otra actividad de pensamiento lógico](/blog/guia-pensamiento-logico-preescolar/)
 - [Guía del Institute of Education Sciences sobre progresión numérica](https://ies.ed.gov/ncee/wwc/practiceguide/18)

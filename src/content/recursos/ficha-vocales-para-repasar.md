@@ -1,17 +1,17 @@
 ---
-title: 'Ficha de vocales para repasar: A, E, I, O, U'
-description: 'Ficha para imprimir con las cinco vocales en mayúscula y minúscula: un modelo, letras grises para repasar y renglones para escribir solo.'
+title: 'Actividad de vocales para repasar: A, E, I, O, U'
+description: 'Actividad para imprimir con las cinco vocales en mayúscula y minúscula: un modelo, letras grises para repasar y renglones para escribir solo.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-17
 sheet: vocales
 ---
 
-Esta ficha tiene una fila por cada vocal. A la izquierda está el modelo, en mayúscula y minúscula, con una palabra que empieza con esa letra. A la derecha hay dos letras grises para repasar con el lápiz y un espacio en el renglón para escribir la letra sin ayuda.
+Esta actividad tiene una fila por cada vocal. A la izquierda está el modelo, en mayúscula y minúscula, con una palabra que empieza con esa letra. A la derecha hay dos letras grises para repasar con el lápiz y un espacio en el renglón para escribir la letra sin ayuda.
 
 Las letras usan una tipografía de imprenta pensada para la alfabetización inicial, con la "a" de una sola panza, como la que se enseña en la escuela.
 
-## Antes de la ficha
+## Antes de la actividad
 
 Las vocales se aprenden mejor cuando primero se escuchan y se juegan:
 
@@ -41,5 +41,5 @@ Las vocales se aprenden mejor cuando primero se escuchan y se juegan:
 
 ## Consejos
 
-- Imprime la ficha varias veces a lo largo del año: comparar la primera con la última muestra mucho el avance.
-- Si un niño todavía no controla el lápiz, empieza por la [ficha de trazos](/fichas/ficha-de-trazos/), que prepara la mano para la escritura.
+- Imprime la actividad varias veces a lo largo del año: comparar la primera con la última muestra mucho el avance.
+- Si un niño todavía no controla el lápiz, empieza por la [actividad de trazos](/fichas/ficha-de-trazos/), que prepara la mano para la escritura.

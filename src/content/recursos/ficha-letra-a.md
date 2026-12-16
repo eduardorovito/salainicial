@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra A para imprimir'
-description: 'Ficha de la letra A para docentes con niños de 4 y 5 años: repasar la A mayúscula y la a minúscula, buscarla entre otras letras y dibujar algo que empiece con A.'
+title: 'Actividad de la letra A para imprimir'
+description: 'Actividad de la letra A para docentes con niños de 4 y 5 años: repasar la A mayúscula y la a minúscula, buscarla entre otras letras y dibujar algo que empiece con A.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'A'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la A mayúscula y la a minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la A mayúscula y la a minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Pon en la mesa dibujos de una abeja, un avión, un árbol y una casa. Nombra cad
 
 A los 4 años, ofrece dos dibujos por turno y pide que señalen dónde aterriza la abeja. A los 5, pide que propongan otro destino y comprueben su sonido diciendo la palabra. Observa si se guían por el comienzo o por cualquier A que oigan.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

@@ -1,6 +1,6 @@
 ---
 title: 'Tarjetas para clasificar por forma y tamaño'
-description: 'Ficha recortable A4 para docentes de educación inicial. Agrupen círculos, triángulos y cuadrados por forma o por tamaño.'
+description: 'Actividad recortable A4 para docentes de educación inicial. Agrupen círculos, triángulos y cuadrados por forma o por tamaño.'
 category: fichas
 edades: ['3', '4', '5']
 duration: '15 a 20 minutos'
@@ -21,6 +21,6 @@ Con 3 años, ofrece tarjetas grandes ya recortadas y usa dos formas de un mismo 
 
 Pide que expliquen dónde pondrían una tarjeta nueva y por qué. Puedes admitir más de una respuesta si aplican un criterio que se pueda seguir. La hoja funciona sin colores, así que la misma clasificación se puede hacer con copias en blanco y negro.
 
-- [Explorar figuras geométricas con otra ficha](/fichas/ficha-figuras-geometricas/)
+- [Explorar figuras geométricas con otra actividad](/fichas/ficha-figuras-geometricas/)
 - [Elegir otra actividad de pensamiento lógico](/blog/guia-pensamiento-logico-preescolar/)
 - [Programa de estudio de preescolar de la SEP, México](https://educacionbasica.sep.gob.mx/wp-content/uploads/2024/06/Programa_Sintetico_Fase-2.pdf)

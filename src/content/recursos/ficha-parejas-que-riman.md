@@ -1,6 +1,6 @@
 ---
 title: 'Parejas que riman para imprimir'
-description: 'Ficha con dibujos para docentes de preescolar. Nombren los objetos en voz alta y unan las palabras que terminan con sonidos parecidos.'
+description: 'Actividad con dibujos para docentes de preescolar. Nombren los objetos en voz alta y unan las palabras que terminan con sonidos parecidos.'
 category: fichas
 edades: ['4', '5']
 duration: '15 minutos'
@@ -9,7 +9,7 @@ updated: 2026-11-29
 sheet: parejas-rimas
 ---
 
-La ficha propone escuchar tres pares de palabras: **gato y pato, luna y cuna, ratón y botón**. Antes de repartirla, muestra los dibujos uno por uno y acuerda cómo los llamarán durante el juego. Si en tu comunidad se usa otro nombre, escucha esa palabra y presenta también la variante que permite jugar con la rima.
+La actividad propone escuchar tres pares de palabras: **gato y pato, luna y cuna, ratón y botón**. Antes de repartirla, muestra los dibujos uno por uno y acuerda cómo los llamarán durante el juego. Si en tu comunidad se usa otro nombre, escucha esa palabra y presenta también la variante que permite jugar con la rima.
 
 ## En la mesa
 

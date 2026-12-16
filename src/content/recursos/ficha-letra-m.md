@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra M para imprimir'
-description: 'Ficha de la letra M para docentes con niños de 4 y 5 años: repasar la M mayúscula y la m minúscula, buscarla entre otras letras y dibujar algo que empiece con M.'
+title: 'Actividad de la letra M para imprimir'
+description: 'Actividad de la letra M para docentes con niños de 4 y 5 años: repasar la M mayúscula y la m minúscula, buscarla entre otras letras y dibujar algo que empiece con M.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'M'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la M mayúscula y la m minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la M mayúscula y la m minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Extiende un papel como mantel. Presenta dibujos de una manzana, una mesa, una ma
 
 A los 4 años, da dos opciones y modela *mmmmanzana*. A los 5, pregunta si *mono* también tiene lugar y pide que expliquen cómo lo saben. Registra si reconocen la M tanto antes de A como antes de otra vocal.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

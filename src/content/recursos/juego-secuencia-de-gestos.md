@@ -36,7 +36,7 @@ Una palma abierta, una palmada y una pausa pueden formar una secuencia breve. La
 
 Fíjate si alguien busca la marca de inicio, anticipa qué sigue o vuelve a mirar la tarjeta para corregir el gesto. Al repetir, anota si cambió el orden con ayuda o si pudo explicar el cambio señalando las tarjetas.
 
-Para practicar la repetición de una unidad en otra sesión, prueba la [ficha de patrones y series](/fichas/ficha-patrones-series/). [Juegos para el autocontrol](/juegos/juegos-para-el-autocontrol/) reúne otras propuestas breves con pausas.
+Para practicar la repetición de una unidad en otra sesión, prueba la [actividad de patrones y series](/fichas/ficha-patrones-series/). [Juegos para el autocontrol](/juegos/juegos-para-el-autocontrol/) reúne otras propuestas breves con pausas.
 
 ## Referencia para docentes
 

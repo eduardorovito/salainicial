@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra C para imprimir'
-description: 'Ficha de la letra C para docentes con niños de 4 y 5 años: repasar la C mayúscula y la c minúscula, buscarla entre otras letras y dibujar algo que empiece con C.'
+title: 'Actividad de la letra C para imprimir'
+description: 'Actividad de la letra C para docentes con niños de 4 y 5 años: repasar la C mayúscula y la c minúscula, buscarla entre otras letras y dibujar algo que empiece con C.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'C'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la C mayúscula y la c minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la C mayúscula y la c minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Dibuja una casa con dos entradas. Junto a una pon la palabra *casa* y junto a la
 
 A los 4 años, compara *casa* con *cine* antes de presentar más ejemplos. A los 5, subrayen CA, CO, CU, CE o CI en los rótulos. Observa quién reconoce la C escrita incluso cuando escucha comienzos distintos.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

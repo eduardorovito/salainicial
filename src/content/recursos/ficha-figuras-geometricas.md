@@ -1,6 +1,6 @@
 ---
 title: 'Figuras geométricas para repasar y buscar en una casa'
-description: 'Ficha A4 para docentes con niños de 3 a 5 años. Repasen cuatro contornos y encuentren un cuadrado girado, círculos, un triángulo y rectángulos.'
+description: 'Actividad A4 para docentes con niños de 3 a 5 años. Repasen cuatro contornos y encuentren un cuadrado girado, círculos, un triángulo y rectángulos.'
 category: fichas
 edades: ['3', '4', '5']
 duration: '15 a 20 minutos'
@@ -9,11 +9,11 @@ updated: 2026-12-01
 sheet: figuras
 ---
 
-Usa esta ficha cuando el grupo reconoce una figura suelta y quieres ver si también la encuentra dentro de una imagen. En la parte superior hay cuatro contornos para repasar. Abajo, la casa y el sol reúnen esas formas en distintos tamaños y posiciones. La ventana cuadrada está girada. Puedes empezar por buscar figuras sin usar lápiz.
+Usa esta actividad cuando el grupo reconoce una figura suelta y quieres ver si también la encuentra dentro de una imagen. En la parte superior hay cuatro contornos para repasar. Abajo, la casa y el sol reúnen esas formas en distintos tamaños y posiciones. La ventana cuadrada está girada. Puedes empezar por buscar figuras sin usar lápiz.
 
 ## Preparación
 
-Imprime una hoja A4. Recorta un círculo y un cuadrado grandes o dibuja sus contornos sobre dos tarjetas que se puedan girar. Ten a mano un crayón y, si el grupo quiere usar la clave, cuatro colores. La actividad también funciona señalando o colocando una ficha grande junto a la forma elegida.
+Imprime una hoja A4. Recorta un círculo y un cuadrado grandes o dibuja sus contornos sobre dos tarjetas que se puedan girar. Ten a mano un crayón y, si el grupo quiere usar la clave, cuatro colores. La actividad también funciona señalando o colocando una actividad grande junto a la forma elegida.
 
 ## Explorar los contornos y la casa
 
@@ -37,6 +37,6 @@ Imprime una hoja A4. Recorta un círculo y un cuadrado grandes o dibuja sus cont
 
 ## Qué observar
 
-Si reconoce la figura en la tarjeta pero duda cuando está girada, vuelve a mover la misma tarjeta a la vista y deja que alinee sus esquinas. Si la reconoce en ambas posiciones, pídele encontrarla en otro dibujo o formar una casa nueva con las figuras. Para organizar piezas sueltas por dos criterios, usa las [tarjetas de formas y tamaños](/fichas/ficha-clasificar-formas-y-tamanos/). Para descubrir qué pieza se repite y cuál sigue, usa la [ficha de patrones](/fichas/ficha-patrones-series/).
+Si reconoce la figura en la tarjeta pero duda cuando está girada, vuelve a mover la misma tarjeta a la vista y deja que alinee sus esquinas. Si la reconoce en ambas posiciones, pídele encontrarla en otro dibujo o formar una casa nueva con las figuras. Para organizar piezas sueltas por dos criterios, usa las [tarjetas de formas y tamaños](/fichas/ficha-clasificar-formas-y-tamanos/). Para descubrir qué pieza se repite y cuál sigue, usa la [actividad de patrones](/fichas/ficha-patrones-series/).
 
 Si quieres continuar la búsqueda en obras de arte, el Museo Nacional de Bellas Artes propone mirar figuras en paisajes, personajes y objetos. [Aventuras con formas y figuras, Museo Nacional de Bellas Artes en Educ.ar](https://www.educ.ar/recursos/158614/aventuras-con-formas-y-figuras).

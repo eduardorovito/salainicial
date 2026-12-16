@@ -28,7 +28,7 @@ En muchos jardines japoneses, cada día uno o dos niños son los *tōban*: los e
 
 ### Cada uno con sus cosas
 
-Es habitual que cada niño tenga su propia caja con tijera, pegamento y crayones, y que aprenda a usarla y guardarla. **Cómo adaptarlo:** una caja o bolsa individual con pocos materiales, y un momento del día para ordenarla. Para practicar con la tijera puedes usar la [ficha para recortar](/fichas/ficha-recortar-lineas/).
+Es habitual que cada niño tenga su propia caja con tijera, pegamento y crayones, y que aprenda a usarla y guardarla. **Cómo adaptarlo:** una caja o bolsa individual con pocos materiales, y un momento del día para ordenarla. Para practicar con la tijera puedes usar la [actividad para recortar](/fichas/ficha-recortar-lineas/).
 
 ### La educación alimentaria
 

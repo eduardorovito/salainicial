@@ -44,7 +44,7 @@ Pregunta cómo se pronuncia y cómo prefiere escribir su nombre cada niña o ni�
 
 Anota una acción observable. ¿Dónde buscó, qué comparó y qué pista necesitó? Si elige siempre la carpeta de la izquierda, cambia el orden y vuelve a ofrecer dos opciones con su tarjeta modelo. Si compara el comienzo y necesita ayuda después, lee y señala la parte donde las palabras cambian. Al día siguiente, ofrece otra oportunidad dentro de la misma rutina.
 
-Cuando quieras llevar esta experiencia al papel, usa la [ficha A4 Mi nombre y mis letras](/fichas/ficha-mi-nombre-y-mis-letras/). Para documentar qué apoyo funcionó, consulta el [modelo de registro de observación](/blog/registro-de-observacion-nivel-inicial/).
+Cuando quieras llevar esta experiencia al papel, usa la [actividad A4 Mi nombre y mis letras](/fichas/ficha-mi-nombre-y-mis-letras/). Para documentar qué apoyo funcionó, consulta el [modelo de registro de observación](/blog/registro-de-observacion-nivel-inicial/).
 
 ## Lectura complementaria
 

@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra H para imprimir'
-description: 'Ficha de la letra H para docentes con niños de 4 y 5 años: repasar la H mayúscula y la h minúscula, buscarla entre otras letras y dibujar algo que empiece con H.'
+title: 'Actividad de la letra H para imprimir'
+description: 'Actividad de la letra H para docentes con niños de 4 y 5 años: repasar la H mayúscula y la h minúscula, buscarla entre otras letras y dibujar algo que empiece con H.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'H'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la H mayúscula y la h minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la H mayúscula y la h minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Prepara tarjetas con *helado*, *hoja* y *oso*, junto con sus dibujos. Lee los no
 
 A los 4 años, ofrece la letra H al lado de los carteles para que puedan emparejarla. A los 5, deja una tarjeta nueva, *hilo*, y pregunta cómo saben que pertenece al grupo. Observa si señalan la letra que ven.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

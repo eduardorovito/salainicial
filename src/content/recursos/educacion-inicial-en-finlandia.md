@@ -36,7 +36,7 @@ Además, el currículo describe **competencias transversales** que atraviesan to
 2. **Salir todos los días.** En Finlandia los niños salen al patio con casi cualquier clima. Aquí puede ser un recorrido corto o el [bingo de la naturaleza](/fichas/bingo-de-la-naturaleza/).
 3. **Escuchar la opinión de los niños.** Que el grupo elija el nombre del proyecto, vote un juego o proponga qué investigar.
 4. **Rutinas de autonomía.** Ponerse el abrigo solo, servirse agua, guardar sus cosas. Cada pequeña tarea cuenta.
-5. **Menos fichas, mejor elegidas.** Una ficha tiene sentido cuando continúa algo vivido: después de contar objetos de verdad, después de una salida.
+5. **Menos actividades, mejor elegidas.** Una actividad tiene sentido cuando continúa algo vivido: después de contar objetos de verdad, después de una salida.
 6. **Hablar con las familias sobre cada niño,** no solo cuando hay un problema. Un plan breve con fortalezas e intereses ayuda mucho.
 
 ## Una advertencia útil

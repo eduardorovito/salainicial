@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra Z para imprimir'
-description: 'Ficha de la letra Z para docentes con niños de 4 y 5 años: repasar la Z mayúscula y la z minúscula, buscarla entre otras letras y dibujar algo que empiece con Z.'
+title: 'Actividad de la letra Z para imprimir'
+description: 'Actividad de la letra Z para docentes con niños de 4 y 5 años: repasar la Z mayúscula y la z minúscula, buscarla entre otras letras y dibujar algo que empiece con Z.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'Z'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la Z mayúscula y la z minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la Z mayúscula y la z minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Dibuja dos zapatos. Sobre uno escribe *zapato* y sobre el otro *sandalia*. Lee l
 
 A los 4 años, deja la Z grande como referencia para comparar los rótulos. A los 5, mezcla *zorro* con *sapo* y pregunta qué letra vieron antes de elegir. Si en su región ambas palabras empiezan con el mismo sonido, lean los carteles para decidir.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

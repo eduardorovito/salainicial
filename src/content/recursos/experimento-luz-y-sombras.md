@@ -25,5 +25,5 @@ Fija la hoja en una pared o en un soporte. Coloca la linterna a una distancia qu
 
 Con 4 años, ofrece dos posiciones y una pregunta breve. Con 5, deja que elijan una tercera posición y registren qué esperan ver y qué observaron. Busca indicios de que distinguen una predicción de lo que ocurrió. Si el espacio no puede oscurecerse, usa una caja abierta hacia delante como pequeña pantalla.
 
-- [Imprimir la ficha de objetos y sombras](/fichas/ficha-unir-sombras/)
+- [Imprimir la actividad de objetos y sombras](/fichas/ficha-unir-sombras/)
 - [Currículo de Educación Infantil de España sobre exploración del entorno](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/descubrimiento.html)

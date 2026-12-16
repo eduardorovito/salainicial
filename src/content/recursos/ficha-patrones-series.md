@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de patrones: completa la serie'
-description: 'Ficha para imprimir con cinco series de figuras (AB, AAB, ABC y más) para descubrir qué viene después. Matemática para docentes con niños de 4 y 5 años.'
+title: 'Actividad de patrones: completa la serie'
+description: 'Actividad para imprimir con cinco series de figuras (AB, AAB, ABC y más) para descubrir qué viene después. Matemática para docentes con niños de 4 y 5 años.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -13,7 +13,7 @@ Cinco series de figuras para continuar: círculo y cuadrado, dos triángulos y u
 
 Descubrir un patrón es una de las primeras formas de pensamiento algebraico: encontrar qué se repite y predecir qué viene. Los marcos de educación inicial de distintos países lo incluyen de manera explícita. En Noruega, por ejemplo, el área *Antall, rom og form* ("cantidad, espacio y forma") del marco curricular de los jardines propone explorar patrones, formas y ritmos en el juego cotidiano.
 
-## Antes de la ficha
+## Antes de la actividad
 
 Las series se entienden mejor con el cuerpo y con objetos:
 

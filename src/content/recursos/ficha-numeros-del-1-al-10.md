@@ -1,21 +1,21 @@
 ---
-title: 'Ficha de números del 1 al 10 para repasar'
-description: 'Ficha para imprimir con los números del 1 al 10: un modelo, dos números grises para repasar y puntos para pintar la cantidad que indica cada uno.'
+title: 'Actividad de números del 1 al 10 para repasar'
+description: 'Actividad para imprimir con los números del 1 al 10: un modelo, dos números grises para repasar y puntos para pintar la cantidad que indica cada uno.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
 sheet: numeros-1-al-10
 ---
 
-En esta ficha hay un recuadro para cada número del 1 al 10. En cada uno, los niños ven el número modelo, repasan dos números grises y pintan tantos puntos como indica el número. Así, el trazo del número queda unido a la cantidad que representa.
+En esta actividad hay un recuadro para cada número del 1 al 10. En cada uno, los niños ven el número modelo, repasan dos números grises y pintan tantos puntos como indica el número. Así, el trazo del número queda unido a la cantidad que representa.
 
-## Antes de la ficha
+## Antes de la actividad
 
 Escribir un número tiene sentido cuando antes se usó para contar algo real:
 
 - **Contar a los presentes.** Cada mañana, cuenten cuántos niños vinieron y escriban el número en el pizarrón.
 - **Banda numérica.** Coloca en la pared una tira con los números del 1 al 10 y úsenla para consultar.
-- **Juegos con dados.** Los [juegos para contar](/juegos/juegos-para-contar/) preparan muy bien esta ficha.
+- **Juegos con dados.** Los [juegos para contar](/juegos/juegos-para-contar/) preparan muy bien esta actividad.
 
 ## Cómo presentarla
 
@@ -37,5 +37,5 @@ Escribir un número tiene sentido cuando antes se usó para contar algo real:
 
 ## Relacionados
 
-- [Ficha para contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/), para trabajar el conteo antes de escribir.
-- [Ficha de vocales para repasar](/fichas/ficha-vocales-para-repasar/), con el mismo formato de letras grises.
+- [Actividad para contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/), para trabajar el conteo antes de escribir.
+- [Actividad de vocales para repasar](/fichas/ficha-vocales-para-repasar/), con el mismo formato de letras grises.

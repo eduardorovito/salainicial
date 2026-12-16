@@ -1,6 +1,6 @@
 ---
-title: '¿Con qué sonido empieza? Ficha para preescolar'
-description: 'Ficha A4 para docentes de preescolar. Escuchen el sonido inicial de palabras familiares y encuentren otra que empiece igual.'
+title: '¿Con qué sonido empieza? Actividad para preescolar'
+description: 'Actividad A4 para docentes de preescolar. Escuchen el sonido inicial de palabras familiares y encuentren otra que empiece igual.'
 category: fichas
 edades: ['4', '5']
 duration: '10 a 15 minutos'
@@ -24,5 +24,5 @@ Con 4 años, usa una fila por turno. Con 5, pide un ejemplo nuevo que empiece co
 
 Anota si la persona decide por lo que escucha, por la forma del dibujo o por una asociación entre objetos. Modela con otro ejemplo si necesita ayuda.
 
-- [Ver las fichas del abecedario](/fichas/abecedario-para-imprimir/)
+- [Ver las actividades del abecedario](/fichas/abecedario-para-imprimir/)
 - [Guía del Institute of Education Sciences sobre letras y sonidos](https://ies.ed.gov/ncee/wwc/practiceguide/30)

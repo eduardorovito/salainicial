@@ -1,6 +1,6 @@
 ---
-title: 'Diario de la semilla: ficha para observar cómo crece una planta'
-description: 'Ficha para imprimir con seis recuadros para dibujar una planta del día 1 al 14 y medirla en dedos. Inspirada en los diarios de observación de Japón.'
+title: 'Diario de la semilla: actividad para observar cómo crece una planta'
+description: 'Actividad para imprimir con seis recuadros para dibujar una planta del día 1 al 14 y medirla en dedos. Inspirada en los diarios de observación de Japón.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -13,7 +13,7 @@ Una hoja para registrar cómo crece una semilla durante dos semanas. Tiene seis 
 
 ## De dónde viene la idea
 
-En Japón, cultivar una planta y llevar un diario de observación es una experiencia clásica de los primeros años escolares: cada niño cuida su maceta (muchas veces una campanilla, la *asagao*) y dibuja lo que cambia. Esta ficha adapta esa práctica a la educación inicial, donde el registro se hace con dibujos y con medidas que los niños pueden entender, como sus propios dedos.
+En Japón, cultivar una planta y llevar un diario de observación es una experiencia clásica de los primeros años escolares: cada niño cuida su maceta (muchas veces una campanilla, la *asagao*) y dibuja lo que cambia. Esta actividad adapta esa práctica a la educación inicial, donde el registro se hace con dibujos y con medidas que los niños pueden entender, como sus propios dedos.
 
 ## Qué semilla usar
 
@@ -44,4 +44,4 @@ Elige semillas que germinen rápido y se vean bien:
 ## Consejos
 
 - El vaso transparente con algodón permite ver la raíz, que suele ser lo que más sorprende.
-- Esta ficha es parte del proyecto [Sembramos y observamos](/planificaciones/proyecto-sembramos-y-observamos/).
+- Esta actividad es parte del proyecto [Sembramos y observamos](/planificaciones/proyecto-sembramos-y-observamos/).

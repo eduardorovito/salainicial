@@ -47,7 +47,7 @@ Recorran la instalación en silencio y después cada niño cuenta qué punto le 
 
 Observa si los niños notan el efecto de acercar, separar o continuar las marcas y si lo relacionan con su recorrido alrededor de la caja.
 
-**Para continuar:** [ficha de recortado de líneas](/fichas/ficha-recortar-lineas/).
+**Para continuar:** [actividad de recortado de líneas](/fichas/ficha-recortar-lineas/).
 
 ## Fuentes
 

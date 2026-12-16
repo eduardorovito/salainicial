@@ -5,7 +5,7 @@ export const site = {
   brand: 'Salainicial',
   tagline: 'Recursos para docentes de educación inicial',
   description:
-    'Fichas, planificaciones y juegos gratis en español para docentes de educación inicial y preescolar en habla hispana.',
+    'Actividades para imprimir, planificaciones y juegos gratis en español para docentes de educación inicial y preescolar en habla hispana.',
   // Dominio definitivo, sin barra final. Se usa en el mapa del sitio y en los enlaces canónicos.
   url: 'https://salainicial.com',
   // Español general para América Latina, Estados Unidos y otras comunidades hispanohablantes.
@@ -32,17 +32,17 @@ export const redes = [
   { id: 'pinterest', nombre: 'Pinterest', url: '' },
 ].filter((red) => red.url);
 
-// Orden = orden del menú. Las fichas van primero porque son el recurso principal del sitio.
+// Orden = orden del menú. Las actividades para imprimir van primero porque son el recurso principal del sitio.
 // `foto` es la clave de la foto de la sección en src/data/fotos.ts.
 const secciones = [
   {
     id: 'fichas',
-    name: 'Fichas para imprimir',
-    nav: 'Fichas',
+    name: 'Actividades para imprimir',
+    nav: 'Para imprimir',
     foto: 'fichas',
     short: 'Hojas de trabajo listas para imprimir o guardar en PDF',
     intro:
-      'Fichas de trazos, vocales, números, figuras, series, recortado, emociones y naturaleza para docentes con niños de 3 a 5 años, listas para imprimir en A4 o guardar en PDF. Todas son gratis y cada una trae ideas para presentarla al grupo.',
+      'Actividades de trazos, vocales, números, figuras, series, recortado, emociones y naturaleza para docentes con niños de 3 a 5 años, listas para imprimir en A4 o guardar en PDF. Todas son gratis y cada una trae ideas para presentarla al grupo.',
   },
   {
     id: 'planificaciones',
@@ -64,8 +64,8 @@ const secciones = [
   },
   {
     id: 'actividades',
-    name: 'Actividades y salidas',
-    nav: 'Actividades',
+    name: 'Experiencias y salidas',
+    nav: 'Experiencias',
     foto: 'salidas',
     short: 'Salidas educativas, experimentos, arte y cocina',
     intro:

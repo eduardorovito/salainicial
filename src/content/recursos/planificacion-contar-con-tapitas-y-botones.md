@@ -42,4 +42,4 @@ Las tapitas y los botones son materiales que ya hay en casi cualquier aula. Como
 
 Registra si el niño toca cada objeto una sola vez mientras cuenta, si dice el último número como total y si puede explicar cómo comparó dos grupos. Anota también quién necesita volver a poner las tapitas en fila para contarlas. Esa señal indica que el grupo necesita más práctica con la correspondencia uno a uno antes de avanzar.
 
-Si el grupo quiere seguir contando con otros materiales, pueden probar los [juegos para contar](/juegos/juegos-para-contar/) o trabajar con la [ficha de contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/).
+Si el grupo quiere seguir contando con otros materiales, pueden probar los [juegos para contar](/juegos/juegos-para-contar/) o trabajar con la [actividad de contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/).

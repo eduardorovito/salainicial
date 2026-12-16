@@ -25,6 +25,6 @@ Invita a poner los objetos en fila o a trasladarlos de uno en uno a una bandeja.
 
 Anota quién cuenta los objetos una sola vez, quién necesita moverlos y quién puede confirmar el total después de contarlos. Usa esa información para ajustar las próximas tarjetas.
 
-- [Ficha para contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/)
+- [Actividad para contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/)
 - [Programa de preescolar de la SEP, México](https://educacionbasica.sep.gob.mx/wp-content/uploads/2024/06/Programa_Sintetico_Fase-2.pdf)
 - [Guía del Institute of Education Sciences sobre matemáticas tempranas](https://ies.ed.gov/ncee/wwc/practiceguide/18)

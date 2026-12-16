@@ -48,7 +48,7 @@ Recorran el barrio caminando por los caminos. Cada niño cuenta qué lugar const
 
 Registra cómo los niños ubican los lugares, qué señales inventan y cómo explican sus caminos.
 
-**Para continuar:** [ficha de laberintos](/fichas/ficha-laberintos-preescolar/).
+**Para continuar:** [actividad de laberintos](/fichas/ficha-laberintos-preescolar/).
 
 ## Fuentes
 

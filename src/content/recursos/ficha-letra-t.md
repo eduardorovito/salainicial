@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra T para imprimir'
-description: 'Ficha de la letra T para docentes con niños de 4 y 5 años: repasar la T mayúscula y la t minúscula, buscarla entre otras letras y dibujar algo que empiece con T.'
+title: 'Actividad de la letra T para imprimir'
+description: 'Actividad de la letra T para docentes con niños de 4 y 5 años: repasar la T mayúscula y la t minúscula, buscarla entre otras letras y dibujar algo que empiece con T.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'T'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la T mayúscula y la t minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la T mayúscula y la t minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Dibuja un tren con vagones vacíos. Ofrece dibujos de una taza, una tortuga, un 
 
 A los 4 años, alterna entre una palabra que va en el tren y una que queda fuera. A los 5, pide que elijan si el dibujo de un *tractor* también puede subir. Observa si logran comparar *tractor* y *taza*.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

@@ -1,6 +1,6 @@
 ---
 title: 'Números del 11 al 20 para imprimir'
-description: 'Ficha A4 para docentes de preescolar. Representen los números del 11 al 20 con dos marcos de diez y comparen cómo se forman.'
+description: 'Actividad A4 para docentes de preescolar. Representen los números del 11 al 20 con dos marcos de diez y comparen cómo se forman.'
 category: fichas
 edades: ['5']
 duration: '15 a 20 minutos'
@@ -8,13 +8,13 @@ published: 2026-11-20
 sheet: numeros-11-al-20
 ---
 
-Dos marcos de diez ayudan a ver que **14 es un grupo de diez y cuatro más**. Usa la ficha después de que el grupo haya jugado a contar colecciones pequeñas y pueda mantener la cuenta al mover un objeto por vez.
+Dos marcos de diez ayudan a ver que **14 es un grupo de diez y cuatro más**. Usa la actividad después de que el grupo haya jugado a contar colecciones pequeñas y pueda mantener la cuenta al mover un objeto por vez.
 
 ## Antes de imprimir
 
 Construye dos marcos de diez con papel y coloca un contador grande en cada casilla. Formen 12 entre todos. Pregunta cuántas casillas se llenaron en el primer marco y cuántas en el segundo. Mueve los objetos que están fuera del marco y vuelve a preguntar cuántos hay.
 
-## En la ficha
+## En la actividad
 
 En cada casilla aparece un número del 11 al 20. El primer marco ya está lleno. Marca tantas casillas del segundo como hagan falta para representar el número. En el 20 se completan los dos marcos.
 

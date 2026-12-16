@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra V para imprimir'
-description: 'Ficha de la letra V para docentes con niños de 4 y 5 años: repasar la V mayúscula y la v minúscula, buscarla entre otras letras y dibujar algo que empiece con V.'
+title: 'Actividad de la letra V para imprimir'
+description: 'Actividad de la letra V para docentes con niños de 4 y 5 años: repasar la V mayúscula y la v minúscula, buscarla entre otras letras y dibujar algo que empiece con V.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'V'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la V mayúscula y la v minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la V mayúscula y la v minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Recorta una ventana en papel. Pon detrás los rótulos *vaca*, *vaso* y *bota* d
 
 A los 4 años, ofrece una tarjeta con V para emparejar formas. A los 5, alterna tarjetas en mayúscula y minúscula para ver si reconocen V y v. Si eligen *bota* por su sonido, invítalos a mirar el rótulo.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 
