@@ -30,7 +30,7 @@ En la niños de 4 años los niños empiezan a sostener la atención en un tema d
 **Prácticas del lenguaje**
 - Formulación de preguntas y respuestas.
 - Escucha de textos informativos y literarios leídos por la docente.
-- Dictado a la docente de rótulos y fichas informativas.
+- Dictado a la docente de rótulos y actividades informativas.
 
 **Matemática**
 - Conteo de animales y de elementos de la granja.
@@ -49,7 +49,7 @@ En la niños de 4 años los niños empiezan a sostener la atención en un tema d
 ### Desarrollo: buscar información
 
 3. **Lectura de un libro informativo.** Lee en voz alta un texto con imágenes reales de animales de granja. Detente en las fotos y vuelve al papelógrafo: ¿alguna pregunta ya tiene respuesta?
-4. **Fichas por animal.** En pequeños grupos, cada grupo elige un animal. Dibujan cómo es y dictan a la docente qué come, dónde vive y qué nos da. Las fichas quedan en el aula para consultar.
+4. **Actividades por animal.** En pequeños grupos, cada grupo elige un animal. Dibujan cómo es y dictan a la docente qué come, dónde vive y qué nos da. Las actividades quedan en el aula para consultar.
 5. **Entrevista a alguien que conozca una granja.** Puede ser una familia, un abuelo o alguien de la comunidad. Antes de la visita, preparen juntos las preguntas.
 6. **Juego de conteo.** Arma un corral con bloques y una caja de animales. Por turnos, tiran un dado y meten esa cantidad de animales en el corral. Al final, comparan: ¿quién metió más?
 7. **De dónde viene lo que comemos.** Lleva leche, huevos, queso y lana. Los niños relacionan cada producto con el animal. Si es posible, preparen juntos algo simple, como un licuado de leche y banana.
@@ -57,7 +57,7 @@ En la niños de 4 años los niños empiezan a sostener la atención en un tema d
 ### Cierre: la granja del aula
 
 8. **Construcción de la granja.** Con cajas, masa, tela y palitos, el grupo arma una maqueta de granja con los animales que investigaron. Cada pequeño grupo se ocupa de una parte: el corral, el gallinero, el establo.
-9. **Muestra para las familias.** Los niños cuentan a las familias lo que aprendieron, usando las fichas y la maqueta. El papelógrafo de preguntas queda a la vista, ahora con las respuestas.
+9. **Muestra para las familias.** Los niños cuentan a las familias lo que aprendieron, usando las actividades y la maqueta. El papelógrafo de preguntas queda a la vista, ahora con las respuestas.
 
 ## Evaluación
 

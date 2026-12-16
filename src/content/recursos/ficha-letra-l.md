@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra L para imprimir'
-description: 'Ficha de la letra L para docentes con niños de 4 y 5 años: repasar la L mayúscula y la l minúscula, buscarla entre otras letras y dibujar algo que empiece con L.'
+title: 'Actividad de la letra L para imprimir'
+description: 'Actividad de la letra L para docentes con niños de 4 y 5 años: repasar la L mayúscula y la l minúscula, buscarla entre otras letras y dibujar algo que empiece con L.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,11 +10,11 @@ letra: 'L'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la L mayúscula y la l minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la L mayúscula y la l minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
-**Luna**, **león** y **lápiz** comienzan con /l/. Para comparar la L mayúscula y la l minúscula, usa el modelo que aparece en la ficha y un rótulo escrito a mano.
+**Luna**, **león** y **lápiz** comienzan con /l/. Para comparar la L mayúscula y la l minúscula, usa el modelo que aparece en la actividad y un rótulo escrito a mano.
 
 ### Una rima para leer al grupo
 
@@ -27,7 +27,7 @@ Dibuja una luna en una punta de la mesa. Agrega marcas que formen un camino. Nom
 
 A los 4 años, usa dos dibujos y repite sus nombres cuando se los pidan. A los 5, muestra juntos *LUNA* y *luna* y pregunta dónde se ve la letra del comienzo. Si la confunden con I, deja visibles los modelos de ambas mientras eligen.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

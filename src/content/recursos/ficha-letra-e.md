@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra E para imprimir'
-description: 'Ficha de la letra E para docentes con niños de 4 y 5 años: repasar la E mayúscula y la e minúscula, buscarla entre otras letras y dibujar algo que empiece con E.'
+title: 'Actividad de la letra E para imprimir'
+description: 'Actividad de la letra E para docentes con niños de 4 y 5 años: repasar la E mayúscula y la e minúscula, buscarla entre otras letras y dibujar algo que empiece con E.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'E'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la E mayúscula y la e minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la E mayúscula y la e minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Dibuja tres escalones y escribe E en la parte alta. Nombra imágenes de una estr
 
 A los 4 años, vuelve a decir cada palabra antes de mover la figura. A los 5, prueba con *erizo* y *mesa*. Escucha si el grupo separa los casos en que la E abre la palabra de aquellos en que aparece después.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

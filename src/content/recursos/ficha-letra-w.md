@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra W para imprimir'
-description: 'Ficha de la letra W para docentes con niños de 4 y 5 años: repasar la W mayúscula y la w minúscula, buscarla entre otras letras y dibujar algo que empiece con W.'
+title: 'Actividad de la letra W para imprimir'
+description: 'Actividad de la letra W para docentes con niños de 4 y 5 años: repasar la W mayúscula y la w minúscula, buscarla entre otras letras y dibujar algo que empiece con W.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'W'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la W mayúscula y la w minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la W mayúscula y la w minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Escribe *web* y *kiwi* en tarjetas. Junto a *web*, dibuja una pantalla con la p�
 
 A los 4 años, emparejen las W escritas con una tarjeta modelo. A los 5, pide que encuentren la letra dentro de *kiwi* y al inicio de *web*. Para el recuadro que pide una W al principio, pueden dibujar un wafle o una página web.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

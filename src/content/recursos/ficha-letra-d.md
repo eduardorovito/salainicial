@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra D para imprimir'
-description: 'Ficha de la letra D para docentes con niños de 4 y 5 años: repasar la D mayúscula y la d minúscula, buscarla entre otras letras y dibujar algo que empiece con D.'
+title: 'Actividad de la letra D para imprimir'
+description: 'Actividad de la letra D para docentes con niños de 4 y 5 años: repasar la D mayúscula y la d minúscula, buscarla entre otras letras y dibujar algo que empiece con D.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'D'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la D mayúscula y la d minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la D mayúscula y la d minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Pega dibujos de un dado, un dedo, un delfín y otros tres objetos en un cubo de 
 
 Para un grupo de 4 años, alterna solo *dado* y *mano* hasta que se entienda la regla. A los 5, pide que comparen *dedo* y *dado* y encuentren qué comparten aunque cambie la vocal.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

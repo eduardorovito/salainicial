@@ -7,7 +7,7 @@ duration: '5 minutos de lectura'
 published: 2026-11-18
 ---
 
-Un cuento para hablar del enojo sin retar a nadie: qué se siente en el cuerpo, qué ganas da y qué podemos hacer para que baje. Acompaña la [secuencia para reconocer emociones](/planificaciones/secuencia-reconocer-emociones/) y la [ficha de emociones](/fichas/ficha-emociones/).
+Un cuento para hablar del enojo sin retar a nadie: qué se siente en el cuerpo, qué ganas da y qué podemos hacer para que baje. Acompaña la [secuencia para reconocer emociones](/planificaciones/secuencia-reconocer-emociones/) y la [actividad de emociones](/fichas/ficha-emociones/).
 
 ## El cuento
 
@@ -56,7 +56,7 @@ Y la hicieron.
 ## Antes de leer
 
 - Pregunta: "¿Qué cosas los hacen enojar?". Escucha sin juzgar.
-- Muestra la cara de enojo de la [ficha de emociones](/fichas/ficha-emociones/) y pregunta cómo se dan cuenta de que está enojada.
+- Muestra la cara de enojo de la [actividad de emociones](/fichas/ficha-emociones/) y pregunta cómo se dan cuenta de que está enojada.
 
 ## Mientras lees
 

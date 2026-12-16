@@ -19,5 +19,5 @@ Prueba con **gato y pato**, **luna y cuna** o **ratón y botón**. Presenta las 
 
 Mira qué ocurre cuando el grupo compara imágenes de objetos que no se parecen. El criterio es lo que se oye al final, por eso es importante nombrar cada dibujo.
 
-- [Ficha de parejas que riman](/fichas/ficha-parejas-que-riman/)
+- [Actividad de parejas que riman](/fichas/ficha-parejas-que-riman/)
 - [Juegos del lenguaje en el programa de preescolar de la SEP](https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf)

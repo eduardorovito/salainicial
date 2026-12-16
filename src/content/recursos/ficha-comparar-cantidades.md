@@ -1,6 +1,6 @@
 ---
-title: 'Ficha para comparar cantidades: más, menos o igual'
-description: 'Ficha A4 para docentes con grupos de 4 y 5 años. Compara dos filas de lápices haciendo pares y explica dónde hay más, menos o la misma cantidad.'
+title: 'Actividad para comparar cantidades: más, menos o igual'
+description: 'Actividad A4 para docentes con grupos de 4 y 5 años. Compara dos filas de lápices haciendo pares y explica dónde hay más, menos o la misma cantidad.'
 category: fichas
 edades: ['4', '5']
 duration: '15 a 20 minutos'
@@ -9,7 +9,7 @@ sheet: comparar-cantidades
 draft: true
 ---
 
-Una fila de lápices puede ocupar más espacio y tener menos lápices. Esta ficha propone tres comparaciones para docentes con grupos de **4 y 5 años**. Empieza con objetos que se puedan mover y pasa a la hoja cuando el grupo ya pueda emparejarlos uno a uno.
+Una fila de lápices puede ocupar más espacio y tener menos lápices. Esta actividad propone tres comparaciones para docentes con grupos de **4 y 5 años**. Empieza con objetos que se puedan mover y pasa a la hoja cuando el grupo ya pueda emparejarlos uno a uno.
 
 ## Materiales
 
@@ -31,8 +31,8 @@ Una copia A4 por pareja, un lápiz grueso y ocho bloques del aula. Si el grupo r
 
 Registra junto al nombre de cada pareja si eligió por la longitud de la fila, si hizo pares sin repetir objetos o si contó cada grupo y comparó los totales. Si una pareja acertó mirando, pídele que muestre cómo podría comprobarlo. Ese gesto te ayuda a distinguir una respuesta acertada de una estrategia que puede reutilizar.
 
-Puedes continuar con la [ficha para contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/) para registrar las cantidades o llevar la comparación a un juego con el [mercado de las cantidades](/juegos/mercado-de-las-cantidades/).
+Puedes continuar con la [actividad para contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/) para registrar las cantidades o llevar la comparación a un juego con el [mercado de las cantidades](/juegos/mercado-de-las-cantidades/).
 
 ## Referencia docente
 
-[Números en juego, Ministerio de Educación de Argentina, publicado en Educ.ar](https://www.educ.ar/recursos/91016/numeros-en-juego) plantea empezar por grupos con la misma cantidad y avanzar hacia comparaciones entre grupos distintos. La ficha y sus dibujos son originales de Salainicial.
+[Números en juego, Ministerio de Educación de Argentina, publicado en Educ.ar](https://www.educ.ar/recursos/91016/numeros-en-juego) plantea empezar por grupos con la misma cantidad y avanzar hacia comparaciones entre grupos distintos. La actividad y sus dibujos son originales de Salainicial.

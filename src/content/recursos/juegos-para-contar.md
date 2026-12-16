@@ -64,4 +64,4 @@ Contar no es lo mismo que recitar "uno, dos, tres". Un niño cuenta de verdad cu
 - **Registra.** Anotar los puntajes en carteles le da sentido a escribir números.
 - **Vuelve a jugar.** Los juegos de conteo mejoran con la repetición: la tercera vez que juegan la carrera, los niños ya anticipan cuánto les falta para llegar.
 
-Para seguir trabajando el conteo con lápiz y papel, puedes usar la [ficha para contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/).
+Para seguir trabajando el conteo con lápiz y papel, puedes usar la [actividad para contar del 1 al 5](/fichas/ficha-contar-del-1-al-5/).

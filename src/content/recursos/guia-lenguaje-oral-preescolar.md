@@ -15,8 +15,8 @@ Para elegir una propuesta, observa qué hace el grupo durante un momento cotidia
 
 - **Conversar sobre un cuento.** [Secuencia de lectura compartida](/planificaciones/secuencia-lectura-compartida-preescolar/) con momentos para mirar, escuchar y reconstruir la historia.
 - **Dar pistas y describir.** [Mensajes de una pista](/juegos/juego-mensajes-de-una-pista/), con objetos cotidianos y formas distintas de responder.
-- **Escuchar finales parecidos.** [Bolsa de las rimas](/juegos/juego-bolsa-de-las-rimas/) y [ficha de parejas que riman](/fichas/ficha-parejas-que-riman/).
-- **Distinguir comienzos y separar sílabas.** [Ficha de sonido inicial](/fichas/ficha-sonido-inicial/) y [palmas por sílabas](/fichas/ficha-palmas-por-silabas/).
+- **Escuchar finales parecidos.** [Bolsa de las rimas](/juegos/juego-bolsa-de-las-rimas/) y [actividad de parejas que riman](/fichas/ficha-parejas-que-riman/).
+- **Distinguir comienzos y separar sílabas.** [Actividad de sonido inicial](/fichas/ficha-sonido-inicial/) y [palmas por sílabas](/fichas/ficha-palmas-por-silabas/).
 - **Usar la escritura con un propósito.** [Mapa de palabras del aula](/actividades/actividad-mapa-de-palabras-del-aula/) y [secuencia Nuestros nombres](/planificaciones/secuencia-nuestros-nombres/).
 
 ## Ajustes por edad

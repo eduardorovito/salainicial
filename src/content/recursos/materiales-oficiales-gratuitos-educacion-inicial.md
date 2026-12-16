@@ -5,7 +5,7 @@ category: blog
 published: 2026-11-18
 ---
 
-En internet hay miles de fichas y recursos para el nivel inicial, pero no todos tienen la misma calidad. Esta es una selección corta de **materiales públicos y gratuitos** elaborados por ministerios, universidades y organismos educativos. La revisamos y la vamos a ir ampliando.
+En internet hay miles de actividades y recursos para el nivel inicial, pero no todos tienen la misma calidad. Esta es una selección corta de **materiales públicos y gratuitos** elaborados por ministerios, universidades y organismos educativos. La revisamos y la vamos a ir ampliando.
 
 Antes de usar cualquier material, revisa su licencia: muchos permiten usarlo en el aula y compartirlo, pero no venderlo ni modificarlo sin citar la fuente.
 
@@ -46,4 +46,4 @@ Algunas preguntas que ayudan a separar un buen material de uno que solo es lindo
 4. **¿Respeta la edad?** Mucho texto, letra chica o consignas largas no son para el nivel inicial.
 5. **¿Se puede adaptar** a tu grupo y a tu contexto?
 
-En salainicial seguimos estos mismos criterios para nuestras [fichas para imprimir](/fichas/) y [planificaciones](/planificaciones/).
+En salainicial seguimos estos mismos criterios para nuestras [actividades para imprimir](/fichas/) y [planificaciones](/planificaciones/).

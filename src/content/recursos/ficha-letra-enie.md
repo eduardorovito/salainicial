@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra Ñ para imprimir'
-description: 'Ficha de la letra Ñ para docentes con niños de 4 y 5 años: repasar la Ñ mayúscula y la ñ minúscula, buscarla entre otras letras y dibujar algo que empiece con Ñ.'
+title: 'Actividad de la letra Ñ para imprimir'
+description: 'Actividad de la letra Ñ para docentes con niños de 4 y 5 años: repasar la Ñ mayúscula y la ñ minúscula, buscarla entre otras letras y dibujar algo que empiece con Ñ.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'Ñ'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la Ñ mayúscula y la ñ minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la Ñ mayúscula y la ñ minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Haz una N grande de cartón y una rayita móvil. Escribe *nido* en una tarjeta y
 
 A los 4 años, añade un dibujo de una araña y señala la ñ en su nombre cuando vuelvas a decirlo. A los 5, da los rótulos *moño* y *niño* para encontrar la letra dentro de la palabra. Si la consigna de dibujo resulta difícil, ofrece un dibujo de referencia del ñandú.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

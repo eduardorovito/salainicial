@@ -1,6 +1,6 @@
 ---
-title: 'Abecedario para imprimir: fichas de la A a la Z'
-description: 'Las 27 letras en fichas para imprimir, de la A a la Z con la Ñ: para repasar, decorar, buscar y dibujar. Para docentes que trabajan con niños de 4 y 5 años.'
+title: 'Abecedario para imprimir: actividades de la A a la Z'
+description: 'Las 27 letras en actividades para imprimir, de la A a la Z con la Ñ: para repasar, decorar, buscar y dibujar. Para docentes que trabajan con niños de 4 y 5 años.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -8,9 +8,9 @@ updated: 2026-11-29
 image: fichas
 ---
 
-Una ficha para cada una de las **27 letras del abecedario español**, de la A a la Z, con la Ñ. Todas tienen la misma estructura, así los niños saben qué hacer en cada una: la letra grande para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda de letras y un recuadro para dibujar algo que empiece con esa letra.
+Una actividad para cada una de las **27 letras del abecedario español**, de la A a la Z, con la Ñ. Todas tienen la misma estructura, así los niños saben qué hacer en cada una: la letra grande para decorar, renglones para repasar la mayúscula y la minúscula, una búsqueda de letras y un recuadro para dibujar algo que empiece con esa letra.
 
-Cada ficha trae palabras de ejemplo, una rima y un juego para presentar la letra. Usa la lista para elegir la letra que te interesa o consulta la [guía de uso](#como-usar-las-fichas) para preparar la actividad.
+Cada actividad trae palabras de ejemplo, una rima y un juego para presentar la letra. Usa la lista para elegir la letra que te interesa o consulta la [guía de uso](#como-usar-las-fichas) para preparar la actividad.
 
 ## Todas las letras
 
@@ -44,13 +44,13 @@ Cada ficha trae palabras de ejemplo, una rima y un juego para presentar la letra
   <li><a href="/fichas/ficha-letra-z/"><span class="lg-l">Zz</span><span class="lg-w">zapato, zorro, zanahoria</span></a></li>
 </ul>
 
-<h2 id="como-usar-las-fichas">Cómo usar las fichas en el aula</h2>
+<h2 id="como-usar-las-fichas">Cómo usar las actividades en el aula</h2>
 
-Empieza por una letra que el grupo encuentre en sus nombres o en un cartel del aula. Puedes combinar la ficha de esa letra con [Mi nombre y mis letras](/fichas/ficha-mi-nombre-y-mis-letras/) o usar la [ficha de vocales](/fichas/ficha-vocales-para-repasar/) cuando el grupo ya juega a reconocerlas en palabras conocidas.
+Empieza por una letra que el grupo encuentre en sus nombres o en un cartel del aula. Puedes combinar la actividad de esa letra con [Mi nombre y mis letras](/fichas/ficha-mi-nombre-y-mis-letras/) o usar la [actividad de vocales](/fichas/ficha-vocales-para-repasar/) cuando el grupo ya juega a reconocerlas en palabras conocidas.
 
 1. **Presenta la letra con tarjetas y dibujos.** Elige dos o tres palabras, dilas en voz alta y muestra cómo se escriben. Juega a comparar sus comienzos. En letras como H, B y V, la palabra escrita da una pista que el oído por sí solo no ofrece.
 2. **Muestra la mayúscula y la minúscula.** Deja visibles ambas formas, recorre la letra grande con el dedo y muestra el trazo antes de pasar al lápiz. A los 4 años puedes ofrecer solo la letra grande y una fila de búsqueda. A los 5, invita a buscar las dos formas y a señalar en cuál se fijaron.
 3. **Revisa la búsqueda con el grupo.** En cada cuadrícula hay seis letras buscadas: tres mayúsculas y tres minúsculas. Señala una fila a la vez y comprueba junto al grupo las letras que se parecen. Guarda el número total para el final, cuando comparen lo que encontraron.
-4. **Cierra con un dibujo y su nombre.** Pide que nombren lo que dibujan. Si hace falta, ofrece dos ejemplos o escribe debajo la palabra que te dicten. En las fichas de Ñ, W y X encontrarás opciones para las letras que aparecen al comienzo de pocas palabras conocidas.
+4. **Cierra con un dibujo y su nombre.** Pide que nombren lo que dibujan. Si hace falta, ofrece dos ejemplos o escribe debajo la palabra que te dicten. En las actividades de Ñ, W y X encontrarás opciones para las letras que aparecen al comienzo de pocas palabras conocidas.
 
 Durante el juego, observa si pueden identificar una letra con el modelo a la vista, encontrarla en un nombre conocido o señalar dónde aparece. Si todavía necesitan apoyo, repite con dos tarjetas y usa [caminos de trazos](/fichas/ficha-de-trazos/) cuando al grupo le venga bien practicar el movimiento del lápiz por separado.

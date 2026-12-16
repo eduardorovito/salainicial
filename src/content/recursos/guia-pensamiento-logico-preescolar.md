@@ -13,9 +13,9 @@ Elige un reto que puedas presentar con objetos, movimiento o imágenes. Las prop
 
 ## ¿Qué quieres trabajar?
 
-- **Contar una colección.** En el [mercado de las cantidades](/juegos/mercado-de-las-cantidades/), pide una cantidad que el grupo pueda preparar y comprobar moviendo un objeto por cada número. La [ficha de conteo del 1 al 5](/fichas/ficha-contar-del-1-al-5/) sirve para registrar colecciones pequeñas. Los [marcos de diez del 11 al 20](/fichas/ficha-numeros-del-11-al-20/) vienen después, cuando el grupo puede formar una decena y contar los objetos que quedan.
+- **Contar una colección.** En el [mercado de las cantidades](/juegos/mercado-de-las-cantidades/), pide una cantidad que el grupo pueda preparar y comprobar moviendo un objeto por cada número. La [actividad de conteo del 1 al 5](/fichas/ficha-contar-del-1-al-5/) sirve para registrar colecciones pequeñas. Los [marcos de diez del 11 al 20](/fichas/ficha-numeros-del-11-al-20/) vienen después, cuando el grupo puede formar una decena y contar los objetos que quedan.
 - **Agrupar por un criterio.** Usa las [tarjetas de forma y tamaño](/fichas/ficha-clasificar-formas-y-tamanos/) para agrupar por forma. Mezcla las piezas de nuevo y vuelve a agrupar por tamaño.
-- **Reconocer qué parte se repite.** Arma una fila con objetos o gestos y repite el mismo grupo de principio a fin. Cuando puedan mostrar qué dos o tres elementos se repiten, prueba una fila de la [ficha de patrones](/fichas/ficha-patrones-series/).
+- **Reconocer qué parte se repite.** Arma una fila con objetos o gestos y repite el mismo grupo de principio a fin. Cuando puedan mostrar qué dos o tres elementos se repiten, prueba una fila de la [actividad de patrones](/fichas/ficha-patrones-series/).
 - **Describir un recorrido.** Haz el [circuito con palabras de posición](/juegos/juego-circuito-espacial/) con el cuerpo. Para pasar al papel, anticipa con el dedo el siguiente tramo de un [laberinto sencillo](/fichas/ficha-laberintos-preescolar/).
 - **Comparar longitudes.** [Alinea dos tiras](/fichas/ficha-comparar-longitudes-con-tiras/) desde el mismo punto y mira dónde terminan. Para medir con una unidad que se repite, usa la [secuencia de medición con bloques](/planificaciones/secuencia-medimos-con-bloques/).
 - **Ordenar los pasos de una acción.** Elige una rutina conocida y muéstrala con [tarjetas de secuencias temporales](/fichas/ficha-secuencias-temporales/). Pide que expliquen qué pasa primero y qué necesita ocurrir después.
@@ -40,7 +40,7 @@ Reúne a tres o cuatro niñas y niños. Ten a mano cuatro vasos plásticos y cua
 
 ### Qué anotar para decidir mañana
 
-Apunta **lo que hizo, el apoyo que recibió y la siguiente propuesta**. Ejemplo ficticio: «Agrupó vasos con vasos. Al contar tres, volvió a señalar uno. Después de moverlos de a uno, terminó el pedido. Mañana repetiremos el mercado con pedidos pequeños antes de pasar a la ficha». Para guardar este tipo de notas, usa el [modelo de registro de observación](/blog/registro-de-observacion-nivel-inicial/).
+Apunta **lo que hizo, el apoyo que recibió y la siguiente propuesta**. Ejemplo ficticio: «Agrupó vasos con vasos. Al contar tres, volvió a señalar uno. Después de moverlos de a uno, terminó el pedido. Mañana repetiremos el mercado con pedidos pequeños antes de pasar a la actividad». Para guardar este tipo de notas, usa el [modelo de registro de observación](/blog/registro-de-observacion-nivel-inicial/).
 
 ## Fuentes para docentes
 

@@ -38,7 +38,7 @@ const filasRelacionadas = fotosSinRepetir(relacionados, foto ? [foto] : []);
 
 const url = new URL(urlDe(recurso), site.url).href;
 const dateModified = fechaDe(recurso);
-const learningResourceType = sheet ? 'Ficha imprimible' : category === 'artistas' ? 'Proyecto de arte' : undefined;
+const learningResourceType = sheet ? 'Actividad imprimible' : category === 'artistas' ? 'Proyecto de arte' : undefined;
 const ruta = [
   { name: 'Inicio', item: new URL('/', site.url).href },
   { name: cat.name, item: new URL(`/${cat.id}/`, site.url).href },
@@ -121,9 +121,9 @@ const jsonLd = {
 
     {
       Sheet && (
-        <section class="sheet-wrap" aria-label="Ficha para imprimir">
+        <section class="sheet-wrap" aria-label="Actividad para imprimir">
           <div class="sheet-tools no-print">
-            {downloadUrl && <a class="button" href={downloadUrl} download>Descargar ficha en PDF</a>}
+            {downloadUrl && <a class="button" href={downloadUrl} download>Descargar actividad en PDF</a>}
             <button class:list={['button', { 'button--quiet': downloadUrl }]} type="button" data-print>
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
                 <path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />

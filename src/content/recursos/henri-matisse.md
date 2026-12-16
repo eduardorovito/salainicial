@@ -47,7 +47,7 @@ Pongan el collage a la altura de los niños y recorran la composición de un ext
 
 Registra qué decisiones aparecen al ubicar las piezas y cómo explica cada niño los cambios que probó.
 
-**Para continuar:** [ficha de recortado de líneas](/fichas/ficha-recortar-lineas/).
+**Para continuar:** [actividad de recortado de líneas](/fichas/ficha-recortar-lineas/).
 
 ## Fuentes
 

@@ -47,7 +47,7 @@ Cuelguen las cartulinas juntas, como un mural. Cada niño cuenta qué color elig
 
 Registra qué colores nombran los niños, cómo organizan las huellas y qué criterio usan para separarlas.
 
-**Para continuar:** [ficha de vocales](/fichas/ficha-letra-a/).
+**Para continuar:** [actividad de vocales](/fichas/ficha-letra-a/).
 
 ## Fuentes
 

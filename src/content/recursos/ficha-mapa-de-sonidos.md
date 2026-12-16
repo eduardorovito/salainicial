@@ -1,6 +1,6 @@
 ---
-title: 'Mi mapa de sonidos: ficha de escucha para el aula'
-description: 'Ficha A4 para docentes con grupos de 4 y 5 años. Escuchen en dos lugares de la escuela y registren qué sonidos encontraron.'
+title: 'Mi mapa de sonidos: actividad de escucha para el aula'
+description: 'Actividad A4 para docentes con grupos de 4 y 5 años. Escuchen en dos lugares de la escuela y registren qué sonidos encontraron.'
 category: fichas
 edades: ['4', '5']
 duration: '15 a 20 minutos'
@@ -9,7 +9,7 @@ sheet: mapa-de-sonidos
 draft: true
 ---
 
-Una puerta al cerrarse, pasos en el pasillo y el roce de una hoja dan pistas sobre lo que sucede cerca. Con esta ficha, el grupo hace una pausa en dos lugares de la escuela y representa con dibujos o marcas lo que percibió. El mapa conserva una observación de ese momento. Se puede repetir otro día para encontrar cambios.
+Una puerta al cerrarse, pasos en el pasillo y el roce de una hoja dan pistas sobre lo que sucede cerca. Con esta actividad, el grupo hace una pausa en dos lugares de la escuela y representa con dibujos o marcas lo que percibió. El mapa conserva una observación de ese momento. Se puede repetir otro día para encontrar cambios.
 
 **Objetivo:** reconocer un sonido o una vibración, relacionarlo con un lugar y usar el registro para comparar dos observaciones.
 
@@ -18,7 +18,7 @@ Una puerta al cerrarse, pasos en el pasillo y el roce de una hoja dan pistas sob
 - Una copia A4 por pareja, crayones y una superficie firme donde apoyar la hoja.
 - Dos lugares próximos y tranquilos donde el grupo pueda detenerse unos segundos. Usa, por ejemplo, la puerta del aula y una ventana que da al patio.
 
-## Cómo usar la ficha
+## Cómo usar la actividad
 
 1. **Elige el primer lugar.** Escribe su nombre en el recuadro. Haz una pausa corta con el grupo. Pide que señalen de dónde parece venir algo que escuchan. Si alguien prefiere observar, puede describir qué objeto vio moverse o vibrar.
 2. **Distingan lo percibido de lo supuesto.** Si dicen «oí pasos», pregunta qué les hizo pensar eso. Si la fuente no se ve, acepten varias posibilidades. Para el registro basta dibujar ondas, un objeto probable o hacer una marca que recuerde el sonido.
@@ -39,4 +39,4 @@ Si quieren jugar luego a producir sus propios sonidos, usa [Eco de sonidos](/jue
 
 ## Referencia para docentes
 
-El currículo de Educación Infantil de España incluye la escucha y la exploración de posibilidades sonoras del entorno. La ficha propone una forma sencilla de registrar esa exploración en dos lugares. [Real Decreto 95/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654#ai-2)
+El currículo de Educación Infantil de España incluye la escucha y la exploración de posibilidades sonoras del entorno. La actividad propone una forma sencilla de registrar esa exploración en dos lugares. [Real Decreto 95/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654#ai-2)

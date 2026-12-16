@@ -1,6 +1,6 @@
 ---
-title: 'Comparar longitudes con tiras de papel: ficha para inicial'
-description: 'Ficha A4 para docentes con grupos de 4 y 5 años. Trasladen la longitud de dos objetos a tiras y alinéenlas desde el mismo punto.'
+title: 'Comparar longitudes con tiras de papel: actividad para inicial'
+description: 'Actividad A4 para docentes con grupos de 4 y 5 años. Trasladen la longitud de dos objetos a tiras y alinéenlas desde el mismo punto.'
 category: fichas
 edades: ['4', '5']
 duration: '15 a 20 minutos'
@@ -9,7 +9,7 @@ sheet: comparar-con-tiras
 draft: false
 ---
 
-¿Cómo comparamos el largo de dos objetos si están pegados a mesas distintas? Con dos tiras puedes trasladar la longitud de cada objeto y comparar las marcas en una misma línea de inicio. La ficha ofrece una bandeja de papel para hacer esa comparación.
+¿Cómo comparamos el largo de dos objetos si están pegados a mesas distintas? Con dos tiras puedes trasladar la longitud de cada objeto y comparar las marcas en una misma línea de inicio. La actividad ofrece una bandeja de papel para hacer esa comparación.
 
 **Objetivo:** transferir la longitud de un objeto a una tira y comparar dos marcas al alinear sus puntos de inicio.
 
@@ -24,7 +24,7 @@ draft: false
 1. **Presenta el problema.** Muestra los dos segmentos sin despegar la cinta. Pregunta qué harían para comparar sus largos cuando no pueden ponerlos uno junto al otro.
 2. **Marca cada longitud.** Coloca el borde de la tira A junto a un extremo del primer segmento. Marca en la tira dónde cae el otro extremo. Repite con la tira B y el segundo segmento. Muestra que van a comparar dónde termina la marca aunque sobre cartulina.
 3. **Alinea las tiras en la hoja.** Apoya ambas desde el borde señalado como «Inicio». Pide que coloquen un dedo en cada marca y señalen cuál quedó más lejos. Repitan con una tira corrida hacia la derecha y vuelvan a alinearla para comprobar qué depende de la posición.
-4. **Decidan cómo registrarlo.** Marca una de las tres opciones de la ficha. Cuando las marcas no son claras, deja que vuelvan a probar o revisen juntos si alinearon bien el inicio.
+4. **Decidan cómo registrarlo.** Marca una de las tres opciones de la actividad. Cuando las marcas no son claras, deja que vuelvan a probar o revisen juntos si alinearon bien el inicio.
 
 ## Ajustes según el grupo
 
@@ -40,4 +40,4 @@ Si el grupo ya puede alinear los puntos de inicio, continúa con la [secuencia M
 
 ## Referencia para docentes
 
-El currículo español de Educación Infantil propone comparar atributos de los objetos y resolver situaciones en las que es necesario medir. Esta ficha trabaja la comparación indirecta mediante tiras, antes de introducir unidades. [Real Decreto 95/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654#ai-2)
+El currículo español de Educación Infantil propone comparar atributos de los objetos y resolver situaciones en las que es necesario medir. Esta actividad trabaja la comparación indirecta mediante tiras, antes de introducir unidades. [Real Decreto 95/2022, anexo II](https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654#ai-2)

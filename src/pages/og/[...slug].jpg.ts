@@ -14,7 +14,7 @@ export const getStaticPaths = (async () => {
   const paths: { params: { slug: string }; props: { og: Omit<OgData, 'sheetSvg'> & { sheet?: string; letra?: string } } }[] = [
     {
       params: { slug: 'inicio' },
-      props: { og: { title: 'Recursos docentes para educación inicial', kicker: 'Recursos gratis', cat: 'fichas', footer: 'Fichas, planificaciones, juegos y cuentos para 3 a 5 años', foto: 'portada-bloques' } },
+      props: { og: { title: 'Recursos docentes para educación inicial', kicker: 'Recursos gratis', cat: 'fichas', footer: 'Actividades, planificaciones, juegos y cuentos para 3 a 5 años', foto: 'portada-bloques' } },
     },
     ...categories.map((c) => ({
       params: { slug: c.id },

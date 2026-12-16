@@ -47,7 +47,7 @@ Montá una pequeña exposición: el mural colgado a la altura de los niños y, s
 
 Observa cómo los niños responden a la marca de otro, si la continúan o la cubren y qué palabras usan para explicar su aporte.
 
-**Para continuar:** [ficha de trazos](/fichas/ficha-de-trazos/).
+**Para continuar:** [actividad de trazos](/fichas/ficha-de-trazos/).
 
 ## Fuentes
 

@@ -1,6 +1,6 @@
 ---
-title: 'Ficha para recortar: líneas rectas, onduladas y en zigzag'
-description: 'Ficha para imprimir con cinco tiras para recortar, de la línea recta a las almenas, para practicar el uso de la tijera en el nivel inicial.'
+title: 'Actividad para recortar: líneas rectas, onduladas y en zigzag'
+description: 'Actividad para imprimir con cinco tiras para recortar, de la línea recta a las almenas, para practicar el uso de la tijera en el nivel inicial.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -13,7 +13,7 @@ Cinco tiras con líneas punteadas para recortar, ordenadas de la más fácil a l
 
 Recortar parece una tarea menor, pero pone en juego mucho a la vez: la fuerza de la mano, la coordinación entre las dos manos (una corta y la otra gira el papel), la mirada que sigue la línea y la paciencia para no apurarse. En Japón, por ejemplo, es habitual que cada niño del jardín tenga su propia caja con tijera, pegamento y crayones, y que aprenda a usarla y a guardarla: el uso de herramientas es parte de la autonomía cotidiana.
 
-## Antes de la ficha
+## Antes de la actividad
 
 - **Primero, papel libre.** Ofrece tiras de revistas o papel de colores para que "corten flecos" sin línea. El objetivo es abrir y cerrar la tijera.
 - **Enseña la postura.** Pulgar arriba en el agujero chico, la tijera apuntando hacia adelante y lejos del cuerpo, y la otra mano sosteniendo el papel por el costado.
@@ -34,7 +34,7 @@ Recortar parece una tarea menor, pero pone en juego mucho a la vez: la fuerza de
 
 ## Variantes
 
-- **Con 4 años:** usa solo las dos primeras tiras e imprime la ficha en cartulina o papel más grueso, que es más fácil de sostener.
+- **Con 4 años:** usa solo las dos primeras tiras e imprime la actividad en cartulina o papel más grueso, que es más fácil de sostener.
 - **Con 5 años:** después de las cinco tiras, desafíalos a dibujar su propia línea para que la recorte un compañero.
 
 ## Consejos

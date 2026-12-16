@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra P para imprimir'
-description: 'Ficha de la letra P para docentes con niños de 4 y 5 años: repasar la P mayúscula y la p minúscula, buscarla entre otras letras y dibujar algo que empiece con P.'
+title: 'Actividad de la letra P para imprimir'
+description: 'Actividad de la letra P para docentes con niños de 4 y 5 años: repasar la P mayúscula y la p minúscula, buscarla entre otras letras y dibujar algo que empiece con P.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'P'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la P mayúscula y la p minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la P mayúscula y la p minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Siéntense en rueda con una pelota blanda y tres o cuatro dibujos. Quien recibe 
 
 A los 4 años, ofrece *pato* y *gato* como primer contraste. A los 5, usa *pez* y *pato* y pregunta qué comparten. Observa si reconocen la P aunque la sílaba inicial no sea idéntica.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

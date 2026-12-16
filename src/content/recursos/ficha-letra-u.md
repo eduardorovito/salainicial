@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra U para imprimir'
-description: 'Ficha de la letra U para docentes con niños de 4 y 5 años: repasar la U mayúscula y la u minúscula, buscarla entre otras letras y dibujar algo que empiece con U.'
+title: 'Actividad de la letra U para imprimir'
+description: 'Actividad de la letra U para docentes con niños de 4 y 5 años: repasar la U mayúscula y la u minúscula, buscarla entre otras letras y dibujar algo que empiece con U.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'U'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la U mayúscula y la u minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la U mayúscula y la u minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Dibuja un racimo con círculos grandes. Nombra dibujos de una uva, una uña, un 
 
 A los 4 años, contrasta *uva* y *mano* a partir de los dibujos. A los 5, compara *uña* y *luna* para que expliquen en cuál se oye primero la U. Si el grupo necesita apoyo, vuelve a decirlas alargando solo la vocal del inicio de *uña*.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

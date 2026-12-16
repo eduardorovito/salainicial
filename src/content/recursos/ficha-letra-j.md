@@ -1,6 +1,6 @@
 ---
-title: 'Ficha de la letra J para imprimir'
-description: 'Ficha de la letra J para docentes con niños de 4 y 5 años: repasar la J mayúscula y la j minúscula, buscarla entre otras letras y dibujar algo que empiece con J.'
+title: 'Actividad de la letra J para imprimir'
+description: 'Actividad de la letra J para docentes con niños de 4 y 5 años: repasar la J mayúscula y la j minúscula, buscarla entre otras letras y dibujar algo que empiece con J.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
@@ -10,7 +10,7 @@ letra: 'J'
 serie: abecedario
 ---
 
-Usa esta ficha A4 para reconocer la J mayúscula y la j minúscula después de jugar con palabras que incluyen la letra.
+Usa esta actividad A4 para reconocer la J mayúscula y la j minúscula después de jugar con palabras que incluyen la letra.
 
 ## Palabras y sonidos
 
@@ -27,7 +27,7 @@ Coloca en una bolsa dibujos de una jirafa, un jugo, un juguete y un zapato. Cada
 
 A los 4 años, contrasta *jugo* con *uva* a partir de los dibujos. A los 5, compara *jugo* con *jirafa* y pide al grupo que señale la letra que se mantiene cuando cambia la vocal.
 
-Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las fichas del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
+Para repasar, buscar las seis letras de la cuadrícula y usar el recuadro de dibujo, consulta la [guía de uso de las actividades del abecedario](/fichas/abecedario-para-imprimir/#como-usar-las-fichas).
 
 ## Otras letras
 

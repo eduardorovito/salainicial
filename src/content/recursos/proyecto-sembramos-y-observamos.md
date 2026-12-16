@@ -53,7 +53,7 @@ Cuidar algo vivo enseña cosas que no se aprenden de otra manera: la paciencia, 
 ### Desarrollo: sembrar, cuidar y registrar
 
 4. **Cada uno su semilla.** Siembren porotos en vasos transparentes con algodón húmedo o tierra, con el nombre de cada niño.
-5. **El diario de la semilla.** Entrega la [ficha del diario](/fichas/diario-de-la-semilla/) y completen el primer recuadro el mismo día.
+5. **El diario de la semilla.** Entrega la [actividad del diario](/fichas/diario-de-la-semilla/) y completen el primer recuadro el mismo día.
 6. **Encargados del riego.** Armen un cuadro de responsables para regar, como los encargados del día que se usan en los jardines japoneses.
 7. **Observaciones.** Cada dos o tres días, miren las plantas, comparen con el dibujo anterior y midan con los dedos.
 8. **Un experimento.** Cuando ambas hayan brotado, coloca una planta en un lugar luminoso y otra en un sitio con menos luz. Usa plantas de la misma especie en recipientes similares. Mantén parecidas la temperatura y la cantidad de agua. Observen al inicio y al cabo de una semana. El grupo puede comparar color, hojas y altura y señalar si algún otro cambio pudo influir.
