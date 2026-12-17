@@ -1,5 +1,5 @@
 ---
-title: 'Cuento: los tres contenedores del patio, para docentes con niños de 3 a 5 años'
+title: 'Cuento: los tres contenedores del patio'
 description: 'Cuento original sobre separar residuos en el patio y convertir las cáscaras en tierra para la huerta. Para docentes con niños de 3 a 5 años.'
 category: cuentos
 edades: ['3', '4', '5']
