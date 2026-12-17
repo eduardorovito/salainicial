@@ -5,6 +5,7 @@ category: juegos
 edades: ['3', '4', '5']
 duration: '10 a 15 minutos'
 published: 2026-11-27
+updated: 2026-12-17
 draft: true
 ---
 
@@ -34,5 +35,25 @@ Prepara una bandeja lisa, un paño opaco y tres objetos grandes y seguros de uso
 ## Qué observar
 
 Registra cómo reconoce el cambio cada participante y qué tipo de apoyo le permite comprobarlo. En una nueva ronda, observa si puede transformar un gesto o un señalamiento en una pista que otra persona entienda.
+
+## Qué pone en juego
+
+Para descubrir qué falta, cada participante tiene que guardar una imagen del conjunto, compararla con lo que ve después y nombrar la diferencia. Es memoria de trabajo puesta al servicio de un problema concreto. Por eso conviene que los objetos sean conocidos: si el grupo todavía está aprendiendo cómo se llama un colador, el esfuerzo se va en recordar el nombre y no en notar la ausencia.
+
+## Dificultades frecuentes
+
+- **Responder antes de mirar.** Algunas personas dicen el primer objeto que recuerdan. Antes de aceptar respuestas, propone contar en voz baja hasta tres mientras todos observan la bandeja.
+- **Mover los objetos al destapar.** Si cambias la posición de lo que queda, el juego pasa a ser otro, más difícil. Mantén siempre el mismo lugar para cada pieza.
+- **Querer esconder siempre el mismo objeto.** Cuando le toca a alguien elegir, suele repetir su favorito. Puedes jugar con esa previsibilidad: pregunta al grupo si alguien puede adivinar qué va a esconder.
+
+## Variantes
+
+- **Qué cambió.** En lugar de quitar un objeto, cambia uno por otro parecido o da vuelta uno. Funciona mejor con 5 años.
+- **Bandeja temática.** Usa objetos de un proyecto en curso: semillas, hojas y piedras si están explorando el patio, o útiles de cocina si preparan una receta.
+- **Con el cuerpo.** Tres personas se paran frente al grupo. Mientras todos cierran los ojos, una se esconde detrás de un mueble. Al abrir los ojos, ¿quién falta? Es una buena forma de aprender los nombres al inicio del año.
+
+## Para las familias
+
+Es un juego que se puede repetir en casa con lo que haya sobre la mesa a la hora de comer. Comparte en el cuaderno de comunicaciones la regla de no mover las piezas para que la versión de casa sea similar a la del aula.
 
 Si al grupo le interesa construir pistas, continúa con [mensajes de una pista](/juegos/juego-mensajes-de-una-pista/).

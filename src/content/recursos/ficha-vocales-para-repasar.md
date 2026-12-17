@@ -4,6 +4,7 @@ description: 'Actividad para imprimir con las cinco vocales en mayúscula y min�
 category: fichas
 edades: ['4', '5']
 published: 2026-11-17
+updated: 2026-12-17
 sheet: vocales
 ---
 
@@ -27,6 +28,21 @@ Las vocales se aprenden mejor cuando primero se escuchan y se juegan:
 3. Pide que repasen las letras grises despacio, sin apuro.
 4. Al final, que escriban la letra solos en el espacio del renglón.
 
+## Por qué las vocales suelen ir primero
+
+En español hay cinco vocales y cada una se pronuncia casi siempre de la misma manera, sin importar la palabra. Además, todas las sílabas tienen al menos una. Eso las vuelve fáciles de escuchar, de alargar ("aaabeja") y de encontrar en los nombres propios. No es obligatorio empezar por ellas, pero ofrecen un punto de partida en el que el sonido y la letra se corresponden de forma muy clara.
+
+## Cómo leer el renglón de la hoja
+
+Cada fila tiene tres líneas: una arriba, una punteada en el medio y la línea de base, más oscura. Las mayúsculas ocupan todo el alto, desde la línea de arriba hasta la base. Las minúsculas **a**, **e**, **o** y **u** se quedan en la franja de abajo, entre la punteada y la base. La **i** llega a la punteada con el palito y lleva el punto un poco más arriba. Mostrar estas diferencias con el dedo sobre el renglón ayuda más que explicar con palabras.
+
+## Confusiones frecuentes
+
+- **La "e" minúscula al revés.** Es una de las letras que más se invierten. Recuerda empezar por la raya del medio y seguir hacia arriba y alrededor.
+- **La "u" y la "n".** Son la misma forma girada. Si aparecen mezcladas, señala la palabra **uva** y pregunta hacia dónde está "abierta" la letra.
+- **La "i" sin punto.** No es un error de trazo sino de memoria; señala el punto del modelo antes de que escriban solos.
+- **La "o" que empieza por abajo.** Funciona igual, pero empezar desde arriba prepara para la "a" de una sola panza.
+
 ## Qué observar
 
 - **El trazo.** ¿Empieza la letra desde arriba? ¿Respeta la forma?
@@ -43,3 +59,7 @@ Las vocales se aprenden mejor cuando primero se escuchan y se juegan:
 
 - Imprime la actividad varias veces a lo largo del año: comparar la primera con la última muestra mucho el avance.
 - Si un niño todavía no controla el lápiz, empieza por la [actividad de trazos](/fichas/ficha-de-trazos/), que prepara la mano para la escritura.
+
+## Para compartir con las familias
+
+Propón a las familias buscar vocales en carteles, envases y en los nombres de la casa, sin pedir que se escriban. Si el niño quiere escribirlas, que lo haga en una superficie grande, como una pizarra o el vidrio empañado, antes que en un renglón pequeño. Para seguir con el resto de las letras, el [abecedario para imprimir](/fichas/abecedario-para-imprimir/) reúne todas las actividades.

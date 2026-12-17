@@ -5,6 +5,7 @@ category: fichas
 edades: ['3', '4', '5']
 duration: '15 a 20 minutos'
 published: 2026-11-27
+updated: 2026-12-17
 sheet: cuidar-libros
 draft: true
 ---
@@ -12,6 +13,17 @@ draft: true
 En el rincón de lectura, una imagen cerca de los libros puede recordar cómo pasar una página o qué hacer si un ejemplar se rompe. La actividad reúne cuatro tarjetas. Puedes usarlas por separado, mostrar dos a la vez o dejar la hoja completa junto a la biblioteca.
 
 **Objetivo:** relacionar un pictograma con una acción de cuidado y aplicar esa acción durante una lectura compartida.
+
+## Qué muestra cada tarjeta
+
+Antes de usarlas con el grupo, mira los dibujos con calma para describirlos con las mismas palabras cada vez:
+
+- **Manos limpias y secas:** una mano abierta con un pequeño destello al lado.
+- **Pasa una página:** un libro abierto con una hoja que se levanta desde la esquina.
+- **Devuelve el libro:** un libro con una flecha que baja hacia una cesta.
+- **Pide ayuda:** un libro abierto y, encima, un globo de diálogo con tres puntos.
+
+Ninguna tarjeta muestra una prohibición. Todas describen qué hacer, y eso facilita que un niño pequeño las use como recordatorio y no como reto.
 
 ## Materiales
 
@@ -33,5 +45,13 @@ Imprime una hoja A4 por rincón. Prepara dos libros resistentes, una cesta y un 
 ## Qué observar
 
 Anota si alguien usa la imagen como pista durante la rutina, solicita ayuda al notar una página suelta o devuelve un ejemplar al lugar acordado. Fíjate qué tarjeta elige y qué acción realiza cuando la indicación verbal ya no está presente.
+
+## Cuando un libro se rompe
+
+Tarde o temprano una página se suelta o una tapa se dobla. Es una buena ocasión para practicar la tarjeta «Pide ayuda» sin que nadie se sienta en falta. Una propuesta sencilla es tener una caja señalada como "libros para arreglar": quien encuentra un ejemplar dañado lo deja allí y avisa. Una vez por semana, la docente repara los libros delante del grupo con cinta adecuada y cuenta qué está haciendo. Ver el arreglo ayuda a entender por qué conviene pasar las páginas con cuidado.
+
+## Para compartir con las familias
+
+Si la sala presta libros para llevar a casa, envía una copia de la hoja con el primer préstamo. Las mismas cuatro acciones sirven en el hogar, y las familias pueden usarlas para conversar sobre dónde guardar el libro y qué hacer si se moja o se rompe. Para leer en la sala sobre lugares y libros compartidos, el cuento [La biblioteca del patio](/cuentos/cuento-la-biblioteca-del-patio/) acompaña bien esta propuesta.
 
 Para ampliar el trabajo del rincón, consulta el [proyecto de biblioteca viajera](/planificaciones/proyecto-biblioteca-viajera/) y la [secuencia de lectura compartida](/planificaciones/secuencia-lectura-compartida-preescolar/).

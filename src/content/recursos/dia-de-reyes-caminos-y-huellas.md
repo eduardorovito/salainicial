@@ -5,6 +5,7 @@ category: efemerides
 edades: ['3', '4', '5']
 duration: '15 a 25 minutos'
 published: 2026-11-21
+updated: 2026-12-17
 sheet: camino-reyes
 downloadPdf: true
 draft: true
@@ -15,6 +16,20 @@ El Día de Reyes se celebra el 6 de enero en distintas comunidades. En México, 
 ## Materiales y objetivo
 
 Recorta huellas grandes de cartulina, fija las puntas al piso con cinta y deja una zona despejada para la ronda. Ten a mano la actividad y crayones gruesos. La actividad permite reconocer un inicio, seguir marcas en orden y reconocer la llegada.
+
+## Qué incluye la hoja para imprimir
+
+La actividad A4 tiene un recorrido de cuatro huellas grandes que va desde la palabra «Inicio» hasta un círculo marcado como «La ronda». Debajo hay un espacio con la consigna «Si quieres, dibuja una huella nueva». Las huellas son amplias, pensadas para seguirlas con un dedo antes que con el lápiz.
+
+## Por qué un recorrido después de las vacaciones
+
+En los lugares donde el ciclo continúa en enero, el regreso puede costar: cambian los horarios, aparecen caras nuevas y algunas rutinas se olvidaron. Un juego de recorrido ofrece una estructura simple y repetible. Además, seguir marcas en orden trabaja la orientación en el espacio y el vocabulario de posición: adelante, al lado, después, cerca de la ronda.
+
+### Detalles de preparación
+
+- Recorta las huellas de unos 20 cm de largo, para que un pie entre con comodidad.
+- Usa cartulina de un solo color en el piso y otro color para la huella de llegada, así se distingue sin necesidad de leer.
+- Deja al menos un paso adulto entre huella y huella. Si quedan muy separadas, los grupos de 3 tienden a saltar y perder el orden.
 
 ## Cómo jugar
 
@@ -32,5 +47,19 @@ Recorta huellas grandes de cartulina, fija las puntas al piso con cinta y deja u
 ## Qué observar
 
 Registra si reconocen dónde empieza el recorrido, si pueden volver al camino después de una pausa y si comunican qué marca sigue. Un gesto o un señalamiento cuenta como una forma de orientación.
+
+## Si el recorrido se complica
+
+Es común que alguien quiera ir directo a la ronda sin pasar por las huellas, o que se detenga en la segunda y no sepa cómo seguir. En lugar de corregir, pregunta: «¿Dónde está la próxima?». Si hace falta, camina un paso delante y espera.
+
+## Huellas propias
+
+Una variante muy disfrutada es dibujar el contorno de los propios pies. En parejas, una persona se para sobre un papel y la otra marca el borde con un crayón, con ayuda de la docente si hace falta. Esas huellas forman un nuevo camino en el piso, y cada quien busca la suya.
+
+## Para conversar con las familias
+
+No todas las familias celebran el 6 de enero, y las que lo hacen tienen costumbres distintas. Puedes enviar una nota que cuente el juego del camino y pregunte, sin dar nada por sentado, si en casa hay alguna tradición de comienzo de año que quieran compartir con el grupo.
+
+Si al grupo le gusta seguir caminos, los [laberintos para imprimir](/fichas/ficha-laberintos-preescolar/) llevan la idea al papel, y los [juegos de patio](/juegos/juegos-de-patio/) ofrecen más propuestas de movimiento para el regreso.
 
 Como continuación, prueba el [circuito espacial](/juegos/juego-circuito-espacial/). Para conocer las costumbres mencionadas, consulta la [Secretaría de Cultura de México](https://sic.cultura.gob.mx/ficha.php?disciplina=&table=gastronomia&table_id=45) y el [programa de Navidad de Madrid](https://diario.madrid.es/blog/2026/11/20/navidad-madrid-2026-2027-programa/).
