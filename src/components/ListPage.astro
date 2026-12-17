@@ -4,7 +4,8 @@ import Base from '../layouts/Base.astro';
 import ResourceRow from './ResourceRow.astro';
 import Foto from './Foto.astro';
 import { fotosSinRepetir, type FotoId } from '../data/fotos';
-import type { Recurso } from '../lib/recursos';
+import { urlDe, esIndexable, type Recurso } from '../lib/recursos';
+import { site } from '../site.config.mjs';
 
 interface Props {
   title: string;
@@ -19,9 +20,45 @@ interface Props {
 }
 const { title, heading, intro, description, recursos, cat, foto, showCategory = false, ogImage } = Astro.props;
 const filas = fotosSinRepetir(recursos, foto ? [foto] : []);
+
+// Datos estructurados: página de colección + ruta de migas + lista de recursos indexables
+const pageUrl = new URL(Astro.url.pathname, site.url).href;
+const indexables = recursos.filter(esIndexable).slice(0, 50);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      '@id': `${pageUrl}#coleccion`,
+      url: pageUrl,
+      name: heading,
+      description,
+      inLanguage: site.locale,
+      isPartOf: { '@type': 'WebSite', name: site.name, url: site.url },
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: indexables.length,
+        itemListElement: indexables.map((r, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          url: new URL(urlDe(r), site.url).href,
+          name: r.data.title,
+        })),
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${pageUrl}#ruta`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: new URL('/', site.url).href },
+        { '@type': 'ListItem', position: 2, name: heading, item: pageUrl },
+      ],
+    },
+  ],
+};
 ---
 
-<Base ads={false} title={title} description={description} ogImage={ogImage}>
+<Base ads={false} title={title} description={description} ogImage={ogImage} jsonLd={jsonLd}>
   <header class="container list-head" data-cat={cat ?? 'fichas'} data-plain={cat ? undefined : ''}>
     <div class="list-head-inner">
       <div class="list-text">
