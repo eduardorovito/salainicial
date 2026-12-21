@@ -5,7 +5,7 @@ import DibujoPalabra from './DibujoPalabra.astro';
 const palabras = ['sol', 'pato', 'luna', 'mesa', 'pera', 'pelota'] as const;
 ---
 
-<SheetFrame title="Palmas por sílabas" label="Seis dibujos de palabras con una, dos o tres sílabas. Marca un círculo por cada golpe de voz">
+<SheetFrame title="Palmas por sílabas" label="Seis dibujos de palabras con una, dos o tres sílabas y una fila libre para otra palabra. Marca un círculo por cada golpe de voz">
   <text x="15" y="50" font-size="4.4" fill="#1f1a17">Di el nombre. Marca un círculo por cada palma.</text>
   {palabras.map((palabra, i) => (
     <g transform={`translate(${15 + (i % 2) * 93} ${59 + Math.floor(i / 2) * 72})`}>
@@ -15,4 +15,9 @@ const palabras = ['sol', 'pato', 'luna', 'mesa', 'pera', 'pelota'] as const;
       {[21, 36, 51, 66].map((cx) => <circle {cx} cy="53" r="3.7" fill="none" stroke="#292421" stroke-width="0.6" />)}
     </g>
   ))}
+  <g fill="#292421" stroke="#292421" stroke-width="0.6">
+    <text x="16" y="279" font-size="4.1" stroke="none">Mi palabra</text>
+    <path d="M42 280H123" fill="none" stroke="#9e9691" stroke-width="0.5" />
+    {[135, 151, 167, 183].map((cx) => <circle {cx} cy="277" r="3.7" fill="none" />)}
+  </g>
 </SheetFrame>

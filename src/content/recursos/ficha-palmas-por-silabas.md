@@ -5,7 +5,8 @@ category: fichas
 edades: ['4', '5']
 duration: '15 minutos'
 published: 2026-11-20
-updated: 2026-12-17
+updated: 2026-12-21
+draft: false
 sheet: palmas-silabas
 ---
 
@@ -19,7 +20,11 @@ Presenta **sol** y haz un solo gesto al decir la palabra. Después prueba **pa-t
 - **Dos sílabas:** pato, luna, mesa y pera.
 - **Tres sílabas:** pelota.
 
-Con 4 años, usa solo las primeras palabras y modela la acción juntos. Con 5, invita a proponer una palabra para cada cantidad y probarla entre todos. Si los gestos de manos no son cómodos, pueden mover un objeto grande o indicar con la mirada.
+- **4 años.** Modela con sol y pato. Si el grupo coordina la voz con el gesto, presenten otras dos palabras. Se puede señalar cada círculo mientras la docente hace la marca.
+- **5 años.** Usa la hoja completa y ofrece la fila «Mi palabra» para añadir una que el grupo pueda decir y separar. La docente puede escribirla o el grupo puede dibujarla.
+- **Antes de usar la hoja.** Con 3 años, juega a repetir una palabra corta o un nombre mientras mueven juntos un objeto grande por cada parte. El papel puede esperar hasta que el grupo coordine el movimiento con la palabra.
+
+Si las palmas dificultan la escucha o el movimiento, cambien a toques suaves, fichas grandes o señalamientos.
 
 ## Qué se aprende al separar palabras en sílabas
 
@@ -39,11 +44,15 @@ Si alguien da una palmada por cada sonido aislado, retoma la palabra completa. P
 
 Registra si hace una marca por cada golpe de voz. Repite la palabra con naturalidad cuando el ritmo de las palmas haga difícil escucharla.
 
+## Cómo usar la fila «Mi palabra»
+
+En el espacio al pie de la hoja, escribe una palabra que dicte el grupo o deja que dibujen lo que eligieron. Digan la palabra sin separar y luego repítanla con un movimiento por sílaba. Con **mariposa** se marcan los cuatro círculos: **ma–ri–po–sa**. Con **tortuga** se marcan tres: **tor–tu–ga**. Si alguien marca de más al pasar al papel, vuelve a hacer la secuencia con fichas grandes y compara cuántas movieron con cuántos círculos marcaron.
+
 ## Seguir sin papel
 
 - **Saltos en aros.** Coloca cuatro aros en el piso. Cada niño dice una palabra y salta a un aro por cada sílaba. Los aros que quedan libres muestran lo mismo que los círculos vacíos de la hoja.
 - **Los nombres del grupo.** Digan los nombres de la sala con palmadas y busquen cuáles tienen la misma cantidad de golpes. Esta propuesta se puede continuar con la [secuencia de nuestros nombres](/planificaciones/secuencia-nuestros-nombres/).
-- **Palabras largas.** Con 5 años, prueben palabras de cuatro sílabas, como **mariposa** o **tortuguita**, y compárenlas con **tortuga**. Una copia nueva de la hoja permite usar los cuatro círculos.
+- **Palabras largas.** Antes de usar la fila libre, compara en voz alta **tortuga** y **tortuguita**. Pide que muevan una ficha grande con cada parte y decidan cuál necesita cuatro.
 
 ## Para compartir con las familias
 

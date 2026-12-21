@@ -1,50 +1,41 @@
 ---
 title: 'Parejas que riman para imprimir'
-description: 'Actividad con dibujos para docentes de preescolar. Nombren los objetos en voz alta y unan las palabras que terminan con sonidos parecidos.'
+description: 'Ficha A4 para docentes con grupos de 4 y 5 años. Incluye tres parejas de rimas, soluciones y una pauta para observar cómo eligen.'
 category: fichas
 edades: ['4', '5']
-duration: '15 minutos'
+duration: '10 a 15 minutos'
 published: 2026-11-20
-updated: 2026-12-17
+updated: 2026-12-21
 sheet: parejas-rimas
+draft: false
 ---
 
-La actividad propone escuchar tres pares de palabras: **gato y pato, luna y cuna, ratón y botón**. Antes de repartirla, muestra los dibujos uno por uno y acuerda cómo los llamarán durante el juego. Si en tu comunidad se usa otro nombre, escucha esa palabra y presenta también la variante que permite jugar con la rima.
+Usa una hoja por pareja. Los dibujos de la derecha están desordenados para que el grupo tenga que escuchar antes de decidir. La hoja permite ver si cada pareja puede encontrar una rima entre varias opciones y mostrar cuál escuchó.
 
-## Qué escuchan cuando escuchan una rima
+## Antes de repartir
 
-Para un niño de 4 o 5 años, rimar no es una regla sino una sensación: dos palabras "suenan igual al final". En **gato y pato** o **luna y cuna** cambia solo el primer sonido y el resto se mantiene. En **ratón y botón** el parecido se concentra en la parte acentuada, "-ón". Esa diferencia es útil para la docente: si el grupo une gato con pato pero duda con ratón, quizá todavía no escucha el final cuando la palabra cambia más al comienzo.
+Nombra los seis dibujos en voz alta: **gato, luna, ratón, cuna, botón y pato**. Acuerden a qué dibujo se refiere cada palabra. Si el grupo dice «ratoncito», reconoce ese nombre y explica que en esta hoja lo van a llamar «ratón» para poder escuchar el mismo final que en «botón».
 
-Trabajar con rimas es una de las maneras más amables de empezar a mirar el lenguaje por cómo suena. Las canciones, los juegos de palmas y las retahílas que el grupo ya conoce hacen buena parte de ese trabajo antes de llegar a la hoja.
+Prueba una comparación sin papel. Di «mesa–fresa» y «mesa–silla». Pide que escuchen ambos pares. Si aún necesitan que la docente modele cada respuesta, vuelve al [juego de la bolsa de las rimas](/juegos/juego-bolsa-de-las-rimas/) antes de presentar la hoja.
 
-## En la mesa
+## Cómo usar la ficha en parejas
 
-Nombra dos dibujos sin mostrar su posición en la hoja. Pronuncia las palabras con naturalidad y vuelve a decirlas si hace falta. Pregunta si su parte final suena parecida. Después, invita a cada pareja a unir un dibujo de la izquierda con uno de la derecha.
+1. Una persona elige un dibujo a la izquierda y lo nombra o señala. La otra nombra los dibujos candidatos de la derecha con apoyo de la docente si lo necesita.
+2. Repitan los dos nombres que quieren probar. «Escuchemos luna y cuna. ¿Qué oyes al final?». Pueden señalar con un dedo cada dibujo, colocar dos marcas del mismo color al lado de los puntos o dibujar la línea.
+3. Cambien de rol para la siguiente pareja. Al revisar, di las palabras a un ritmo natural. Si cruzan las líneas y dejan de distinguirlas, usa un color por pareja o vuelve a marcar únicamente los dos puntos.
 
-Si la tarea resulta difícil, reduce la actividad a dos opciones. También puedes usar tarjetas separadas y acercarlas cuando el grupo escuche una rima. Quien no quiera trazar puede señalar y otra persona dibujar la línea.
+**Solución para la docente.** Gato–pato, luna–cuna y ratón–botón. Las dos primeras conservan casi toda la palabra. En la última, la parte común se oye desde la vocal acentuada de «-ón». Si ese par cuesta más, ofrécelo por separado con solo dos opciones.
 
-## Qué observar
+## Ajustes por edad
 
-Mira si puede reconocer el parecido al escuchar las palabras, aun cuando los objetos sean distintos. Para ampliar, pide que inventen una palabra que rime, incluso si no existe.
+- **4 años.** Presenta un dibujo de la izquierda y dos opciones de la derecha. Cubre el resto con una hoja. Una persona señala y la otra puede marcar, o tú puedes hacerlo. Empieza con gato–pato y luna–cuna. Agrega ratón–botón si el grupo mantiene la elección después de repetir el par.
+- **5 años.** Deja visibles los seis dibujos. Pide que cada pareja verifique un par sin mirar la línea que trazó. Para la pregunta del pie, pueden dictar una palabra nueva, como «tuna» para «luna», e incluso inventarla.
+- **Antes de usar la hoja.** Con un grupo de 3 años, prueba las parejas ya nombradas, en voz alta y con dos tarjetas grandes. La hoja de unión está pensada para 4 y 5 años.
 
-### Una segunda ronda sin depender de los dibujos
+## Qué observar y cómo seguir
 
-Di «gato» y ofrece dos respuestas en voz alta: «perro» y «pato». Los dos primeros animales pueden aparecer juntos en un cuento, así que pregunta qué final se parece al de «gato» y repite ambos pares. Para una segunda comparación, prueba «luna, luz, cuna». En este caso, «luz» comparte el comienzo y «cuna» comparte el final. Puedes usar dos tarjetas para recordar las opciones si al grupo le cuesta retenerlas.
+Registra por separado **qué pareja eligió al escuchar** y **cómo dejó la respuesta en la hoja**. Ejemplo: «Señaló luna y cuna después de oírlas. Se confundió al seguir la línea cruzada. La próxima vez dejará marcas del mismo color junto a los dibujos». Si señala una opción distinta, vuelve a decir ambos pares y prueba una segunda elección en otro orden. Si elige por el sonido con soltura, pídele que diga un par nuevo y que la otra persona lo escuche sin mirar la hoja.
 
-Anota qué pista usó cada pareja: el significado, el comienzo o el final. Si elige por el comienzo, vuelve a un par conocido y repítelo en una frase breve, por ejemplo «El gato mira al pato». Recupera la ronda oral al día siguiente con las opciones en otro orden para ver si el parecido se reconoce al escucharlo nuevamente.
+Si quieres seguir con una tarea distinta, [Palmas por sílabas](/fichas/ficha-palmas-por-silabas/) propone contar las partes de una palabra. La [guía de lenguaje oral](/blog/guia-lenguaje-oral-preescolar/) reúne más ideas por edad.
 
-## Cuando las líneas se cruzan
-
-En la hoja ninguna pareja está a la misma altura: el gato está arriba y el pato abajo, la cuna arriba a la derecha y la luna en el medio. Al unir los tres pares, las líneas se cruzan. Para algunos niños eso es confuso y pueden pensar que se equivocaron. Dos ayudas sencillas:
-
-- Ofrece un color distinto para cada pareja, así cada línea se sigue con la vista.
-- Permite que primero señalen con el dedo de un punto negro al otro y tracen recién cuando la pareja está decidida.
-
-## La pregunta del pie de la hoja
-
-Al final aparece una invitación: inventar otra palabra que rime. Hazla en voz alta y anota en el pizarrón todo lo que surja para una de las palabras, por ejemplo para "luna": tuna, duna, una, o inventos como "pluna". Leer la lista entre todos permite escuchar que el final se repite aunque las palabras no tengan nada que ver entre sí.
-
-Para conversar sobre otras formas de jugar con el lenguaje oral, puedes consultar la [guía de lenguaje oral en preescolar](/blog/guia-lenguaje-oral-preescolar/). Si el grupo disfrutó la propuesta, continúa con la [actividad de palmas por sílabas](/fichas/ficha-palmas-por-silabas/).
-
-- [Juega con una bolsa de rimas](/juegos/juego-bolsa-de-las-rimas/)
 - [Programa de preescolar de la SEP, México](https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf)

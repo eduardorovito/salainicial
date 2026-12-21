@@ -5,6 +5,8 @@ category: juegos
 edades: ['3', '4', '5']
 duration: '15 a 20 minutos'
 published: 2026-12-17
+updated: 2026-12-21
+draft: false
 ---
 
 En esta tienda nadie ve la mercadería: se compra con los oídos. Cada caja cerrada guarda un objeto de la sala, y el grupo tiene que descubrir qué hay adentro escuchando cómo suena al sacudirla. Es un juego de mesa o de ronda que pide silencio, atención y palabras para describir lo que se oye.
@@ -13,14 +15,14 @@ En esta tienda nadie ve la mercadería: se compra con los oídos. Cada caja cerr
 
 ## Qué trabaja este juego
 
-Reconocer un objeto sin verlo obliga a prestar atención a detalles que normalmente pasan inadvertidos: si el sonido es seco o metálico, si el objeto rueda o se desliza, si golpea una sola vez o muchas. Esa escucha fina es la misma que después se necesita para separar sonidos dentro de las palabras. Además, el juego da motivos reales para hablar: «suena como algo duro», «rueda, entonces es redondo».
+El reto es comparar sonidos del ambiente y explicar qué pista se oyó: «Sonó varias veces» o «Al inclinar la caja, se oyó un golpe al final». Si el mismo objeto suena distinto al moverlo de otra manera, prueben de nuevo antes de decidir. Después de abrir la caja, comprueben qué parte de la explicación se puede volver a oír.
 
 ## Materiales y preparación
 
-- Entre cuatro y ocho cajas iguales con tapa (de zapatos, de té o envases de cartón). Conviene que sean iguales para que el tamaño o el color no den pistas.
-- Objetos de la sala que suenen distinto: una cuchara de metal, un taco de madera, un puñado de botones, una pelota pequeña de goma, un lápiz, una llave de juguete, una esponja, un cascabel.
+- Entre dos y cuatro cajas de cartón iguales, resistentes y con tapa. El mismo tamaño y color ayudan a comparar el sonido sin usar el aspecto de la caja.
+- Un objeto grande, entero y resistente en cada caja. Prueba con un bloque grande de madera lisa, una cuchara grande de plástico resistente y una esponja grande de una sola pieza. Para una cuarta caja, usa una pelota grande de tela firme, sin adornos desprendibles. Escucha las cajas antes de empezar y elige dos que el grupo pueda distinguir con claridad.
 - Una bandeja o tela donde se muestran los mismos objetos, a la vista, para que funcione como «vidriera».
-- Cinta adhesiva para cerrar las tapas si el grupo tiende a abrirlas.
+- Cinta de papel para fijar las tapas. La persona adulta abre las cajas y retira la cinta cuando llega el momento de comprobar.
 
 Prepara las cajas antes de que el grupo llegue. Para los más pequeños, coloca en la vidriera un ejemplar de cada objeto escondido; para los grupos de 5 años, agrega uno o dos objetos que no están en ninguna caja.
 
@@ -28,20 +30,20 @@ Prepara las cajas antes de que el grupo llegue. Para los más pequeños, coloca 
 
 1. **Presentación de la tienda (3 minutos).** Muestra la vidriera y deja que el grupo toque y nombre cada objeto. Hazlos sonar uno por uno sobre la mesa y pregunta cómo suena cada uno.
 2. **Silencio de tienda (1 minuto).** Acuerden una señal para escuchar, por ejemplo una mano en la oreja. Nadie habla mientras alguien sacude una caja.
-3. **Primera compra (5 minutos).** Tú sacudes una caja despacio, luego rápido, luego la inclinas para que el objeto ruede. Pregunta: «¿Qué crees que hay? ¿Qué te hizo pensar eso?».
-4. **Compras por turnos (6 a 8 minutos).** Un niño elige una caja, la sacude y señala en la vidriera el objeto que cree que esconde. El grupo puede dar su opinión antes de abrirla.
+3. **Primera compra (5 minutos).** Inclina dos cajas suavemente de la misma manera. «En esta oí un golpe; en la otra casi no oí nada. ¿Cuál podría tener el bloque? ¿Qué escuchaste?». Deja que el grupo señale o hable. Abre la caja y repite la prueba para comprobar la pista.
+4. **Compras por turnos (6 a 8 minutos).** Una persona elige una caja, la mueve suavemente y señala en la muestra el objeto que cree que esconde. El grupo puede dar su opinión antes de que la docente la abra.
 5. **Abrir la caja.** Se destapa y se comprueba. Si no coincide, vuelvan a sacudir la caja ya abierta para comparar el sonido con lo que imaginaron.
 
 ## Variantes por edad
 
-- **3 años:** usa tres cajas con objetos muy distintos (cascabel, esponja, cuchara). El niño puede responder señalando. Sirve mucho repetir la misma caja varias veces.
-- **4 años:** usa cinco o seis cajas e incluye dos objetos parecidos, como botones y piedritas, para que comparen. Pide una palabra que describa el sonido: fuerte, suave, largo, corto.
-- **5 años:** agrega objetos que no están en ninguna caja y pide que expliquen por qué descartan alguno. También pueden armar parejas de cajas que suenen igual o preparar ellos mismos una caja para que la adivinen sus compañeros.
+- **3 años:** usa dos cajas contrastantes, con un bloque y una esponja. Muévelas tú y ofrece las dos opciones visibles. El grupo puede señalar; modela una observación corta y repite el movimiento.
+- **4 años:** usa tres cajas. Compara dos por turno. Pide una palabra, como «fuerte» o «suave», y ofrece un modelo si todavía no saben cómo decir lo que oyeron.
+- **5 años:** agrega una caja y una opción visible que no esté escondida. Pide que expliquen qué pista les permite descartar algo. Si dos cajas suenan parecido, invítales a repetir el mismo movimiento con ambas y revisar la respuesta.
 
 ## Qué observar
 
 - Si espera el silencio antes de sacudir y antes de responder.
-- Si usa la manera de mover la caja (inclinar, sacudir fuerte o suave) como estrategia.
+- Si repite el mismo movimiento suave para volver a escuchar y comprobar una pista.
 - Qué palabras usa para describir sonidos y si justifica su elección.
 - Si cambia de opinión al escuchar de nuevo o al oír a otros.
 
@@ -53,12 +55,14 @@ Es común que quieran abrir la caja enseguida. Una regla clara ayuda: «primero 
 
 ## Cuidados
 
-Evita objetos pequeños que quepan en la boca en los grupos de 3 años, como botones chicos o cuentas, y revisa que las cajas no tengan grapas ni bordes cortantes.
+Usa piezas grandes de una sola pieza y evita botones, cuentas, piedritas, cascabeles y objetos rompibles. Revisa que las cajas no tengan grapas ni bordes cortantes. Trabaja con un grupo pequeño y a un volumen cómodo; quien prefiera puede observar y señalar los objetos antes de volver a escuchar.
 
 ## Cierre
 
-Para terminar, sacude todas las cajas a la vez como si fuera una orquesta y luego guárdalas una por una hasta llegar al silencio. Pregunta qué sonido fue el más fácil y cuál el más difícil, y por qué.
+Para terminar, elige dos cajas y vuelvan a escucharlas por separado. Pregunta cuál fue más fácil de reconocer y qué pista ayudó. Si el grupo solo pudo distinguir una, al día siguiente empieza por esa y otra de sonido muy diferente.
 
 ## Para seguir
 
 Si el grupo disfruta de la escucha atenta, continúa con [el eco de los sonidos](/juegos/juego-eco-de-sonidos/), que lleva la atención al ritmo y al orden. Para ampliar el trabajo con el vocabulario, revisa la [guía de lenguaje oral](/blog/guia-lenguaje-oral-preescolar/).
+
+- [Comisión de Seguridad de Productos del Consumidor de Estados Unidos, recomendaciones sobre juguetes y piezas pequeñas](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toys)

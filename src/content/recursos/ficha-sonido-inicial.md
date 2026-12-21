@@ -5,7 +5,8 @@ category: fichas
 edades: ['4', '5']
 duration: '10 a 15 minutos'
 published: 2026-11-20
-updated: 2026-12-17
+updated: 2026-12-21
+draft: false
 sheet: sonido-inicial
 ---
 
@@ -19,19 +20,26 @@ Ensaya oralmente con dos objetos de la sala. Si el grupo dice «el sol», recupe
 2. Nombra las dos opciones de esa fila.
 3. Invita a rodear, señalar o acercar la opción que empieza igual.
 
-Con 4 años, usa una fila por turno. Con 5, pide un ejemplo nuevo que empiece como «mano». Si aparecen distintas maneras de nombrar una imagen, permite comparar las palabras que realmente se dijeron.
+- **4 años.** Cubre las otras filas. Empieza con «sol» y nombra «gato» y «silla» antes de que el grupo señale. Repite el primer sonido de «sol» si necesitan apoyo. Agrega la fila con «pato» cuando ya puedan comparar las dos primeras.
+- **5 años.** Invita a elegir entre las dos opciones de cada fila y a proponer un ejemplo nuevo para «mano», como «mono». Cambia el orden de las dos opciones cuando se las dices para comprobar si la respuesta se sostiene.
+- **Antes de usar la hoja.** Con 3 años, nombra un objeto conocido por vez, deja que lo señalen y repitan la palabra si quieren. Reserva la elección por sonido inicial para cuando el grupo pueda escuchar dos palabras y compararlas con apoyo.
+
+Si aparecen distintas maneras de nombrar una imagen, permite comparar las palabras que realmente se dijeron.
 
 ## Por qué estos tres sonidos
 
 Las filas avanzan de lo más fácil a lo más exigente. Los sonidos de **s** y **m** se pueden alargar sin deformarlos ("sssol", "mmmano"), y eso le da al grupo tiempo para escucharlos. El sonido de **p**, en cambio, dura un instante y no se puede estirar: si se intenta, aparece una vocal pegada ("pe") que confunde. Por eso la tercera fila suele costar más, y conviene presentarla cuando las dos primeras salieron bien.
 
-Además, en ningún par se repite la sílaba completa: **sol** y **silla** comparten solo el primer sonido, no "so" ni "si". Lo mismo pasa con **mano** y **mesa**, o **pato** y **pera**. Quien busca una sílaba igual no la va a encontrar, y eso obliga a escuchar una unidad más pequeña.
+Los pares comparten el primer sonido aunque la primera sílaba cambie. En **mano** y **mesa**, se oye el mismo comienzo seguido de vocales distintas: **ma** y **me**. Puedes decir ambas palabras y destacar ese comienzo sin convertirlo en el nombre de la letra.
 
 ## Detalles de la hoja que conviene conocer
 
-- **Mesa** aparece en la primera y en la segunda fila, y **pera** en la segunda y en la tercera. Un niño que elige siempre el dibujo que ya marcó antes puede acertar o equivocarse por casualidad. Pregunta "¿por qué esta?" para saber si escuchó.
-- En la primera fila, **mesa** y **silla** son objetos que van juntos. Es fácil que alguien elija por esa relación y no por el sonido. No es un error de atención: muestra que todavía decide por el significado.
+- **Sol:** compara gato y silla. **Mano:** compara mesa y luna. **Pato:** compara cuna y pera. Los nueve dibujos son distintos y el lugar de la respuesta cambia.
 - Cada dibujo tiene su nombre escrito debajo. La hoja no pide leerlo; sirve para que la docente y las familias sepan qué palabra se espera.
+
+## Una comprobación oral de un minuto
+
+Pon la hoja boca abajo. Di «mano» y ofrece «luna o mono». Si elige «mono», repite el par completo para que el grupo escuche el parecido. Si elige «luna», vuelve a decir «mano» con el inicio prolongado y ofrece las dos opciones en el orden contrario. Deja que responda con una palabra o que señale uno de dos dibujos que puedas mostrar. Registra si la elección apareció al escuchar el par completo o después de tu ayuda.
 
 ## Seguir sin papel
 
@@ -41,7 +49,7 @@ Además, en ningún par se repite la sílaba completa: **sol** y **silla** compa
 
 ## Qué observar
 
-Anota si la persona decide por lo que escucha, por la forma del dibujo o por una asociación entre objetos. Modela con otro ejemplo si necesita ayuda.
+Compara la elección en la hoja y en la comprobación oral. Si el grupo acierta en la hoja y duda con otras palabras, prueba al día siguiente con un par conocido y otro nuevo que empiece por el mismo sonido. Si señala siempre el primer dibujo, cambia el orden de las opciones antes de sacar una conclusión.
 
 Cuando el grupo reconozca estos sonidos con seguridad, puedes vincularlos con sus letras en las actividades de la [letra S](/fichas/ficha-letra-s/), la [letra M](/fichas/ficha-letra-m/) y la [letra P](/fichas/ficha-letra-p/).
 

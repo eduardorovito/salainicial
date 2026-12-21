@@ -1,63 +1,51 @@
 ---
 title: 'La bolsa de las rimas: juego oral'
-description: 'Juego breve para docentes de educación inicial. Saquen dibujos de una bolsa, escuchen sus nombres y encuentren parejas que riman.'
+description: 'Juego de rimas para docentes de educación inicial. Incluye seis rondas para escuchar, elegir e inventar palabras, con variantes para 3, 4 y 5 años.'
 category: juegos
 edades: ['3', '4', '5']
-duration: '10 a 15 minutos'
+duration: '5 a 15 minutos'
 published: 2026-11-20
-updated: 2026-12-17
+updated: 2026-12-21
+draft: false
 ---
 
-Coloca dibujos u objetos grandes en una bolsa. Sobre la mesa, deja dos imágenes visibles. Cada participante saca un dibujo, lo nombra con apoyo y busca cuál de las imágenes tiene un final parecido. El grupo repite el par para escuchar la coincidencia.
+Prepara una bolsa de tela y tarjetas grandes con dibujos. En cada turno, alguien saca una tarjeta y el grupo escucha dos opciones. Busquen cuál rima y repitan el par. Para que se oigan todas las voces, juega con cuatro a seis participantes y elige las rondas que necesites.
 
-## Para empezar
+## Seis rondas para preparar
 
-Prueba con **gato y pato**, **luna y cuna** o **ratón y botón**. Presenta las imágenes de antemano y acuerda cómo nombrarlas. Si sacan «gato», ofrece «pato» y «sol». Quien no esté seguro puede pedir que digan los nombres otra vez. El juego funciona con el habla, dibujos y gestos sin depender de lo que esté escrito.
+Dibuja solo las palabras de las rondas que vas a usar. Pon en la bolsa las tarjetas de la primera columna. Ten a mano las otras dos opciones y cambia su posición entre turnos. Si una tarjeta también está en la bolsa, toma la de repuesto o di su nombre en voz alta. Antes de jugar, muestra los dibujos y acuerden cómo nombrarlos.
 
-- **3 años:** juega con eco y ofrece pares ya armados.
-- **4 años:** da dos opciones visibles y alterna quién saca el dibujo.
-- **5 años:** propone inventar un verso corto que use la pareja. Si alguien inventa una palabra que rima, escucha cómo la formó.
+| Sale de la bolsa | Rima con | Otra opción |
+| --- | --- | --- |
+| pelota | bota | pera, que comienza parecido |
+| silla | ardilla | mesa, que suele ir junto a la silla |
+| sol | caracol | luna, que también se ve en el cielo |
+| campana | manzana | tambor, que también suena |
+| pera | escalera | pelota, que comienza parecido |
+| mesa | fresa | silla, que suele ir junto a la mesa |
 
-Mira qué ocurre cuando el grupo compara imágenes de objetos que no se parecen. El criterio es lo que se oye al final, por eso es importante nombrar cada dibujo.
+## Una ronda de principio a fin
 
-## Qué se aprende al buscar rimas
+1. Sale **pelota**. Nombra las opciones: «bota» y «pera». Si el grupo no reconoce un dibujo, nómbralo antes de pedir una elección.
+2. Di «pelota, bota» y luego «pelota, pera», a un ritmo que permita escuchar cada palabra. Pregunta «¿Cuál termina parecido a pelota?». Espera a que elijan señalando, mostrando la tarjeta o diciendo su nombre.
+3. Si alguien elige **pera**, escucha su motivo. Di «Pelota y pera empiezan parecido. Escuchemos cómo terminan pelota y bota» y repite los pares. Reúnan las tarjetas de la rima y digan el par juntos.
+4. En el siguiente turno, deja que otra persona saque la tarjeta o diga las opciones. Para cerrar, recuperen una pareja y jueguen a completar «Encontré una pelota junto a mi…».
 
-Para encontrar una rima hay que dejar de lado el significado de la palabra y prestar atención a su sonido. «Gato» y «pato» son animales, pero «luna» y «cuna» no tienen nada en común salvo cómo terminan. Ese cambio de foco es uno de los primeros pasos de la conciencia fonológica: descubrir que las palabras se pueden escuchar por dentro. No hace falta que el grupo sepa leer; basta con oír, repetir y comparar.
+## Ajustes por edad
 
-## Preparar la bolsa
+- **3 años · 5 a 7 minutos.** Pasa por dos parejas ya armadas, como pelota–bota y sol–caracol. Di una y deja espacio para que el grupo la repita, la escuche o acerque los dibujos. Puedes decir «Encontré una pelota y una bota» y volver a repetir el par en el estribillo. Deja las elecciones entre palabras para otra ronda si ya anticipan el final.
+- **4 años · 8 a 10 minutos.** Usa dos o tres rondas con dibujos conocidos. Nombra las dos opciones por turno y vuelve a decirlas si hace falta. Una elección con el dedo es suficiente.
+- **5 años · 10 a 15 minutos.** Prueba tres o cuatro rondas. Después de encontrar una pareja, invita al grupo a proponer otra palabra para una frase. Junto a «bota» pueden probar «mota» o inventar «plota». El grupo puede escuchar el nuevo par y decidir si lo incorpora al estribillo.
 
-Elige entre seis y ocho pares que el grupo conozca bien. Algunas combinaciones que funcionan con dibujos sencillos:
+## Qué observar y qué hacer después
 
-- **mesa y fresa**
-- **sapo y trapo**
-- **casa y taza** (en algunas regiones suenan igual; en otras, no. Escucha cómo las dice el grupo)
-- **vela y muela**
-- **pelota y bota**
-- **ratón y botón**
+Registra una elección y el apoyo que necesitó. Por ejemplo: «Eligió mesa al escuchar silla. Después de repetir silla–ardilla, señaló ardilla». Si elige por el significado o el comienzo, modela otro par al día siguiente. Si reconoce la rima con dibujos, prueba una ronda breve con las opciones dichas en voz alta. Si el juego sonoro necesita un ajuste de acceso, acuerda con la familia o el equipo de apoyo cómo participar en el turno y ofrece también el apoyo visual.
 
-Usa una bolsa de tela que no deje ver el contenido. Si trabajas con objetos reales, elige piezas grandes y seguras: una bota de muñeca, un botón de abrigo grande cosido a un cartón, una taza de plástico. Antes de jugar, revisa que cada dibujo se reconozca sin dudas; un «ratón» que parece un gato desarma la ronda.
+**Si cambia la pronunciación.** El par «casa–taza» comparte todos los sonidos del final donde la s y la z se pronuncian igual. Donde se distinguen, siguen coincidiendo las vocales. Para las primeras rondas usa parejas como «sol–caracol», que conservan la coincidencia completa en ambas pronunciaciones. Si cambia el nombre del dibujo, por ejemplo «fresa» por «frutilla», sustituye la pareja por otra conocida por el grupo.
 
-## Una sesión en tres momentos
+Cuando el grupo de 4 o 5 años ya pueda elegir una rima al escucharla, usa [Parejas que riman para imprimir](/fichas/ficha-parejas-que-riman/). La hoja trae otras tres parejas para observar cómo decide cada dupla. Para ubicar esta propuesta entre otros juegos de escucha, consulta la [guía de lenguaje oral](/blog/guia-lenguaje-oral-preescolar/).
 
-1. **Presentación (3 o 4 minutos).** Saca cada dibujo, nómbralo con claridad y pide al grupo que lo repita. Exagera un poco el final: «pa-**to**», «ga-**to**».
-2. **Juego (6 a 8 minutos).** Cada turno, alguien saca un dibujo y lo compara con los dos que están sobre la mesa. El grupo dice los dos nombres seguidos y decide si «suenan igual al final».
-3. **Cierre (2 minutos).** Reúnan todas las parejas encontradas y díganlas en voz baja, luego en voz alta. Puedes cerrar con un verso que las use: «El pato y el gato se sentaron en un plato».
+## Referencias para docentes
 
-## Cuando la rima no aparece
-
-Es habitual que, al principio, el grupo una «gato» con «perro» porque los dos son animales. No lo corrijas como un error: di los tres nombres despacio y pregunta cuál «termina igual que gato». También puede pasar que elijan por la primera sílaba («pato» y «pala»). En ese caso, tapa con la mano el comienzo de la palabra mientras la dices, como si solo se escuchara el final.
-
-Si alguien se queda en blanco, ofrece el par completo y pídele que lo repita. Escuchar y repetir también es participar.
-
-## Variante sin dibujos
-
-En la fila o en un momento de espera, di una palabra y pide que levanten la mano si la siguiente rima con ella: «sol… col», «sol… pan». Con 5 años, invítales a proponer ellos la palabra que no rima para confundir al grupo.
-
-## Para contar a las familias
-
-Comparte en la cartelera tres parejas que encontraron y sugiere jugar en casa con objetos de la cocina o con los nombres de la familia. Las rimas tradicionales que se cantan en cada casa son un buen material para traer al aula.
-
-- [Actividad de parejas que riman](/fichas/ficha-parejas-que-riman/)
-- [Separar palabras en sílabas con palmas](/fichas/ficha-palmas-por-silabas/)
-- [Guía de lenguaje oral en preescolar](/blog/guia-lenguaje-oral-preescolar/)
 - [Juegos del lenguaje en el programa de preescolar de la SEP](https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf)
+- [María Antonia Andión y Cecilia Criado, «La variedad fonética del español», Centro Virtual Cervantes](https://cvc.cervantes.es/ensenanza/biblioteca_ele/sicele/sicele03/003_andioncriado.htm)
