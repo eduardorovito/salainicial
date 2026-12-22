@@ -45,18 +45,40 @@ const actual = (href: string) => path === href ? 'page' : path.startsWith(href) 
         <span class="community-label" aria-hidden="true">Comunidad</span>
       </a>
       )}
+      <button class="menu-toggle" type="button" aria-controls="site-primary-nav" aria-expanded="false" aria-label="Abrir menú">
+        <svg class="menu-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="close-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
       </div>
     </div>
   </div>
 </header>
 
 <script>
-  // Keep the current section visible without hiding navigation behind a menu.
+  // Menú de celulares y tablets: botón de tres rayas que abre y cierra la lista de secciones.
+  const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
   const navigation = document.getElementById('site-primary-nav');
-  const current = navigation?.querySelector<HTMLElement>('a[aria-current]');
-  if (navigation && current && window.matchMedia('(width < 72rem)').matches) {
-    navigation.scrollLeft = Math.max(0, current.offsetLeft - navigation.offsetLeft - 12);
+  const wide = window.matchMedia('(min-width: 72rem)');
+  function setOpen(open: boolean) {
+    if (!toggle || !navigation) return;
+    navigation.toggleAttribute('data-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
   }
+  toggle?.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle?.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', (event) => {
+    const target = event.target as Node;
+    if (toggle && navigation && !navigation.contains(target) && !toggle.contains(target)) setOpen(false);
+  });
+  wide.addEventListener('change', () => setOpen(false));
 </script>
 
 <style>
@@ -82,14 +104,27 @@ const actual = (href: string) => path === href ? 'page' : path.startsWith(href) 
   .header-inner {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: "brand community" "nav nav";
+    grid-template-areas: "brand community";
     align-items: center;
     gap: 0.25rem var(--space-2);
     padding-block: 0.35rem;
   }
   .header-brand { grid-area: brand; }
-  .menu-toggle,
-  .site-nav[hidden] { display: none; }
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .menu-toggle:hover,
+  .menu-toggle[aria-expanded="true"] { background: var(--paper-2); }
   .close-icon,
   .menu-toggle[aria-expanded="true"] .menu-icon { display: none; }
   .menu-toggle[aria-expanded="true"] .close-icon { display: inline; }
@@ -177,6 +212,7 @@ const actual = (href: string) => path === href ? 'page' : path.startsWith(href) 
       padding-block: 0.25rem;
     }
     .site-menu { justify-content: center; }
+    .menu-toggle { display: none; }
     .community-link { padding-inline: 0; }
     .community-label {
       position: absolute;
@@ -192,42 +228,37 @@ const actual = (href: string) => path === href ? 'page' : path.startsWith(href) 
     }
     .community-link:is(:hover, :focus-visible) .community-label { visibility: visible; }
   }
+  /* Celulares y tablets: menú de tres rayas con la lista de secciones en un panel. */
   @media (width < 72rem) {
-    :global(html) { scroll-padding-top: 10rem; }
-  }
-  @media (max-width: 20rem) {
-    :global(html) { scroll-padding-top: 12.5rem; }
-  }
-  @media (max-width: 22rem) {
-    .site-menu { column-gap: 0.375rem; }
-    .site-menu a { padding-inline: 0.25rem; }
-  }
-  @media (max-width: 19rem) {
-    .header-brand :global(.logotipo) { font-size: 1.2rem; }
-    .community-link { gap: var(--space-1); padding-inline: var(--space-2); }
-    .community-label { font-size: 0.8125rem; }
-  }
-  @media (width < 72rem) and (max-height: 34rem) {
-    .site-header { position: relative; }
-    :global(html) { scroll-padding-top: 1rem; }
-  }
-  /* Small screens: visible sections, native horizontal scrolling, 44px links. */
-  @media (width < 72rem) {
-    .header-inner { gap: 0 var(--space-2); padding-block: 0.35rem 0; }
-    .site-nav { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
-    .site-menu { flex-wrap: nowrap; width: max-content; gap: 0.25rem; padding-bottom: 0.25rem; }
-    .site-menu a { padding-inline: 0.75rem; font-size: 0.9375rem; }
+    :global(html) { scroll-padding-top: 5rem; }
+    .site-nav {
+      position: absolute;
+      inset-inline: 0;
+      top: 100%;
+      max-height: calc(100dvh - 4.5rem);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: var(--space-2) var(--space-4) var(--space-4);
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 12px 24px oklch(0.21 0.02 265 / 0.08);
+    }
+    .site-nav:not([data-open]) { display: none; }
+    .site-menu { flex-direction: column; align-items: stretch; flex-wrap: nowrap; gap: 0.125rem; }
+    .site-menu a {
+      justify-content: flex-start;
+      min-height: 48px;
+      padding-inline: var(--space-3);
+      border-radius: var(--radius-sm);
+      font-size: 1.0625rem;
+    }
     .community-link { gap: 0.35rem; padding-inline: 0.65rem; }
     .community-label { display: inline; }
-    :global(html) { scroll-padding-top: 8rem; }
   }
   @media (width < 22rem) {
     .header-brand :global(.logotipo) { font-size: 1.2rem; }
     .community-link { padding-inline: 0.5rem; font-size: 0.8125rem; }
     .community-link svg { width: 19px; height: 19px; }
-  }
-  @media (width < 72rem) and (max-height: 34rem) {
-    :global(html) { scroll-padding-top: 1rem; }
   }
   @media (forced-colors: active) {
     .site-menu a[aria-current],
