@@ -19,7 +19,8 @@ interface Props {
 
 const { title, description = site.description, type = 'website', jsonLd, noindex = false, ads = true, analytics = true, ogImage = '/og/inicio.jpg' } = Astro.props;
 const ogImageUrl = new URL(ogImage, site.url).href;
-const fullTitle = title ? `${title} | ${site.name}` : `${site.name} · ${site.tagline}`;
+// Si con la marca el título pasa de 65 caracteres, se omite la marca para que Google no lo corte.
+const fullTitle = title ? (`${title} | ${site.name}`.length > 65 ? title : `${title} | ${site.name}`) : `${site.name} · ${site.tagline}`;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const adClient = site.adsense.client;
 ---
