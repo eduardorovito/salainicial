@@ -1,5 +1,5 @@
 ---
-title: 'Educación inicial en Finlandia: qué podemos llevar a nuestras aulas'
+title: 'Educación inicial en Finlandia: ideas para nuestras aulas'
 description: 'Cómo funciona la educación inicial en Finlandia: el juego como método, sus cinco áreas de aprendizaje y seis ideas concretas para aplicar en el aula.'
 category: blog
 published: 2026-11-18
@@ -45,5 +45,5 @@ El sistema finlandés funciona dentro de un contexto con grupos chicos, docentes
 
 ## Para seguir leyendo
 
-- [Aprender al aire libre: qué podemos tomar de los jardines de bosque](/blog/aprender-al-aire-libre-jardines-de-bosque/)
+- [Aprender al aire libre: ideas de los jardines de bosque](/blog/aprender-al-aire-libre-jardines-de-bosque/)
 - [Qué piden los currículos de educación inicial en el mundo](/blog/curriculos-de-educacion-inicial-en-el-mundo/)

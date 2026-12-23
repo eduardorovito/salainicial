@@ -1,5 +1,5 @@
 ---
-title: 'Diario de la semilla: actividad para observar cómo crece una planta'
+title: 'Diario de la semilla: actividad para ver crecer una planta'
 description: 'Actividad para imprimir con seis recuadros para dibujar una planta del día 1 al 14 y medirla en dedos. Inspirada en los diarios de observación de Japón.'
 category: fichas
 edades: ['4', '5']

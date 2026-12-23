@@ -12,7 +12,7 @@ Un bingo de tres por tres para salir a explorar: hoja, piedra, rama, flor, pluma
 
 ## De dónde viene la idea
 
-En los países nórdicos, salir al aire libre todos los días forma parte de la rutina de los jardines, llueva o haga frío. En Dinamarca existen jardines "de bosque" desde la década de 1950, y en Noruega el marco curricular de los jardines incluye un área completa de *naturaleza, ambiente y tecnología*. Este bingo toma esa idea y la vuelve posible en cualquier patio: no hace falta un bosque para observar la naturaleza. Puedes leer más en [Aprender al aire libre: qué podemos tomar de los jardines de bosque](/blog/aprender-al-aire-libre-jardines-de-bosque/).
+En los países nórdicos, salir al aire libre todos los días forma parte de la rutina de los jardines, llueva o haga frío. En Dinamarca existen jardines "de bosque" desde la década de 1950, y en Noruega el marco curricular de los jardines incluye un área completa de *naturaleza, ambiente y tecnología*. Este bingo toma esa idea y la vuelve posible en cualquier patio: no hace falta un bosque para observar la naturaleza. Puedes leer más en [Aprender al aire libre: ideas de los jardines de bosque](/blog/aprender-al-aire-libre-jardines-de-bosque/).
 
 ## Preparación
 

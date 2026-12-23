@@ -1,5 +1,5 @@
 ---
-title: 'Aprender al aire libre: qué podemos tomar de los jardines de bosque'
+title: 'Aprender al aire libre: ideas de los jardines de bosque'
 description: 'Los jardines de bosque de Dinamarca, Suecia y Noruega: cómo nacieron, qué dicen sus currículos sobre la naturaleza y cómo llevar sus ideas a cualquier patio.'
 category: blog
 published: 2026-11-18

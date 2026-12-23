@@ -2,6 +2,7 @@
 // Las fechas patrias de cada país van en artículos propios (por ejemplo, Argentina).
 const CAL = '/efemerides/calendario-fechas-especiales-educacion-inicial/';
 export const efemerides = [
+  { m: 1, d: 24, name: 'Día Internacional de la Educación', link: '/efemerides/24-de-enero-dia-internacional-de-la-educacion/' },
   { m: 1, d: 30, name: 'Día Escolar de la No Violencia y la Paz', link: '/efemerides/30-de-enero-dia-escolar-de-la-paz/' },
   { m: 3, d: 8, name: 'Día Internacional de la Mujer' },
   { m: 3, d: 21, name: 'Día Mundial del Síndrome de Down' },
