@@ -76,4 +76,4 @@ Observa y registra a lo largo del proyecto:
 - Lupas, frascos con tapa, bolsas de papel, cinta métrica, tablitas o cartones para apoyar.
 - Cámara o celular para registrar las salidas (sin publicar fotos de los niños sin autorización de las familias).
 - Ropa adecuada al clima, agua y botiquín.
-- Lectura recomendada: [Aprender al aire libre: qué podemos tomar de los jardines de bosque](/blog/aprender-al-aire-libre-jardines-de-bosque/).
+- Lectura recomendada: [Aprender al aire libre: ideas de los jardines de bosque](/blog/aprender-al-aire-libre-jardines-de-bosque/).

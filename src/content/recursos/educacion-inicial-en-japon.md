@@ -52,5 +52,5 @@ La autonomía de los niños japoneses no aparece de un día para otro: se constr
 
 ## Para seguir leyendo
 
-- [Educación inicial en Finlandia: qué podemos llevar a nuestras aulas](/blog/educacion-inicial-en-finlandia/)
+- [Educación inicial en Finlandia: ideas para nuestras aulas](/blog/educacion-inicial-en-finlandia/)
 - [Qué piden los currículos de educación inicial en el mundo](/blog/curriculos-de-educacion-inicial-en-el-mundo/)
