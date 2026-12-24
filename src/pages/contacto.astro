@@ -3,7 +3,11 @@ import TextPage from '../components/TextPage.astro';
 import { site, redes } from '../site.config.mjs';
 ---
 
-<TextPage title="Contacto" description={`Cómo comunicarte con ${site.name}.`}>
+<TextPage
+  title="Contacto"
+  description={`Escribe a ${site.name} para avisar de un error, proponer un tema o contarnos cómo te fue con un recurso en tu aula.`}
+  schema="ContactPage"
+>
   {site.email
     ? <p>Escríbenos a <a href={`mailto:${site.email}`}><strong>{site.email}</strong></a>.</p>
     : <p>Estamos configurando el correo de contacto de Salainicial.</p>}
