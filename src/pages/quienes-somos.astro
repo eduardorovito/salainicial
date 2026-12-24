@@ -3,7 +3,11 @@ import TextPage from '../components/TextPage.astro';
 import { site } from '../site.config.mjs';
 ---
 
-<TextPage title="Quiénes somos" description={`Qué es ${site.name}, quién lo hace y cómo armamos los recursos.`}>
+<TextPage
+  title="Quiénes somos"
+  description={`Qué es ${site.name}, quién lo hace y cómo armamos recursos gratuitos y originales para docentes de educación inicial con niños de 3 a 5 años.`}
+  schema="AboutPage"
+>
   <p>
     {site.name} nació hace unos años como un espacio de recursos para docentes de nivel inicial. Hoy vuelve con una versión
     nueva y la misma idea: que encuentres algo útil para tu aula en pocos minutos, listo para usar o para adaptar.
