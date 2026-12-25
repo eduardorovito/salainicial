@@ -1,6 +1,6 @@
 ---
 title: 'Planificación anual en nivel inicial: cómo armarla paso a paso'
-description: 'Cómo armar una planificación anual en educación inicial: diagnóstico, etapas del año, proyectos, rutinas y registro, con un esquema orientativo para sala de 5 años.'
+description: 'Cómo armar una planificación anual en educación inicial: diagnóstico, etapas, proyectos, rutinas y registro, con un esquema orientativo para sala de 5 años.'
 category: blog
 edades: ['3', '4', '5']
 published: 2026-12-23

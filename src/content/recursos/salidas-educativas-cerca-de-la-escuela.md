@@ -1,6 +1,6 @@
 ---
 title: '10 salidas educativas cerca de la escuela para el nivel inicial'
-description: 'Salidas y excursiones al barrio para docentes con niños de 3 a 5 años: panadería, biblioteca, plaza, feria, bomberos y más, con qué observar y qué hacer después.'
+description: 'Salidas al barrio para docentes con niños de 3 a 5 años: panadería, biblioteca, plaza, feria y bomberos, con qué observar y qué hacer después.'
 category: actividades
 edades: ['3', '4', '5']
 published: 2026-11-18

@@ -1,6 +1,6 @@
 ---
 title: 'Proyecto: los animales de la granja'
-description: 'Proyecto para docentes con niños de 4 años con propósitos, contenidos por campo, una secuencia de actividades y un producto final: una granja armada por el grupo.'
+description: 'Proyecto para docentes con niños de 4 años: propósitos, contenidos por campo, secuencia de actividades y un producto final, una granja armada por el grupo.'
 category: planificaciones
 edades: ['4']
 duration: '3 a 4 semanas'
