@@ -1,6 +1,6 @@
 ---
 title: '8 juegos para practicar el autocontrol y la memoria en preescolar'
-description: 'Juegos para docentes con niños de 3 a 5 años que ejercitan las funciones ejecutivas: frenar, esperar, recordar y cambiar de regla. Basados en la guía de Harvard.'
+description: 'Juegos para docentes con niños de 3 a 5 años que ejercitan frenar, esperar, recordar y cambiar de regla (funciones ejecutivas). Basados en Harvard.'
 category: juegos
 edades: ['3', '4', '5']
 published: 2026-11-18

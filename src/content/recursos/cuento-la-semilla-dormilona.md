@@ -1,6 +1,6 @@
 ---
 title: 'Cuento: la semilla dormilona'
-description: 'Cuento original para leer en voz alta sobre una semilla que no quería despertar. Con preguntas para conversar y actividades para docentes con niños de 3 a 5 años.'
+description: 'Cuento original para leer en voz alta sobre una semilla que no quería despertar, con preguntas y actividades para docentes con niños de 3 a 5 años.'
 category: cuentos
 edades: ['3', '4', '5']
 duration: '5 minutos de lectura'

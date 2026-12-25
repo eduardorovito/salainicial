@@ -50,6 +50,7 @@ const recursos = defineCollection({
         'observacion-de-aves',
         'comparar-con-tiras',
         'cuidar-libros',
+        'palabras-de-casa',
       ])
       .optional(),
     downloadPdf: z.boolean().default(false),

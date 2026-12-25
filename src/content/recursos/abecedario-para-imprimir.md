@@ -1,6 +1,6 @@
 ---
 title: 'Abecedario para imprimir: actividades de la A a la Z'
-description: 'Las 27 letras en actividades para imprimir, de la A a la Z con la Ñ: para repasar, decorar, buscar y dibujar. Para docentes que trabajan con niños de 4 y 5 años.'
+description: 'Las 27 letras en actividades para imprimir, de la A a la Z con la Ñ: para repasar, buscar y dibujar. Para docentes con niños de 4 y 5 años.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18

@@ -1,0 +1,28 @@
+---
+import SheetFrame from './SheetFrame.astro';
+
+const cards = [
+  { label: 'Un saludo', x: 15, y: 62 },
+  { label: 'Una comida', x: 109, y: 62 },
+  { label: 'Un juego o una canción', x: 15, y: 158 },
+  { label: 'Alguien de mi casa', x: 109, y: 158 },
+] as const;
+---
+
+<SheetFrame title="Palabras de mi casa" label="Cuatro recuadros para dibujar un saludo, una comida, un juego o una canción y una persona de casa, con una línea para escribir cómo se dice en la lengua de la familia.">
+  <g fill="#1f1a17" font-family="'Atkinson Hyperlegible Next', Arial, sans-serif">
+    <text x="15" y="53" font-size="4.6">Dibuja y cuéntale a tu grupo cómo se dice en tu casa.</text>
+    {cards.map(({ label, x, y }) => (
+      <g transform={`translate(${x} ${y})`}>
+        <rect width="86" height="88" rx="2" fill="none" stroke="#5c554d" stroke-width=".5" />
+        <text x="4" y="9" font-size="5.6" font-weight="700">{label}</text>
+        <rect x="4" y="13" width="78" height="52" rx="1.5" fill="none" stroke="#5c554d" stroke-width=".4" stroke-dasharray="1.6 1.4" />
+        <text x="4" y="75.5" font-size="4.2">Se dice:</text>
+        <line x1="20" y1="76" x2="82" y2="76" stroke="#1f1a17" stroke-width=".35" />
+      </g>
+    ))}
+    <text x="15" y="262" font-size="3.8">Para la familia: escriban la palabra en la lengua que se habla en casa.</text>
+    <text x="15" y="267" font-size="3.8">Puede ser español, una lengua de pueblos originarios, una lengua de señas u otra.</text>
+    <text x="15" y="272" font-size="3.8">Todas valen. Si prefieren no participar, no pasa nada.</text>
+  </g>
+</SheetFrame>
