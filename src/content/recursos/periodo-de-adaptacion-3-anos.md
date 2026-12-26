@@ -1,10 +1,10 @@
 ---
 title: 'Período de adaptación a los 3 años: guía para docentes'
-description: 'Cómo acordar con las familias el ingreso al aula de 3 años. Incluye un guion de bienvenida y un registro para decidir el próximo apoyo.'
+description: 'Guía docente para el ingreso al aula de 3 años. Incluye un guion de bienvenida y un plan para mantener los apoyos si cambia quien recibe.'
 category: blog
 edades: ['3']
 published: 2026-11-01
-updated: 2026-12-07
+updated: 2026-12-26
 draft: false
 image: portada
 ---
@@ -67,6 +67,23 @@ Antes de recibir al grupo, prepara los bloques y el libro. Ten a mano una imagen
 
 Anota **cómo entró, qué apoyo aceptó y qué vas a repetir o ajustar**. Ejemplo ficticio: «Entró de la mano y se quedó junto a la puerta. Aceptó sentarse cerca de mí cuando acerqué los bloques. Mañana esperaré en el mismo lugar y dejaré la bandeja a su alcance». Puedes seguir el progreso con el [modelo de registro de observación](/blog/registro-de-observacion-nivel-inicial/).
 
+## Si cambia la persona que recibe al grupo
+
+Dedica cinco minutos antes de abrir el aula para acordar con el equipo quién recibirá al grupo y qué podrá mantener de la llegada habitual. Deja cerca de la entrada un material conocido, como la bandeja de bloques grandes, y la imagen de la rutina que precede al reencuentro. Comparte el acuerdo por el medio interno del centro.
+
+1. **Presenta a la persona de relevo.** Si ambas están presentes, pueden saludar juntas. Si el cambio fue imprevisto, la persona que recibe se presenta por su nombre y le muestra a la familia dónde será la despedida.
+2. **Ofrece una referencia conocida.** «Hoy te recibo yo. La bandeja está aquí, en tu mesa. Puedes mirar o poner un bloque conmigo». Deja espacio para que responda con un gesto, se acerque o permanezca junto a ti. Usa la imagen para anticipar cuándo volverá su acompañante según el horario acordado.
+3. **Registra una acción y decide qué recuperar.** En un ejemplo ficticio, el niño miró desde la puerta y acercó un bloque cuando la docente puso la bandeja a su alcance. Al día siguiente, el equipo mantiene ese lugar y observa si vuelve a acercarse o necesita compañía para hacerlo. Si la bandeja quedó fuera de su alcance, vuelve a ofrecerla antes de interpretar qué ocurrió.
+
+**Acuerdo breve para copiar**
+
+- Quién recibe al grupo y quién puede tomar el relevo.
+- Lugar del saludo y material que estará disponible.
+- Referencia para anticipar el regreso del acompañante.
+- Qué se observó y qué apoyo volverá a ofrecer el equipo.
+
+Si el centro recibe a distintas familias al mismo tiempo, acuerda dónde puede esperar cada una sin perder de vista a la persona que recibe. Prueba el plan en una llegada habitual antes de usarlo en un día con cambios.
+
 ## El trabajo con las familias
 
 Al final de la jornada, comparte una observación breve por el canal acordado con la familia y escucha qué notaron en casa. «Hoy miró desde la puerta y después eligió un bloque» describe algo que ocurrió y ayuda a decidir qué repetir mañana.
@@ -76,3 +93,4 @@ Para organizar entrevistas y mantener el intercambio durante el año, consulta [
 ## Lectura complementaria
 
 - [Orientaciones para la acogida y familiarización en el inicio del año](https://parvularia.mineduc.cl/recursos/orientaciones-familiarizacion/), de la Subsecretaría de Educación Parvularia de Chile. Reúne pautas para coordinar el acompañamiento entre equipos educativos y familias.
+- [El período de inicio en el Nivel Inicial](https://chubut.edu.ar/docs/inicial/2.2-anexo-ctperiodo-inicio.pdf), de la Dirección General de Educación Inicial de Chubut, Argentina. Orienta al equipo para acordar apoyos y organizar los tiempos y materiales de llegada.
