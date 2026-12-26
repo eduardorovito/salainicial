@@ -57,11 +57,24 @@ const filasUltimas = fotosSinRepetir(ultimos, [fotoPrincipal, ...tarjetasDeSecci
 
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: site.name,
-  url: site.url,
-  inLanguage: site.locale,
-  description: site.description,
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${site.url}/#sitio`,
+      name: site.name,
+      url: site.url,
+      inLanguage: site.locale,
+      description: site.description,
+      publisher: { '@id': `${site.url}/#organizacion` },
+    },
+    {
+      '@type': 'Organization',
+      '@id': `${site.url}/#organizacion`,
+      name: site.name,
+      url: site.url,
+      logo: new URL('/marca/app-512.png', site.url).href,
+    },
+  ],
 };
 ---
 

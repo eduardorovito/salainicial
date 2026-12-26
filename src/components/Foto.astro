@@ -10,15 +10,17 @@ interface Props {
   class?: string;
   /** Solo para la foto principal visible al cargar (mejora el LCP). */
   eager?: boolean;
+  /** Miniatura decorativa: el enlace o título vecino ya dice de qué trata, así que el alt va vacío. */
+  decorative?: boolean;
 }
 
-const { id, sizes, widths = [480, 800, 1200, 1600], class: className, eager = false } = Astro.props;
+const { id, sizes, widths = [480, 800, 1200, 1600], class: className, eager = false, decorative = false } = Astro.props;
 const foto = fotos[id];
 ---
 
 <Picture
   src={foto.src}
-  alt={foto.alt}
+  alt={decorative ? '' : foto.alt}
   widths={widths.filter((w) => w <= foto.src.width)}
   sizes={sizes}
   formats={['webp']}
