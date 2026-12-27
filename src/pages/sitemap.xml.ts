@@ -4,10 +4,13 @@ import { getRecursos, urlDe, fechaDe, urlEdad, esIndexable } from '../lib/recurs
 
 export const GET: APIRoute = async () => {
   const recursos = (await getRecursos()).filter(esIndexable);
+  // Fecha de la última novedad de un conjunto de recursos (para <lastmod> de portada, secciones y edades).
+  const ultima = (lista: typeof recursos) =>
+    lista.length ? new Date(Math.max(...lista.map((r) => fechaDe(r).getTime()))).toISOString().slice(0, 10) : undefined;
   const entries: { loc: string; lastmod?: string }[] = [
-    { loc: '/' },
-    ...categories.map((c) => ({ loc: `/${c.id}/` })),
-    ...edades.map((e) => ({ loc: urlEdad(e) })),
+    { loc: '/', lastmod: ultima(recursos) },
+    ...categories.map((c) => ({ loc: `/${c.id}/`, lastmod: ultima(recursos.filter((r) => r.data.category === c.id)) })),
+    ...edades.map((e) => ({ loc: urlEdad(e), lastmod: ultima(recursos.filter((r) => r.data.edades?.includes(e))) })),
     ...recursos.map((r) => ({ loc: urlDe(r), lastmod: fechaDe(r).toISOString().slice(0, 10) })),
     { loc: '/quienes-somos/', lastmod: '2026-11-26' },
     { loc: '/cuentas-recomendadas/', lastmod: '2026-11-26' },
