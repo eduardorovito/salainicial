@@ -51,6 +51,7 @@ const recursos = defineCollection({
         'comparar-con-tiras',
         'cuidar-libros',
         'palabras-de-casa',
+        'asi-soy-yo',
       ])
       .optional(),
     downloadPdf: z.boolean().default(false),
