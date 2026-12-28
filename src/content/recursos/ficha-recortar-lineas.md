@@ -1,43 +1,66 @@
 ---
 title: 'Actividad para recortar: líneas rectas, onduladas y en zigzag'
-description: 'Actividad para imprimir con cinco tiras para recortar, de la línea recta a las almenas, para practicar el uso de la tijera en el nivel inicial.'
+description: 'Cinco tiras de líneas para recortar, de la recta a las almenas, con consignas y ayudas según cómo corte cada niño. Para docentes con grupos de 4 y 5 años.'
 category: fichas
 edades: ['4', '5']
+duration: '15 a 20 minutos, una o dos tiras por vez'
 published: 2026-11-18
+updated: 2026-12-28
+draft: false
 sheet: recortar
 ---
 
-Cinco tiras con líneas punteadas para recortar, ordenadas de la más fácil a la más difícil: recta, ondulada, en zigzag, en arcos y en almenas. Cada línea empieza en una tijera dibujada, para que los niños sepan dónde apoyar la hoja de la tijera y hacia dónde avanzar.
+La hoja trae cinco tiras con líneas punteadas, ordenadas de la más fácil a la más difícil: recta, ondulada, en zigzag, en arcos y en almenas. Cada línea empieza en una tijera dibujada, que indica por dónde entrar y hacia dónde avanzar. No hace falta terminar la hoja en un día: cada tira puede ser una propuesta distinta.
 
-## Por qué practicar con tijera
+## Antes de entregar la hoja
 
-Recortar parece una tarea menor, pero pone en juego mucho a la vez: la fuerza de la mano, la coordinación entre las dos manos (una corta y la otra gira el papel), la mirada que sigue la línea y la paciencia para no apurarse. En Japón, por ejemplo, es habitual que cada niño del jardín tenga su propia caja con tijera, pegamento y crayones, y que aprenda a usarla y a guardarla: el uso de herramientas es parte de la autonomía cotidiana.
+**Materiales:** tijeras escolares de punta redondeada (incluidas algunas para zurdos), la hoja impresa en tamaño real, en papel grueso si tienes, una caja para los recortes y tiras angostas de papel de sobra.
 
-## Antes de la actividad
+**Una prueba de un minuto** para saber por dónde empezar. Entrega una tira de papel de unos 2 cm de ancho y di: «Abre la tijera y ciérrala para cortar un trocito».
 
-- **Primero, papel libre.** Ofrece tiras de revistas o papel de colores para que "corten flecos" sin línea. El objetivo es abrir y cerrar la tijera.
-- **Enseña la postura.** Pulgar arriba en el agujero chico, la tijera apuntando hacia adelante y lejos del cuerpo, y la otra mano sosteniendo el papel por el costado.
-- **Pon una regla clara:** la tijera se usa sentado y se pasa a otra persona cerrada y con las puntas hacia abajo.
+| Lo que ves | Por dónde empezar |
+|---|---|
+| No logra abrir y cerrar la tijera | Todavía sin la hoja: pinzas de ropa, masa para cortar en trozos y rasgado de papel con los dedos |
+| Corta un trocito de un solo cierre | Tiras angostas, un corte cada una, antes de la tira recta |
+| Hace dos o tres cortes seguidos | Tira recta |
 
-## Cómo usarla
+**Postura y regla:** pulgar hacia arriba, la tijera apuntando hacia adelante, lejos del cuerpo, y la otra mano sujetando el papel por un costado, nunca delante de la punta. Se corta sentado y la tijera se entrega cerrada. Trabaja con grupos pequeños para ver las manos de todos.
 
-1. Si el grupo recién empieza, separa tú las tiras por el borde gris y entrega una a la vez.
-2. Empiecen por la recta. Cuando un niño la termina sin salirse demasiado, pasa a la ondulada.
-3. Para el zigzag y las almenas, muestra cómo se detiene la tijera en cada esquina y se gira el papel (no la tijera).
-4. Las tiras recortadas pueden convertirse en algo: pelo para un títere, rayos de un sol o una guirnalda para el aula.
+## Consignas para cada tira
 
-## Qué observar
+Separa tú las tiras por el borde gris y entrega una a la vez. Di la consigna mientras la muestras con tu tijera.
 
-- ¿Con qué mano corta? ¿La otra mano acompaña y gira el papel?
-- ¿Abre y cierra la tijera completa o hace cortes cortitos?
-- ¿Se detiene en las esquinas o "se las come"?
+| Tira | Consigna | Cómo se ve cuando sale |
+|---|---|---|
+| Recta | «Abre grande, muerde la línea y cierra. Sigue hasta el otro lado» | La tira queda dividida en dos partes, con pocos escalones en el borde |
+| Ondulada | «La tijera va despacio hacia adelante; tu otra mano gira el papel» | Las curvas se reconocen en las dos mitades |
+| Zigzag | «Llega a la punta, para, gira el papel y sigue» | Se ven los picos, sin esquinas cortadas por el medio |
+| Arcos | «Sube y baja como una montaña redonda; al final de cada una, para y acomoda» | Quedan arcos redondos y separados entre sí |
+| Almenas | «Corta derecho hasta la esquina, cierra, gira el papel» | Los cuadrados conservan sus esquinas, como una muralla |
 
-## Variantes
+No compares con un corte perfecto: salirse unos milímetros es esperable. El modelo sirve para que cada niño mire si la forma de la línea todavía se reconoce.
 
-- **Con 4 años:** usa solo las dos primeras tiras e imprime la actividad en cartulina o papel más grueso, que es más fácil de sostener.
-- **Con 5 años:** después de las cinco tiras, desafíalos a dibujar su propia línea para que la recorte un compañero.
+## Si algo se traba
 
-## Consejos
+- **El papel se dobla en vez de cortarse.** Revisa que las hojas de la tijera queden verticales respecto del papel y prueba con papel más grueso u otra tijera.
+- **Corta con la punta, a tironcitos.** Di «abre como boca grande» y pide que el papel entre hasta el fondo de la tijera.
+- **Gira la mano de la tijera en lugar del papel.** Pídele que cierre la tijera y muéstrale con tu tira cómo girar el papel antes de seguir. Deja que practique el giro con la tijera apoyada en la mesa.
+- **Usa la izquierda y le cuesta ver la línea.** Ofrece una tijera para zurdos y deja que empiece la línea desde la derecha: la tijera dibujada marca el inicio pensado para la mano derecha.
+- **Se cansa o se enoja.** Alcanza con media tira. Guarden la otra mitad con su nombre para otro día.
 
-- Hay tijeras para zurdos: vale la pena tener al menos dos en el aula.
-- Salirse de la línea es parte de aprender. Valora el esfuerzo y la postura antes que la precisión.
+## Qué hacer con los recortes
+
+Cada mitad conserva un borde con forma. Péguenlas sobre un papel de color para armar pasto (zigzag), olas (ondulada), nubes (arcos) o un castillo (almenas). Así el grupo ve que la forma de la línea sigue allí.
+
+## Con 4 y con 5 años
+
+- **4 años:** recta y ondulada. Si la prueba inicial muestra que aún no corta seguido, quédate en las tiras angostas.
+- **5 años:** las cinco tiras, repartidas en varios días. Al terminar, cada niño dibuja su propia línea en una tira en blanco y un compañero la recorta.
+
+Con grupos de 3 años, puedes preparar el movimiento con papel para rasgar, masa para dividir con las manos o pinzas de ropa. La hoja se ofrece a partir de los 4 años, según lo que observes en la prueba inicial.
+
+## Qué observar para decidir el próximo paso
+
+Anota con qué mano corta, si la otra mano mueve el papel y en qué tira se detiene con comodidad. Si gira el papel en las esquinas sin que se lo recuerdes, puede pasar a la tira siguiente. Si corta recto pero sigue de largo en los picos, repite el zigzag en una hoja con solo tres picos grandes, dibujada por ti.
+
+Para practicar el recorrido de una línea con lápiz en otro momento, usa la [actividad de trazos](/fichas/ficha-de-trazos/).

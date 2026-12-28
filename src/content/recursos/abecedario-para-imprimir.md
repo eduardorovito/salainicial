@@ -1,10 +1,11 @@
 ---
 title: 'Abecedario para imprimir: actividades de la A a la Z'
-description: 'Las 27 letras en actividades para imprimir, de la A a la Z con la Ñ: para repasar, buscar y dibujar. Para docentes con niños de 4 y 5 años.'
+description: 'Las 27 letras en actividades para imprimir, de la A a la Z con la Ñ: para repasar, decorar, buscar y dibujar. Para docentes que trabajan con niños de 4 y 5 años.'
 category: fichas
 edades: ['4', '5']
 published: 2026-11-18
-updated: 2026-11-29
+updated: 2026-12-28
+draft: false
 image: fichas
 ---
 
@@ -54,3 +55,24 @@ Empieza por una letra que el grupo encuentre en sus nombres o en un cartel del a
 4. **Cierra con un dibujo y su nombre.** Pide que nombren lo que dibujan. Si hace falta, ofrece dos ejemplos o escribe debajo la palabra que te dicten. En las actividades de Ñ, W y X encontrarás opciones para las letras que aparecen al comienzo de pocas palabras conocidas.
 
 Durante el juego, observa si pueden identificar una letra con el modelo a la vista, encontrarla en un nombre conocido o señalar dónde aparece. Si todavía necesitan apoyo, repite con dos tarjetas y usa [caminos de trazos](/fichas/ficha-de-trazos/) cuando al grupo le venga bien practicar el movimiento del lápiz por separado.
+
+## Qué hoja elegir según lo que observas
+
+- **Si reconoce un nombre pero todavía no localiza una letra.** Acerca el rótulo del nombre y elige una letra que aparezca allí. Con el modelo visible, pide que la señale en una fila. Si todavía necesita comparar toda la palabra, la actividad [Mi nombre y mis letras](/fichas/ficha-mi-nombre-y-mis-letras/) permite trabajar con el nombre como un todo.
+- **Si confunde dos formas.** Ofrece ambas tarjetas antes de imprimir. Con B y P, pregunta «¿En cuál ves dos curvas?». Con N y Ñ, prueba la comparación de abajo. Usa una sola fila cuando ya puedan mostrar qué diferencia miraron.
+- **Si reconoce las letras pero le cuesta el recorrido del lápiz.** Permite que señale las letras de la búsqueda y que dicte qué dibujó. Puedes practicar el movimiento aparte con [caminos de trazos](/fichas/ficha-de-trazos/).
+
+## Cómo comparar N y Ñ con un solo cambio
+
+Si al buscar una letra el grupo señala tanto la N como la Ñ, dedica ocho minutos a comparar **mono** y **moño**. Prepara un dibujo de un mono, otro de un moño o lazo y dos rótulos del mismo tamaño con **MONO** y **MOÑO**. Ten a mano una copia más de cada rótulo para usar como modelo. Acuerda primero con el grupo qué palabra usarán para cada dibujo.
+
+1. **Muestra cómo se leen.** Coloca cada rótulo junto a su dibujo y léelo con naturalidad. Alinea luego los dos rótulos para que las letras queden una debajo de otra.
+2. **Busca qué cambió.** Pregunta «¿En qué parte ves una diferencia? Puedes señalarla». Pasa el dedo por la tercera letra de ambos rótulos. La rayita de la Ñ se llama *virgulilla*.
+3. **Devuelve cada rótulo.** Cambia el orden de las tarjetas y pide que las vuelvan a colocar junto a su dibujo. Modelo para revisar en voz alta: «Esta dice *moño*. Veo la Ñ en el tercer lugar».
+
+- **4 años.** Deja un par de rótulos como modelo mientras colocan el otro par junto a los dibujos. Pueden responder señalando.
+- **5 años.** Después del primer intento, muestra *mono* y *moño* en minúsculas. Pide que señalen en qué parte se conserva la diferencia.
+
+Si eligen la tarjeta que siempre estaba a un lado, vuelve a alinear las palabras y muestra cómo miras la tercera letra. Cuando puedan distinguirlas en ambos órdenes, ofrece una fila de la [hoja de la N](/fichas/ficha-letra-n/) o de la [hoja de la Ñ](/fichas/ficha-letra-enie/). Esas hojas permiten practicar cada letra. El par *mono/moño* sirve para comprobar qué cambia cuando se comparan en la misma posición.
+
+La RAE y la ASALE incluyen la N y la Ñ entre las 27 letras del [abecedario español](https://temporalweb.asale.org/dpd/abecedario) y explican el origen de la [letra eñe](https://temporalweb.asale.org/dpd/%C3%B1).
