@@ -1,0 +1,32 @@
+---
+import SheetFrame from './SheetFrame.astro';
+
+const cards = [
+  { label: 'Mi cara', x: 15, y: 62, h: 88 },
+  { label: 'Mi mano', x: 109, y: 62, h: 88 },
+  { label: 'Quién me acompaña', x: 15, y: 158, h: 88 },
+  { label: 'Lo que más me gusta jugar', x: 109, y: 158, h: 88 },
+] as const;
+---
+
+<SheetFrame title="Así soy yo" label="Cuatro recuadros para completar: el contorno de una cara para dibujar, un espacio para marcar el contorno de la mano, y dos recuadros para dibujar quién acompaña al niño al jardín y a qué le gusta jugar.">
+  <g fill="#1f1a17" font-family="'Atkinson Hyperlegible Next', Arial, sans-serif">
+    <text x="15" y="53" font-size="4.6">Dibuja o cuenta cómo eres. Un recuadro a la vez.</text>
+    {cards.map(({ label, x, y, h }) => (
+      <g transform={`translate(${x} ${y})`}>
+        <rect width="86" height={h} rx="2" fill="none" stroke="#5c554d" stroke-width=".5" />
+        <text x="4" y="9" font-size="5.6" font-weight="700">{label}</text>
+        <rect x="4" y="13" width="78" height={h - 17} rx="1.5" fill="none" stroke="#5c554d" stroke-width=".4" stroke-dasharray="1.6 1.4" />
+      </g>
+    ))}
+    <!-- Contorno de cara para completar -->
+    <ellipse cx="58" cy="108" rx="24" ry="29" fill="none" stroke="#1f1a17" stroke-width=".6" />
+    <text x="58" y="144" font-size="3.6" text-anchor="middle">ojos, nariz, boca y pelo</text>
+    <!-- Mano: indicación para contornear -->
+    <text x="152" y="104" font-size="4.2" text-anchor="middle">Apoya una mano abierta</text>
+    <text x="152" y="110" font-size="4.2" text-anchor="middle">y contornéala con un lápiz.</text>
+    <text x="152" y="144" font-size="3.6" text-anchor="middle">Un adulto puede ayudar.</text>
+    <text x="15" y="257" font-size="3.8">Para la familia: comenten juntos lo que dibujó. Si prefiere no dibujar alguno, no pasa nada.</text>
+    <text x="15" y="262" font-size="3.8">En grupos de 3 años, la docente puede escribir lo que el niño cuenta al lado de cada recuadro.</text>
+  </g>
+</SheetFrame>

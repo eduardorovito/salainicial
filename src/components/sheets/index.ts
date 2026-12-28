@@ -35,6 +35,7 @@ import ObservacionDeAves from './ObservacionDeAves.astro';
 import CompararConTiras from './CompararConTiras.astro';
 import CuidarLibros from './CuidarLibros.astro';
 import PalabrasDeCasa from './PalabrasDeCasa.astro';
+import AsiSoyYo from './AsiSoyYo.astro';
 
 export const sheets = {
   trazos: Trazos,
@@ -72,4 +73,5 @@ export const sheets = {
   'comparar-con-tiras': CompararConTiras,
   'cuidar-libros': CuidarLibros,
   'palabras-de-casa': PalabrasDeCasa,
+  'asi-soy-yo': AsiSoyYo,
 } as const;
