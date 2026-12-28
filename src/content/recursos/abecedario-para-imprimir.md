@@ -5,7 +5,7 @@ category: fichas
 edades: ['4', '5']
 published: 2026-11-18
 updated: 2026-12-28
-draft: false
+draft: true
 image: fichas
 ---
 

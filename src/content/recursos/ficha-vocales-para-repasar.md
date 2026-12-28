@@ -62,4 +62,4 @@ Cada fila tiene tres líneas: una arriba, una punteada en el medio y la línea d
 
 ## Para compartir con las familias
 
-Propón a las familias buscar vocales en carteles, envases y en los nombres de la casa, sin pedir que se escriban. Si el niño quiere escribirlas, que lo haga en una superficie grande, como una pizarra o el vidrio empañado, antes que en un renglón pequeño. Para seguir con el resto de las letras, el [abecedario para imprimir](/fichas/abecedario-para-imprimir/) reúne todas las actividades.
+Propón a las familias buscar vocales en carteles, envases y en los nombres de la casa, sin pedir que se escriban. Si el niño quiere escribirlas, que lo haga en una superficie grande, como una pizarra o el vidrio empañado, antes que en un renglón pequeño.

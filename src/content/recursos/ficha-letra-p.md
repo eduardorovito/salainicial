@@ -8,6 +8,7 @@ updated: 2026-12-17
 sheet: letra
 letra: 'P'
 serie: abecedario
+draft: true
 ---
 
 Usa esta actividad A4 para reconocer la P mayúscula y la p minúscula después de jugar con palabras que incluyen la letra.

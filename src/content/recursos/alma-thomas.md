@@ -80,7 +80,7 @@ En el patio o sobre una manta, el grupo puede ordenar hojas, pétalos caídos, p
 - [¿Qué pasa si mezclamos colores?](/planificaciones/secuencia-mezcla-de-colores/), pensada para grupos de 3 años.
 - [Actividad de patrones](/fichas/ficha-patrones-series/), para grupos de 4 y 5 años que ya organizan huellas en series.
 
-**Para continuar:** [actividad de vocales](/fichas/ficha-letra-a/).
+**Para continuar:** [actividad de vocales](/fichas/ficha-vocales-para-repasar/).
 
 ## Fuentes
 
