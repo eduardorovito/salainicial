@@ -8,6 +8,7 @@ updated: 2026-12-17
 sheet: letra
 letra: 'I'
 serie: abecedario
+draft: true
 ---
 
 Usa esta actividad A4 para reconocer la I mayúscula y la i minúscula después de jugar con palabras que incluyen la letra.

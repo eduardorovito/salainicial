@@ -8,6 +8,7 @@ updated: 2026-12-17
 sheet: letra
 letra: 'H'
 serie: abecedario
+draft: true
 ---
 
 Usa esta actividad A4 para reconocer la H mayúscula y la h minúscula después de jugar con palabras que incluyen la letra.

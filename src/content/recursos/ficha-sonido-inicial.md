@@ -51,7 +51,6 @@ Pon la hoja boca abajo. Di «mano» y ofrece «luna o mono». Si elige «mono»,
 
 Compara la elección en la hoja y en la comprobación oral. Si el grupo acierta en la hoja y duda con otras palabras, prueba al día siguiente con un par conocido y otro nuevo que empiece por el mismo sonido. Si señala siempre el primer dibujo, cambia el orden de las opciones antes de sacar una conclusión.
 
-Cuando el grupo reconozca estos sonidos con seguridad, puedes vincularlos con sus letras en las actividades de la [letra S](/fichas/ficha-letra-s/), la [letra M](/fichas/ficha-letra-m/) y la [letra P](/fichas/ficha-letra-p/).
+Cuando el grupo reconozca estos sonidos con seguridad, puedes vincularlos con las letras que escriben en sus nombres y en los carteles de la sala.
 
-- [Ver las actividades del abecedario](/fichas/abecedario-para-imprimir/)
 - [Guía del Institute of Education Sciences sobre letras y sonidos](https://ies.ed.gov/ncee/wwc/practiceguide/30)

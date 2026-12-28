@@ -8,6 +8,7 @@ updated: 2026-12-17
 sheet: letra
 letra: 'Z'
 serie: abecedario
+draft: true
 ---
 
 Usa esta actividad A4 para reconocer la Z mayúscula y la z minúscula después de jugar con palabras que incluyen la letra.

@@ -8,6 +8,7 @@ updated: 2026-12-17
 sheet: letra
 letra: 'Y'
 serie: abecedario
+draft: true
 ---
 
 Usa esta actividad A4 para reconocer la Y mayúscula y la y minúscula después de jugar con palabras que incluyen la letra.

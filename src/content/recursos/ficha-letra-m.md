@@ -8,6 +8,7 @@ updated: 2026-12-17
 sheet: letra
 letra: 'M'
 serie: abecedario
+draft: true
 ---
 
 Usa esta actividad A4 para reconocer la M mayúscula y la m minúscula después de jugar con palabras que incluyen la letra.
