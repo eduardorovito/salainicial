@@ -5,7 +5,7 @@ category: blog
 edades: ['3', '4', '5']
 duration: '7 minutos de lectura'
 published: 2026-11-20
-updated: 2026-12-05
+updated: 2026-12-27
 draft: false
 ---
 
@@ -42,9 +42,22 @@ Reúne a tres o cuatro niñas y niños. Ten a mano cuatro vasos plásticos y cua
 
 Apunta **lo que hizo, el apoyo que recibió y la siguiente propuesta**. Ejemplo ficticio: «Agrupó vasos con vasos. Al contar tres, volvió a señalar uno. Después de moverlos de a uno, terminó el pedido. Mañana repetiremos el mercado con pedidos pequeños antes de pasar a la actividad». Para guardar este tipo de notas, usa el [modelo de registro de observación](/blog/registro-de-observacion-nivel-inicial/).
 
+## Cuando dos grupos ordenan los mismos objetos de manera distinta
+
+Usa esta conversación de **8 a 10 minutos** cuando dos parejas muestran órdenes distintos y quieres que puedan comprobar sus reglas. Prepara un vaso plástico rojo, uno azul, un bloque grande rojo y uno azul. Procura que los materiales se distingan también por su forma. Cada pareja puede usar el mismo conjunto por turnos.
+
+1. **Muestra dos órdenes.** Deja juntos el vaso rojo y el bloque rojo, y al lado el vaso azul y el bloque azul. Luego haz un grupo con los vasos y otro con los bloques. Toma una foto para uso en el aula o dibuja los dos órdenes en papel si quieres tenerlos visibles al mismo tiempo.
+2. **Compara con una pieza concreta.** Sostén el bloque rojo y pregunta «¿Con quién va en este orden? ¿Y en el otro? Muéstrame qué tienen en común». En la primera organización va junto al vaso rojo por su color. En la segunda va junto al bloque azul por el tipo de objeto.
+3. **Prueba la explicación.** Retira el vaso azul de su grupo y pregunta «Si ahora seguimos la regla de los vasos y los bloques, ¿a qué grupo va?». Ofrécelo para que lo coloquen. Si alguien lo pone con el bloque azul, reconoce el parecido y vuelve a la regla elegida: «Son del mismo color. ¿Dónde están los vasos en este orden?».
+
+**Ajusta lo que pides.** Con 3 años, muestra un vaso y un bloque del mismo color y ofrece otro vaso. Pide que señalen o pongan juntos los vasos en una sola ronda. Con 4 años, arma tú la segunda organización y comparen en voz alta dónde quedó el bloque rojo. Con 5 años, pide que una pareja anuncie su regla y que la otra la compruebe con una pieza distinta. Si el color resulta difícil de distinguir, cambia ese criterio por una marca que se pueda tocar: pega una banda ancha de tela en un vaso y en un bloque, bien sujeta.
+
+**Registro para copiar:** Pieza de prueba __ / Regla elegida __ / La aplicó mostrando, señalando o hablando __ / Apoyo que le sirvió __ / Próximo paso __. Si coloca una pieza con una muestra pero cambia de regla con la siguiente, mantén visibles las muestras y prueba con menos objetos otra vez. Si sostiene la regla con ambas piezas, invita a comparar los dos órdenes. Las [tarjetas para clasificar por forma y tamaño](/fichas/ficha-clasificar-formas-y-tamanos/) permiten practicar después con un conjunto más amplio.
+
 ## Fuentes para docentes
 
 - [Programa de preescolar de la SEP, México](https://educacionbasica.sep.gob.mx/wp-content/uploads/2024/06/Programa_Sintetico_Fase-2.pdf)
 - [Currículo de Educación Infantil de España](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/descubrimiento/criterios-evaluacion-segundo-ciclo.html)
 - [Guía del Institute of Education Sciences sobre matemáticas tempranas](https://ies.ed.gov/ncee/wwc/practiceguide/18)
 - [Clasificamos el mundo: colores, tamaños y formas](https://descargas.intef.es/recursos_educativos/RED_ES/01_Infantil/3/I_3_003_2025_0053/index.html), de Planificación de Entornos Tecnológicos (PENTEC), publicado por el INTEF. Secuencia de varias sesiones para docentes de grupos de 5 años que quieran ampliar el trabajo de clasificación.
+- Como lectura para planificar la conversación final, [Reconociendo figuras del plano en nivel inicial](https://uruguayeduca.anep.edu.uy/recursos/inicial-3-anos/reconociendo-figuras-del-plano-nivel-inicial-propuesta-didactica), de Milena Martín (Uruguay Educa, ANEP), desarrolla la comparación de criterios en propuestas de geometría para grupos de 3 a 5 años.
