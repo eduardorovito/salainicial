@@ -92,3 +92,7 @@ El patio no es solo un recreo: es un espacio para aprender a esperar el turno, a
 - **Empieza con pocas reglas** y suma de a una cuando el grupo ya juega con soltura.
 - **Cuida que nadie quede siempre afuera.** Si un juego elimina participantes, busca una variante en la que vuelvan rápido.
 - **Termina antes de que se agote.** Un juego que se corta en su mejor momento se pide de nuevo.
+
+## Para seguir
+
+Si quieres que el grupo reconozca y nombre las partes del cuerpo que usa al jugar, lee las [propuestas de esquema corporal de 3 a 5 años](/blog/esquema-corporal-nivel-inicial/).

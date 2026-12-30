@@ -62,3 +62,4 @@ En la ronda o en el comedor, pide al grupo que ponga un objeto «dentro de la ca
 - [Pasar del movimiento a dos laberintos imprimibles](/fichas/ficha-laberintos-preescolar/)
 - [Explorar más propuestas de pensamiento lógico](/blog/guia-pensamiento-logico-preescolar/)
 - [Criterios de orientación espacial en Educación Infantil, España](https://educagob.educacionfpydeportes.gob.es/curriculo/curriculo-lomloe/menu-curriculos-basicos/ed-infantil/areas/descubrimiento/criterios-evaluacion-segundo-ciclo.html)
+- [Propuestas de esquema corporal de 3 a 5 años](/blog/esquema-corporal-nivel-inicial/)
