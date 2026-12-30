@@ -1,0 +1,84 @@
+---
+import SheetFrame from './SheetFrame.astro';
+
+// Figura de frente con los brazos abiertos. Medidas en milímetros; el origen es el centro de la cabeza.
+const lados = [1, -1];
+const etiquetasDerecha = [
+  { texto: 'cabeza', y: 64, x1: 115, x2: 140 },
+  { texto: 'brazo', y: 90, x1: 124.5, y1: 78.5, x2: 140 },
+  { texto: 'pierna', y: 123, x1: 114.5, x2: 140 },
+  { texto: 'pie', y: 144, x1: 119.5, x2: 140 },
+];
+const etiquetasIzquierda = [
+  { texto: 'tronco', y: 99, x1: 96, x2: 70 },
+  { texto: 'rodilla', y: 123, x1: 95.5, x2: 70 },
+];
+---
+
+<SheetFrame title="Mi cuerpo y sus partes" label="Una figura humana de frente con siete partes nombradas, una cara incompleta, una figura a la que le faltan la cara, un brazo y una pierna, y un cuadro para dibujarse.">
+  <g font-family="'Atkinson Hyperlegible Next', Arial, sans-serif" fill="#1f1a17" font-size="4.7">
+    <text x="15" y="52">1. Toca esa parte en tu cuerpo. Después señálala en el dibujo.</text>
+
+    <!-- Figura con las partes nombradas -->
+    <g transform="translate(105 64)" fill="#fff" stroke="#1f1a17" stroke-width=".8" stroke-linejoin="round">
+      {lados.map((l) => (
+        <g>
+          <rect x="-3.4" y="0" width="6.8" height="26" rx="3.4" transform={`translate(${l * 7} 19) rotate(${l * -110})`} />
+          <circle cx={l * 31.5} cy="10" r="3.8" />
+        </g>
+      ))}
+      <rect x="-9.5" y="48" width="8" height="30" rx="4" />
+      <rect x="1.5" y="48" width="8" height="30" rx="4" />
+      <ellipse cx="-8" cy="80" rx="6.5" ry="3" />
+      <ellipse cx="8" cy="80" rx="6.5" ry="3" />
+      <rect x="-11" y="14" width="22" height="36" rx="5" />
+      <rect x="-2.6" y="8" width="5.2" height="7" />
+      <circle cx="0" cy="0" r="9" />
+    </g>
+
+    <g stroke="#796f67" stroke-width=".35" fill="#796f67">
+      {etiquetasDerecha.map((e) => (
+        <g>
+          <line x1={e.x2} y1={e.y} x2={e.x1} y2={e.y1 ?? e.y} />
+          <circle cx={e.x1} cy={e.y1 ?? e.y} r=".8" />
+        </g>
+      ))}
+      {etiquetasIzquierda.map((e) => (
+        <g>
+          <line x1={e.x2} y1={e.y} x2={e.x1} y2={e.y} />
+          <circle cx={e.x1} cy={e.y} r=".8" />
+        </g>
+      ))}
+    </g>
+    <g font-size="5.4" font-weight="700">
+      {etiquetasDerecha.map((e) => <text x="142" y={e.y + 1.6}>{e.texto}</text>)}
+      {etiquetasIzquierda.map((e) => <text x="68" y={e.y + 1.6} text-anchor="end">{e.texto}</text>)}
+      <text x="146" y="74.6">mano</text>
+      <text x="64" y="74.6" text-anchor="end">mano</text>
+    </g>
+
+    <!-- Completar -->
+    <line x1="15" y1="152" x2="195" y2="152" stroke="#796f67" stroke-width=".35" />
+    <text x="15" y="162">2. Dibuja lo que falta.</text>
+
+    <g fill="#fff" stroke="#1f1a17" stroke-width=".8" stroke-linejoin="round">
+      <!-- Cara incompleta: contorno y un ojo -->
+      <circle cx="55" cy="198" r="22" />
+      <circle cx="47" cy="193" r="1.8" fill="#1f1a17" />
+      <!-- Figura incompleta: sin cara, con un brazo y una pierna -->
+      <g transform="translate(150 174) scale(.78)">
+        <rect x="-3.4" y="0" width="6.8" height="26" rx="3.4" transform="translate(7 19) rotate(-110)" />
+        <circle cx="31.5" cy="10" r="3.8" />
+        <rect x="-9.5" y="48" width="8" height="30" rx="4" />
+        <ellipse cx="-8" cy="80" rx="6.5" ry="3" />
+        <rect x="-11" y="14" width="22" height="36" rx="5" />
+        <rect x="-2.6" y="8" width="5.2" height="7" />
+        <circle cx="0" cy="0" r="9" />
+      </g>
+    </g>
+
+    <!-- Dibujo libre -->
+    <text x="15" y="248">3. Dibújate a ti.</text>
+    <rect x="15" y="252" width="180" height="31" rx="4" fill="none" stroke="#796f67" stroke-width=".55" />
+  </g>
+</SheetFrame>

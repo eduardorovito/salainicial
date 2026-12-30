@@ -77,3 +77,7 @@ La hoja completa puede ser demasiado para una sola vez. Una opción es trabajarl
 ## Contarlo a las familias
 
 Explica que la hoja no busca un trazo perfecto sino mostrar cómo avanza el control de la mano. En casa no hace falta repetirla: dibujar con tiza en la vereda, amasar o enhebrar fideos también ayudan.
+
+## Otra hoja para la mano y el cuerpo
+
+Cuando el grupo ya reconoce las partes del cuerpo, la actividad [Mi cuerpo y sus partes](/fichas/ficha-mi-cuerpo-y-sus-partes/) suma un dibujo libre para observar cómo se dibujan a sí mismos.
