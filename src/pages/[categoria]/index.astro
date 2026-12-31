@@ -13,13 +13,20 @@ export async function getStaticPaths() {
 }
 
 const { cat, recursos } = Astro.props;
+
+// Solo se baja la primera letra (así "PDF" no pasa a "pdf") y la frase final
+// se suma únicamente si la descripción sigue entrando en ~160 caracteres.
+const corta = cat.short.charAt(0).toLowerCase() + cat.short.slice(1);
+const base = `${cat.name} para educación inicial y preescolar: ${corta}.`;
+const cierre = ' Para docentes con niños de 3 a 5 años.';
+const descripcion = base.length + cierre.length <= 160 ? base + cierre : base;
 ---
 
 <ListPage
   title={cat.seoTitle ?? `${cat.name} para educación inicial`}
   heading={cat.name}
   intro={cat.intro}
-  description={`${cat.name} para educación inicial y preescolar: ${cat.short.toLowerCase()}. Para docentes que trabajan con niños de 3 a 5 años.`}
+  description={descripcion}
   recursos={recursos}
   cat={cat.id}
   foto={cat.foto as FotoId}
