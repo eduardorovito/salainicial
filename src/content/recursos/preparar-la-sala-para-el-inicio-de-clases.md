@@ -1,5 +1,5 @@
 ---
-title: 'Cómo preparar la sala antes del inicio de clases: lista paso a paso'
+title: 'Cómo preparar la sala antes del inicio de clases, paso a paso'
 description: 'Lista para preparar la sala de nivel inicial antes del primer día: espacio, materiales, rutinas, comunicación con las familias y primeras observaciones.'
 category: blog
 edades: ['3', '4', '5']

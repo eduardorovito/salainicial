@@ -53,6 +53,7 @@ const recursos = defineCollection({
         'palabras-de-casa',
         'asi-soy-yo',
         'mi-cuerpo',
+        'antifaz-carnaval',
       ])
       .optional(),
     downloadPdf: z.boolean().default(false),

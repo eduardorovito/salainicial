@@ -1,0 +1,47 @@
+---
+import SheetFrame from './SheetFrame.astro';
+
+// Antifaz simétrico respecto de x = 105. Medidas en milímetros.
+const contorno =
+  'M25,92 Q40,72 75,78 Q105,88 135,78 Q170,72 185,92 Q188,112 165,122 Q140,126 125,108 Q105,100 85,108 Q70,126 45,122 Q22,112 25,92 Z';
+const ojos = [60, 150];
+const ink = '#1f1a17';
+const gris = '#796f67';
+---
+
+<SheetFrame title="Mi antifaz de Carnaval" label="Dos antifaces: uno vacío para decorar y recortar por la línea punteada, y otro con la mitad izquierda decorada para completar la mitad derecha como en un espejo.">
+  <g font-family="'Atkinson Hyperlegible Next', Arial, sans-serif" fill={ink} font-size="4.7">
+    <text x="15" y="52">1. Decora el antifaz con líneas, puntos y formas.</text>
+
+    <!-- Antifaz para decorar y recortar -->
+    <path d={contorno} fill="#fff" stroke={ink} stroke-width=".8" stroke-dasharray="2.6 1.8" stroke-linejoin="round"></path>
+    {ojos.map((cx) => <ellipse cx={cx} cy="100" rx="13" ry="7.5" fill="#fff" stroke={gris} stroke-width=".5"></ellipse>)}
+    <circle cx="31" cy="97" r="1.6" fill="#fff" stroke={gris} stroke-width=".5"></circle>
+    <circle cx="179" cy="97" r="1.6" fill="#fff" stroke={gris} stroke-width=".5"></circle>
+    <text x="15" y="138" font-size="4">Recorta por la línea punteada. Los ojos y los agujeros laterales los hace una persona adulta.</text>
+
+    <line x1="15" y1="148" x2="195" y2="148" stroke={gris} stroke-width=".35"></line>
+    <text x="15" y="158">2. Mira el lado izquierdo. Dibuja lo mismo en el lado derecho, como en un espejo.</text>
+
+    <!-- Antifaz con la mitad izquierda decorada -->
+    <g transform="translate(0 100)">
+      <path d={contorno} fill="#fff" stroke={ink} stroke-width=".8" stroke-linejoin="round"></path>
+      <!-- Decoración de la mitad izquierda -->
+      <g fill={ink} stroke="none">
+        <circle cx="48" cy="85" r="1.8"></circle>
+        <circle cx="58" cy="82.5" r="1.8"></circle>
+        <circle cx="68" cy="84" r="1.8"></circle>
+        <circle cx="34" cy="94" r="1.8"></circle>
+      </g>
+      <g fill="none" stroke={ink} stroke-width=".8" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M44,114 L50,109 L56,114 L62,109 L68,114 L74,109"></path>
+        <path d="M78,90 L82,96 L86,90"></path>
+        <path d="M34,106 L40,101"></path>
+      </g>
+      {ojos.map((cx) => <ellipse cx={cx} cy="100" rx="13" ry="7.5" fill="#fff" stroke={ink} stroke-width=".8"></ellipse>)}
+      <!-- Eje de simetría -->
+      <line x1="105" y1="68" x2="105" y2="130" stroke={gris} stroke-width=".45" stroke-dasharray="1.2 1.6"></line>
+    </g>
+    <text x="105" y="240" font-size="3.6" text-anchor="middle" fill={gris}>línea del medio</text>
+  </g>
+</SheetFrame>
