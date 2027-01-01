@@ -38,7 +38,13 @@ const filasRelacionadas = fotosSinRepetir(relacionados, foto ? [foto] : []);
 
 const url = new URL(urlDe(recurso), site.url).href;
 const dateModified = fechaDe(recurso);
-const learningResourceType = sheet ? 'Actividad imprimible' : category === 'artistas' ? 'Proyecto de arte' : undefined;
+const tiposDeRecurso = {
+  planificaciones: 'Planificación docente',
+  juegos: 'Juego educativo',
+  actividades: 'Experiencia o salida educativa',
+  artistas: 'Proyecto de arte',
+} as const;
+const learningResourceType = sheet ? 'Actividad imprimible' : tiposDeRecurso[category as keyof typeof tiposDeRecurso];
 const ruta = [
   { name: 'Inicio', item: new URL('/', site.url).href },
   { name: cat.name, item: new URL(`/${cat.id}/`, site.url).href },
