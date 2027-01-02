@@ -77,4 +77,5 @@ Cuidar algo vivo enseña cosas que no se aprenden de otra manera: la paciencia, 
 - Semillas de poroto, lenteja o girasol; vasos transparentes, algodón, tierra.
 - Lupas, regadera o botellas con agujeros en la tapa.
 - [Diario de la semilla para imprimir](/fichas/diario-de-la-semilla/).
+- Otro proyecto de indagación para continuar el año: [los animales de la granja](/planificaciones/proyecto-animales-de-la-granja/).
 - Lectura recomendada: [Educación inicial en Japón: autonomía, rutinas y juego](/blog/educacion-inicial-en-japon/).

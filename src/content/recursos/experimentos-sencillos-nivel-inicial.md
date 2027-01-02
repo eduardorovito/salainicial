@@ -60,3 +60,7 @@ Para un grupo de 3 años, elige solo una prueba breve. Por ejemplo, compara una 
 - Ningún material se prueba con la boca, salvo que sea una actividad de cocina.
 - Ten a mano trapos y delantales: la ciencia en el nivel inicial moja y mancha.
 - Lávense las manos al terminar.
+
+## Para seguir explorando
+
+Si tu grupo es de 4 o 5 años y quiere profundizar, prueba la actividad [¿Qué materiales absorben agua?](/fichas/ficha-que-materiales-absorben-agua/), la planificación [Puentes de papel](/planificaciones/planificacion-puentes-de-papel/) o la secuencia [¿Qué rueda en la rampa?](/planificaciones/planificacion-que-rueda-en-la-rampa/). Todas proponen cambiar una sola variable a la vez para que los niños comparen y comenten lo que ven.
