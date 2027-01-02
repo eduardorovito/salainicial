@@ -11,7 +11,7 @@ La granja es un tema que a los niños de 4 años les resulta cercano y, al mismo
 
 ## Fundamentación
 
-En la niños de 4 años los niños empiezan a sostener la atención en un tema durante varias semanas y a relacionar lo que observan con lo que ya saben. Indagar sobre los animales de granja permite ampliar esa mirada: pasar del "la vaca hace muuu" a preguntarse qué necesita una vaca para vivir y qué relación tiene con la leche que toman en el desayuno.
+A los 4 años, los niños empiezan a sostener la atención en un tema durante varias semanas y a relacionar lo que observan con lo que ya saben. Indagar sobre los animales de granja permite ampliar esa mirada: pasar del "la vaca hace muuu" a preguntarse qué necesita una vaca para vivir y qué relación tiene con la leche que toman en el desayuno.
 
 ## Propósitos
 
